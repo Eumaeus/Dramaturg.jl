@@ -32,12 +32,6 @@ end
 
 """
     unicode_to_beta_file(input_path::String, output_path::String)
-Convenience wrapper around BetaReader.unicodeToBeta for whole files.
-"""
-
-
-"""
-    unicode_to_beta_file(input_path::String, output_path::String)
 
 Convert a Unicode Greek text file (vocabulary list or full text, one entry per line)
 to BetaCode. English header lines (e.g. "form") are left unchanged.

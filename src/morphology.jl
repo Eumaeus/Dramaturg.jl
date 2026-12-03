@@ -280,8 +280,6 @@ Converts a Perseus-style POS tag + beta-code lemma into a human-readable string.
 - describe_pos("ai)/tia", "ai)ti/a", "n-s---fa-")
 
 """
-
-
 function describe_pos(sf::String, lemma::String, pos::String; markdown::Bool=true)::String
     unicode_lemma = beta_to_unicode(lemma)
     unicode_sf = beta_to_unicode(sf) # sf is the 'surface form'
