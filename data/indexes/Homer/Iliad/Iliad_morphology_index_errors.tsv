@@ -8,9 +8,7 @@ license	Public Domain.	Public Domain.	no_match_in_morph_dict
 urn	citationScheme	citationScheme	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:	Plaintext/token	Plaintext/token	no_match_in_morph_dict
 	!ctsdata	!ctsdata	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.1.token4	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.11.token3	Χρύσην	Χρύσην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.16.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.37.token6	Χρύσην	Χρύσην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.38.token1	Κίλλάν	Κίλλάν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.56.token7	θνήσκοντας	θνήσκοντας	no_match_in_morph_dict
@@ -22,7 +20,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.126.token4	ἐπέοικε	ἐπέ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.143.token6	Χρυσηΐδα	Χρυσηΐδα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.145.token4	Ἰδομενεὺς	Ἰδομενεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.160.token7	μετατρέπῃ	μετατρέπῃ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.175.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.180.token1	Μυρμιδόνεσσιν	Μυρμιδόνεσσιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.182.token4	Χρυσηΐδα	Χρυσηΐδα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.184.token7	Βρισηΐδα	Βρισηΐδα	no_match_in_morph_dict
@@ -37,7 +34,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.307.token4	Μενοιτιάδῃ	Μ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.310.token6	Χρυσηΐδα	Χρυσηΐδα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.320.token4	Ταλθύβιόν	Ταλθύβιόν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.320.token7	Εὐρυβάτην	Εὐρυβάτην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.322.token3	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.323.token4	Βρισηΐδα	Βρισηΐδα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.328.token1	Μυρμιδόνων	Μυρμιδόνων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.336.token4	Βρισηΐδος	Βρισηΐδος	no_match_in_morph_dict
@@ -48,7 +44,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.366.token3	Θήβην	Θήβην	no
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.366.token6	Ἠετίωνος	Ἠετίωνος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.369.token5	Χρυσηΐδα	Χρυσηΐδα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.370.token1	Χρύσης	Χρύσης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.375.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.383.token1	θνῇσκον	θνῇσκον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.387.token1	Ἀτρεΐωνα	Ἀτρεΐωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.390.token2	Χρύσην	Χρύσην	no_match_in_morph_dict
@@ -67,10 +62,8 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.536.token5	καθέζετ’	καθ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.598.token1	οἰνοχόει	οἰνοχόει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.607.token5	ἀμφιγυήεις	ἀμφιγυήεις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.12.token1	πανσυδίῃ	πανσυδίῃ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.21.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.23.token2	Ἀτρέος	Ἀτρέος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.29.token1	πανσυδίῃ	πανσυδίῃ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.57.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.60.token2	Ἀτρέος	Ἀτρέος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.66.token1	πανσυδίῃ	πανσυδίῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.91.token6	ἄπο	ἄπο	no_match_in_morph_dict
@@ -155,7 +148,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.552.token6	Μενεσθεύς	Με�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.559.token6	Τίρυνθά	Τίρυνθά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.560.token1	Ἑρμιόνην	Ἑρμιόνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.560.token2	Ἀσίνην	Ἀσίνην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.561.token6	Ἐπίδαυρον	Ἐπίδαυρον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.564.token2	Σθένελος	Σθένελος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.564.token4	Καπανῆος	Καπανῆος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.566.token1	Μηκιστέος	Μηκιστέος	no_match_in_morph_dict
@@ -169,7 +161,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.582.token1	Φᾶρίν	Φᾶρίν	
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.583.token1	Βρυσειάς	Βρυσειάς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.583.token5	Αὐγειὰς	Αὐγειάς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.585.token6	Οἴτυλον	Οἴτυλον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.589.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.591.token7	Ἀρήνην	Ἀρήνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.592.token3	Ἀλφειοῖο	Ἀλφειοῖο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:2.593.token2	Κυπαρισσήεντα	Κυπαρισσήεντα	no_match_in_morph_dict
@@ -349,7 +340,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.37.token2	Ἀτρέος	Ἀτρέο
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.48.token1	μιχθεὶς	μιχθείς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.55.token10	μιγείης	μιγείης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.75.token6	καλλιγύναικα	καλλιγύναικα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.97.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.102.token1	τεθναίη	τεθναίη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.118.token3	Ταλθύβιον	Ταλθύβιον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.122.token3	Ἀντηνορίδαο	Ἀντηνορίδαο	no_match_in_morph_dict
@@ -374,7 +364,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.270.token1	μίσγον	μίσγο�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.303.token3	Δαρδανίδης	Δαρδανίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.309.token4	πεπρωμένον	πεπρωμένον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.356.token3	Πριαμίδαο	Πριαμίδαο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.388.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.401.token6	Μῃονίης	Μῃονίης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.437.token3	Πάρις	Πάρις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:3.445.token5	ἐμίγην	ἐμίγην	no_match_in_morph_dict
@@ -385,7 +374,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.21.token9	μεδέσθην	μεδέ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.87.token2	Ἀντηνορίδῃ	Ἀντηνορίδῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.88.token1	Πάνδαρον	Πάνδαρον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.91.token7	Αἰσήποιο	Αἰσήποιο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.96.token4	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.98.token6	Ἀτρέος	Ἀτρέος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.103.token6	Ζελείης	Ζελείης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.113.token6	σχέθον	σχέθον	no_match_in_morph_dict
@@ -459,7 +447,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.525.token1	Πείροος	Πείρ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.527.token4	Αἰτωλὸς	Αἰτωλός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:4.537.token8	Ἐπειῶν	Ἐπειῶν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:5.1.token3	Τυδεΐδῃ	Τυδεΐδῃ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:5.5.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:5.11.token1	Φηγεὺς	Φηγεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:5.15.token1	Φηγεύς	Φηγεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:5.16.token1	Τυδεΐδεω	Τυδεΐδεω	no_match_in_morph_dict
@@ -622,7 +609,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.60.token2	ἐξαπολοίατ’	
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.71.token5	τεθνηῶτας	τεθνηῶτας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.76.token1	Πριαμίδης	Πριαμίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.76.token2	Ἕλενος	Ἕλενος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.77.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.119.token3	Ἱππολόχοιο	Ἱππολόχοιο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.130.token7	Λυκόοργος	Λυκόοργος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.132.token4	Διωνύσοιο	Διωνύσοιο	no_match_in_morph_dict
@@ -667,7 +653,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.299.token1	Κισσηῒς	Κισσ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.302.token6	Θεανὼ	Θεανώ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.323.token6	δμῳῇσι	δμῳῇσι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.350.token6	ἄκοιτις	ἄκοιτις	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.355.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.374.token8	ἄκοιτιν	ἄκοιτιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.375.token8	δμῳῇσιν	δμῳῇσιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.376.token5	δμῳαὶ	δμῳαί	no_match_in_morph_dict
@@ -678,14 +663,12 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.401.token1	Ἑκτορίδην	Ἑ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.402.token5	Σκαμάνδριον	Σκαμάνδριον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.416.token1	Θήβην	Θήβην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.416.token7	Ἠετίωνα	Ἠετίωνα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.433.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.436.token2	Αἴαντε	Αἴαντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.436.token6	Ἰδομενῆα	Ἰδομενῆα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.451.token3	Ἑκάβης	Ἑκάβης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.457.token5	Μεσσηΐδος	Μεσσηΐδος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.464.token3	τεθνηῶτα	τεθνηῶτα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.489.token7	ἐπὴν	ἐπήν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.493.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.503.token2	Πάρις	Πάρις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:6.512.token4	Πάρις	Πάρις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.9.token1	Ἄρνῃ	Ἄρνῃ	no_match_in_morph_dict
@@ -724,8 +707,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.250.token3	Πριαμίδαο	Πρ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.258.token1	Πριαμίδης	Πριαμίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.276.token1	Ταλθύβιός	Ταλθύβιός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.277.token5	σχέθον	σχέθον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.295.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.301.token4	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.328.token3	τεθνᾶσι	τεθνᾶσι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.329.token5	ἐΰρροον	ἐΰρροον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:7.366.token1	Δαρδανίδης	Δαρδανίδης	no_match_in_morph_dict
@@ -748,7 +729,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.48.token1	Γάργαρον	Γάργ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.51.token5	καθέζετο	καθέζετο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.78.token3	Ἰδομενεὺς	Ἰδομενεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.79.token3	Αἴαντες	Αἴαντες	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.84.token4	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.93.token2	Λαερτιάδη	Λαερτιάδη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.99.token1	Τυδεΐδης	Τυδεΐδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.99.token7	ἐμίχθη	ἐμίχθη	no_match_in_morph_dict
@@ -796,7 +776,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.312.token2	Ἀρχεπτόλεμο�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.318.token1	Κεβριόνην	Κεβριόνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.322.token4	Τεύκρου	Τεύκρου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.325.token7	ἀποέργει	ἀποέργει	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.326.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.332.token4	ὑποδύντε	ὑποδύντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.333.token1	Μηκιστεὺς	Μηκιστεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.347.token2	ἀνίσχοντες	ἀνίσχοντες	no_match_in_morph_dict
@@ -807,7 +786,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.382.token5	ἔντυεν	ἔντυε
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.458.token9	μεδέσθην	μεδέσθην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.476.token6	θανόντος	θανόντος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.479.token6	Ἰάπετός	Ἰάπετός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.500.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.532.token6	Τυδεΐδης	Τυδεΐδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:8.561.token5	Ἰλιόθι	Ἰλιόθι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.5.token7	Θρῄκηθεν	Θρῄκηθεν	no_match_in_morph_dict
@@ -831,9 +809,7 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.145.token5	Ἰφιάνασσα	Ἰ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.150.token1	Καρδαμύλην	Καρδαμύλην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.151.token1	Φηράς	Φηράς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.152.token3	Αἴπειαν	Αἴπειαν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.166.token4	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.170.token6	Εὐρυβάτης	Εὐρυβάτης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.180.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.184.token5	Αἰακίδαο	Αἰακίδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.185.token1	Μυρμιδόνων	Μυρμιδόνων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.188.token6	Ἠετίωνος	Ἠετίωνος	no_match_in_morph_dict
@@ -894,9 +870,7 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.668.token4	Ἐνυῆος	Ἐνυῆ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:9.681.token5	σαῷς	σαῷς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.12.token6	Ἰλιόθι	Ἰλιόθι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.53.token6	Ἰδομενῆα	Ἰδομενῆα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.57.token4	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.58.token4	Ἰδομενῆος	Ἰδομενῆος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.59.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.63.token7	ἐπὴν	ἐπήν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.80.token7	ἐπαείρας	ἐπαείρας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.87.token3	Νηληϊάδη	Νηληϊάδη	no_match_in_morph_dict
@@ -914,7 +888,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.180.token8	ἔμιχθεν	ἔμι�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.202.token2	καθεζόμενοι	καθεζόμενοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.228.token2	Αἴαντε	Αἴαντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.234.token1	Τυδεΐδη	Τυδεΐδη	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.244.token2	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.249.token1	Τυδεΐδη	Τυδεΐδη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.255.token1	Τυδεΐδῃ	Τυδεΐδῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.266.token5	Ἐλεῶνος	Ἐλεῶνος	no_match_in_morph_dict
@@ -957,7 +930,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.555.token3	Νηληϊάδη	Νηλ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.561.token2	τρισκαιδέκατον	τρισκαιδέκατον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:10.566.token4	Τυδεΐδεω	Τυδεΐδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.7.token5	Τελαμωνιάδαο	Τελαμωνιάδαο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.33.token4	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.53.token9	ἐέρσας	ἐέρσας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.56.token6	θρωσμῷ	θρωσμῷ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.57.token7	Πουλυδάμαντα	Πουλυδάμαντα	no_match_in_morph_dict
@@ -971,7 +943,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.104.token1	Ἄντιφος	Ἄντ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.109.token1	Ἄντιφον	Ἄντιφον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.122.token3	Πείσανδρόν	Πείσανδρόν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.122.token6	Ἱππόλοχον	Ἱππόλοχον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.123.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.131.token2	Ἀτρέος	Ἀτρέος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.143.token4	Πείσανδρον	Πείσανδρον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.145.token1	Ἱππόλοχος	Ἱππόλοχος	no_match_in_morph_dict
@@ -1031,7 +1002,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.489.token6	Δόρυκλον	Δόρ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.490.token1	Πριαμίδην	Πριαμίδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.491.token3	Λύσανδρον	Λύσανδρον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.493.token1	χειμάρρους	χειμάρρους	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.499.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.501.token7	Ἰδομενῆα	Ἰδομενῆα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.506.token3	Μαχάονα	Μαχάονα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.508.token3	περίδεισαν	περίδεισαν	no_match_in_morph_dict
@@ -1039,7 +1009,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.509.token5	μετακλινθέν�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.510.token3	Ἰδομενεὺς	Ἰδομενεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.511.token3	Νηληϊάδη	Νηληϊάδη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.521.token1	Κεβριόνης	Κεβριόνης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.528.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.542.token5	Τελαμωνιάδαο	Τελαμωνιάδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.564.token3	πολυηγερέες	πολυηγερέες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:11.575.token6	Εὐαίμονος	Εὐαίμονος	no_match_in_morph_dict
@@ -1124,7 +1093,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.60.token3	Πουλυδάμας	Π�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.70.token1	νωνύμνους	νωνύμνους	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.80.token3	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.88.token8	Πουλυδάμαντι	Πουλυδάμαντι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.89.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.91.token3	Κεβριόνης	Κεβριόνης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.92.token2	Κεβριόναο	Κεβριόναο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.93.token4	Πάρις	Πάρις	no_match_in_morph_dict
@@ -1158,14 +1126,12 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.188.token4	Λεοντεὺς	Λεο
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.193.token3	Μένωνα	Μένωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.193.token5	Ἰαμενὸν	Ἰαμενόν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.196.token3	Πουλυδάμαντι	Πουλυδάμαντι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.197.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.210.token3	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.228.token3	ὑποκρίναιτο	ὑποκρίναιτο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.231.token1	Πουλυδάμα	Πουλυδάμα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.238.token6	μετατρέπομ’	μετατρέπομ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.265.token3	Αἴαντε	Αἴαντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.309.token6	Ἱππολόχοιο	Ἱππολόχοιο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.310.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.315.token5	μέτα	μέτα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.321.token5	μέτα	μέτα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:12.331.token6	Πετεῶο	Πετεῶο	no_match_in_morph_dict
@@ -1271,7 +1237,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.405.token1	Ἰδομενεύς	Ἰ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.408.token2	ὕπο	ὕπο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.411.token3	Ἱππασίδην	Ἱππασίδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.418.token1	Ἀντιλόχῳ	Ἀντιλόχῳ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.418.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.421.token4	ὑποδύντε	ὑποδύντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.422.token1	Μηκιστεὺς	Μηκιστεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.424.token1	Ἰδομενεὺς	Ἰδομενεύς	no_match_in_morph_dict
@@ -1302,10 +1267,8 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.545.token1	Ἀντίλοχος	Ἀ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.545.token3	Θόωνα	Θόωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.550.token1	Ἀντίλοχος	Ἀντίλοχος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.554.token1	Ἀντιλόχου	Ἀντιλόχου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.554.token3	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.561.token1	Ἀσιάδην	Ἀσιάδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.565.token3	Ἀντιλόχοιο	Ἀντιλόχοιο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.568.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.576.token1	Δηΐπυρον	Δηΐπυρον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.576.token3	Ἕλενος	Ἕλενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.582.token4	Ἑλένῳ	Ἑλένῳ	no_match_in_morph_dict
@@ -1325,7 +1288,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.660.token3	Πάρις	Πάρις	n
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.663.token4	Εὐχήνωρ	Εὐχήνωρ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.663.token5	Πολυΐδου	Πολυΐδου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.666.token7	Πολύϊδος	Πολύϊδος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.683.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.686.token6	Ἐπειοὶ	Ἐπειοί	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.690.token3	Πετεῶο	Πετεῶο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.690.token4	Μενεσθεύς	Μενεσθεύς	no_match_in_morph_dict
@@ -1343,7 +1305,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.709.token3	Τελαμωνιάδῃ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.712.token3	Ὀϊλιάδῃ	Ὀϊλιάδῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.723.token5	ἄπο	ἄπο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.725.token3	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.734.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.748.token3	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.751.token1	Πουλυδάμα	Πουλυδάμα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.753.token5	ἐπὴν	ἐπήν	no_match_in_morph_dict
@@ -1357,7 +1318,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.771.token1	Ἀσιάδης	Ἀσι
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.771.token6	Ὑρτάκου	Ὑρτάκου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.772.token4	Ὀθρυονεύς	Ὀθρυονεύς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.781.token6	Ἑλένοιο	Ἑλένοιο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.789.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.790.token3	Κεβριόνην	Κεβριόνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.790.token6	Πουλυδάμαντα	Πουλυδάμαντα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:13.791.token2	Ὀρθαῖόν	Ὀρθαῖόν	no_match_in_morph_dict
@@ -1407,7 +1367,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.365.token1	Πριαμίδῃ	Πρ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.375.token2	Πριαμίδην	Πριαμίδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.380.token1	Τυδεΐδης	Τυδεΐδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.386.token9	μιγῆναι	μιγῆναι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.399.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.425.token1	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.428.token3	σχέθον	σχέθον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.443.token1	Σάτνιον	Σάτνιον	no_match_in_morph_dict
@@ -1421,9 +1380,7 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.451.token2	Ἀρηϊλύκοιο	�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.453.token1	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.454.token6	Πανθοΐδαο	Πανθοΐδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.455.token2	ἄπο	ἄπο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.459.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.460.token2	Τελαμωνιάδῃ	Τελαμωνιάδῃ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.460.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.462.token1	Πουλυδάμας	Πουλυδάμας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.464.token1	Ἀρχέλοχος	Ἀρχέλοχος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.469.token6	Πουλυδάμαντι	Πουλυδάμαντι	no_match_in_morph_dict
@@ -1431,10 +1388,8 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.470.token2	Πουλυδάμα	Πο
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.471.token6	Προθοήνορος	Προθοήνορος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.476.token4	Βοιώτιον	Βοιώτιον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.487.token1	Πηνέλεῳ	Πηνέλεῳ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.487.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.489.token1	Πηνελέωο	Πηνελέωο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.489.token7	Ἰλιονῆα	Ἰλιονῆα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.490.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.491.token1	Ἑρμείας	Ἑρμείας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.492.token8	Ἰλιονῆα	Ἰλιονῆα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:14.496.token3	Πηνέλεως	Πηνέλεως	no_match_in_morph_dict
@@ -1482,7 +1437,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.341.token1	Δηΐοχον	Δηΐο
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.341.token3	Πάρις	Πάρις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.350.token7	θανόντα	θανόντα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.369.token2	ἀνίσχοντες	ἀνίσχοντες	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.370.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.378.token3	Νηληϊάδαο	Νηληϊάδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.383.token7	μάλιστά	μάλιστά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.390.token3	εἷος	εἷος	no_match_in_morph_dict
@@ -1546,7 +1500,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.638.token8	Περιφήτην	Πε
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.639.token1	Κοπρῆος	Κοπρῆος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.639.token6	Εὐρυσθῆος	Εὐρυσθῆος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.643.token5	Μυκηναίων	Μυκηναίων	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.659.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.664.token6	κατατεθνήκασι	κατατεθνήκασι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:15.728.token6	θανέεσθαι	θανέεσθαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.5.token4	ᾤκτιρε	ᾤκτιρε	no_match_in_morph_dict
@@ -1573,7 +1526,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.126.token3	Πατρόκλεες	Π
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.134.token4	Αἰακίδαο	Αἰακίδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.140.token7	Αἰακίδαο	Αἰακίδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.145.token3	Αὐτομέδοντα	Αὐτομέδοντα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.146.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.148.token4	Αὐτομέδων	Αὐτομέδων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.150.token5	Ἅρπυια	Ἅρπυια	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.150.token6	Ποδάργη	Ποδάργη	no_match_in_morph_dict
@@ -1592,7 +1544,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.180.token7	Πολυμήλη	Πολ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.181.token1	Φύλαντος	Φύλαντος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.185.token1	Ἑρμείας	Ἑρμείας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.185.token4	πόρεν	πόρεν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.186.token2	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.189.token3	Ἐχεκλῆος	Ἐχεκλῆος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.189.token6	Ἀκτορίδαο	Ἀκτορίδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.191.token5	Φύλας	Φύλας	no_match_in_morph_dict
@@ -1608,7 +1559,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.233.token3	Δωδωναῖε	Δωδ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.240.token6	Μυρμιδόνεσσι	Μυρμιδόνεσσι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.266.token3	Μυρμιδόνες	Μυρμιδόνες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.269.token1	Μυρμιδόνες	Μυρμιδόνες	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.269.token3	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.278.token5	Μενοιτίου	Μενοιτίου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.287.token3	Πυραίχμην	Πυραίχμην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.288.token3	Ἀμυδῶνος	Ἀμυδῶνος	no_match_in_morph_dict
@@ -1655,9 +1605,7 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.453.token2	ἐπὴν	ἐπήν	no_
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.457.token10	θανόντων	θανόντων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.463.token5	Θρασύμηλον	Θρασύμηλον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.472.token3	Αὐτομέδων	Αὐτομέδων	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.476.token6	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.481.token7	ἔρχαται	ἔρχαται	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.497.token6	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.506.token1	Μυρμιδόνες	Μυρμιδόνες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.506.token4	σχέθον	σχέθον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.511.token6	Τεῦκρος	Τεῦκρος	no_match_in_morph_dict
@@ -1682,7 +1630,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.594.token5	Βαθυκλῆα	Βαθ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.596.token6	Μυρμιδόνεσσι	Μυρμιδόνεσσι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.604.token1	Λαόγονον	Λαόγονον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.626.token7	Μενοιτίου	Μενοιτίου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.653.token4	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.665.token4	Μενοιτίου	Μενοιτίου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.675.token10	θανόντων	θανόντων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:16.684.token5	Αὐτομέδοντι	Αὐτομέδοντι	no_match_in_morph_dict
@@ -1755,7 +1702,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.258.token7	Ἰδομενῆος	Ἰ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.267.token3	Μενοιτιάδῃ	Μενοιτιάδῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.270.token5	Μενοιτιάδην	Μενοιτιάδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.271.token6	Αἰακίδαο	Αἰακίδαο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.286.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.306.token7	Ἰφίτου	Ἰφίτου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.307.token8	Πανοπῆϊ	Πανοπῆϊ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.309.token9	ἀμπερὲς	ἀμπερές	no_match_in_morph_dict
@@ -1814,7 +1760,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.564.token6	θανὼν	θανών	n
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.571.token4	ἐργομένη	ἐργομένη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.575.token5	Ποδῆς	Ποδῆς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.575.token7	Ἠετίωνος	Ἠετίωνος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.576.token6	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.583.token2	Ἀσιάδῃ	Ἀσιάδῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.584.token4	Ἀβυδόθι	Ἀβυδόθι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.590.token4	Ποδῆν	Ποδῆν	no_match_in_morph_dict
@@ -1839,7 +1784,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.717.token6	ὑποδύντε	ὑπ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.730.token3	εἷος	εἷος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.732.token5	Αἴαντε	Αἴαντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.752.token3	Αἴαντε	Αἴαντε	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.753.token12	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:17.754.token3	Ἀγχισιάδης	Ἀγχισιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.2.token1	Ἀντίλοχος	Ἀντίλοχος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.10.token1	Μυρμιδόνων	Μυρμιδόνων	no_match_in_morph_dict
@@ -1874,9 +1818,7 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.122.token5	Δαρδανίδων	Δ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.157.token4	Αἴαντες	Αἴαντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.163.token7	Αἴαντε	Αἴαντε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.164.token2	Πριαμίδην	Πριαμίδην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.173.token5	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.173.token6	τεθνηῶτος	τεθνηῶτος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.175.token4	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.193.token6	Τελαμωνιάδαο	Τελαμωνιάδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.195.token5	θανόντος	θανόντος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:18.216.token1	μίσγετο	μίσγετο	no_match_in_morph_dict
@@ -1971,7 +1913,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.35.token7	κέκασται	κέκ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.41.token1	εἷος	εἷος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.59.token3	ἐσσείοντο	ἐσσείοντο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.63.token2	ἀναρρήξειε	ἀναρρήξειε	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.76.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.77.token1	Πριαμίδεω	Πριαμίδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.77.token6	μάλιστά	μάλιστά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.84.token4	ὑπίσχεο	ὑπίσχεο	no_match_in_morph_dict
@@ -1995,7 +1936,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.238.token3	Κλυτίον	Κλυτ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.238.token5	Ἱκετάονά	Ἱκετάονά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.239.token1	Ἀσσάρακος	Ἀσσάρακος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.240.token3	Ἀγχίσης	Ἀγχίσης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.253.token5	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.275.token2	ὕπο	ὕπο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.329.token3	Καύκωνες	Καύκωνες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:20.329.token5	μέτα	μέτα	no_match_in_morph_dict
@@ -2067,7 +2007,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.329.token3	ἀποέρσειε	ἀ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.363.token2	μελδόμενος	μελδόμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.396.token5	Τυδεΐδην	Τυδεΐδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.407.token3	ἐπέσχε	ἐπέσχε	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.446.token5	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.469.token2	μιγήμεναι	μιγήμεναι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.558.token4	Ἰλήϊον	Ἰλήϊον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:21.588.token8	ἐφέψεις	ἐφέψεις	no_match_in_morph_dict
@@ -2085,15 +2024,11 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.116.token2	Τροίηνδ’	Τρ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.144.token2	ὕπο	ὕπο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.146.token7	ἐσσεύοντο	ἐσσεύοντο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.164.token6	κατατεθνηῶτος	κατατεθνηῶτος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.165.token6	πέρι	πέρι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.173.token2	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.179.token5	πεπρωμένον	πεπρωμένον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.194.token5	Δαρδανιάων	Δαρδανιάων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.225.token6	χαλκογλώχινος	χαλκογλώχινος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.230.token2	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.234.token3	Ἑκάβη	Ἑκάβη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.297.token8	θάνατόνδε	θάνατόνδε	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.321.token7	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.331.token5	Πατροκλῆ’	Πατροκλῆ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.343.token6	θανόντα	θανόντα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.352.token1	Δαρδανίδης	Δαρδανίδης	no_match_in_morph_dict
@@ -2106,7 +2041,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.387.token6	ἐπιλήσομαι	�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.389.token3	θανόντων	θανόντων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.410.token3	μάλιστ’	μάλιστ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.413.token4	Δαρδανιάων	Δαρδανιάων	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.422.token3	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.426.token5	θανέειν	θανέειν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.430.token3	Ἑκάβη	Ἑκάβη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:22.432.token2	ἀποτεθνηῶτος	ἀποτεθνηῶτος	no_match_in_morph_dict
@@ -2138,7 +2072,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.129.token2	Μυρμιδόνεσσ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.142.token3	Σπερχειῷ	Σπερχειῷ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.144.token1	Σπερχεί’	Σπερχεί’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.156.token6	μάλιστά	μάλιστά	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.159.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.183.token2	Πριαμίδην	Πριαμίδην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.190.token2	ἐπεῖχε	ἐπεῖχε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.192.token5	τεθνηῶτος	τεθνηῶτος	no_match_in_morph_dict
@@ -2193,7 +2126,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.548.token4	οἰκτίρεις	ο�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.550.token7	δμῳαὶ	δμῳαί	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.556.token2	Ἀντιλόχῳ	Ἀντιλόχῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.558.token1	Ἀντίλοχ’	Ἀντίλοχ’	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.561.token4	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.563.token5	Αὐτομέδοντι	Αὐτομέδοντι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.567.token1	Ἀντιλόχῳ	Ἀντιλόχῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.570.token1	Ἀντίλοχε	Ἀντίλοχε	no_match_in_morph_dict
@@ -2222,7 +2154,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.681.token3	Τυδεΐδης	Τυδ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.687.token10	ἔμιχθεν	ἔμιχθεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.689.token9	Ἐπειός	Ἐπειός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.694.token7	Ἐπειὸς	Ἐπειός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.718.token4	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.723.token2	Λαερτιάδη	Λαερτιάδη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.743.token4	Σιδόνες	Σιδόνες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:23.747.token3	Ἰησονίδης	Ἰησονίδης	no_match_in_morph_dict
@@ -2289,10 +2220,7 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.395.token4	Ἀτρεΐωνι	Ἀτ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.397.token1	Μυρμιδόνων	Μυρμιδόνων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.397.token9	Πολύκτωρ	Πολύκτωρ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.400.token2	μέτα	μέτα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.406.token5	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.428.token3	ἀπεμνήσαντο	ἀπεμνήσαντο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.431.token5	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.448.token5	Πηληϊάδεω	Πηληϊάδεω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.449.token4	Μυρμιδόνες	Μυρμιδόνες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.457.token4	Ἑρμείας	Ἑρμείας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.461.token1	Ἑρμείας	Ἑρμείας	no_match_in_morph_dict
@@ -2305,7 +2233,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.536.token8	Μυρμιδόνεσσ�
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.537.token7	ἄκοιτιν	ἄκοιτιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.546.token9	κεκάσθαι	κεκάσθαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.574.token2	Αὐτομέδων	Αὐτομέδων	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.574.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.575.token7	θανόντα	θανόντα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.582.token1	δμῳὰς	δμῳάς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.587.token5	δμῳαὶ	δμῳαί	no_match_in_morph_dict
@@ -2327,7 +2254,6 @@ urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.694.token1	Ἑρμείας	Ἑρμ
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.699.token3	Κασσάνδρη	Κασσάνδρη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.705.token6	ἐκνοστήσαντι	ἐκνοστήσαντι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.717.token4	ἐπὴν	ἐπήν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.742.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.743.token4	θνῄσκων	θνῄσκων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.747.token4	Ἑκάβη	Ἑκάβη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0012.tlg001.allen.tok:24.764.token4	Τροίηνδ’	Τροίηνδ’	no_match_in_morph_dict
