@@ -60,6 +60,7 @@ form
 *oi)/tas
 *oi)/ths
 *paia/n
+*palla/s
 *peleia/dwn
 *pleurw=ni
 *poseida/wna
@@ -136,6 +137,7 @@ au)/cei
 au)/ra
 au)/rion
 au)/te
+au)/tws
 au(/th
 au)=
 au)=qis
@@ -237,6 +239,7 @@ geraie/
 gei/tona/s
 ghgenh/s
 glaukh=s
+gluku/s
 glwxi=ni
 glw/sshs
 glw=ssan
@@ -330,6 +333,7 @@ dierroi/zhsen
 diei/poim'
 dihi+/stwse
 dikaioi=s
+diolou=s'
 diplh=
 dissai=sin
 dissw=n
@@ -512,6 +516,7 @@ ei)/rgei
 ei)/rgetai
 ei)/rhkas
 ei)/rhken
+ei)/ruson
 ei)/sw
 ei)/s'
 ei)/te
@@ -785,6 +790,7 @@ klu/w
 klu/wn
 klh|zo/menoi
 klh/|zetai
+klh=|dos
 klu=qi/
 knw/dal'
 koinwnou=sa
@@ -943,6 +949,7 @@ lugi/zetai
 lumanth/n
 luth/rion
 lwbhto/n
+lwba=tai
 la/boi
 la/bw
 la/bh|
@@ -1085,6 +1092,7 @@ ma/taion
 ma/taios
 ma/taio/s
 ma/thn
+ma/thr
 ma/xhs
 me/ga
 me/gas
@@ -1232,6 +1240,7 @@ oi)ktrai/
 oi)ktra/
 oi)ktro/n
 oi)ktrw=s
+oi)kti/ras
 oi)kti/sai
 oi)kh/tores
 oi)kh/twr
@@ -1403,6 +1412,7 @@ perissa/
 peroni/s
 peri/
 pesei=
+pesou=san
 petrai=a
 peuki/nhs
 pefuke/nai
@@ -1824,6 +1834,7 @@ sf'
 sxedo/n
 sxetliw/tata/
 swqe/nt'
+sa/
 sa/rkas
 sa/fa
 se/
@@ -2185,6 +2196,7 @@ fu/lasse
 fu/santes
 fu/santos
 fu/sin
+fu/tor'
 fu=sa
 xalepw/tata
 xalke/w|
@@ -2285,6 +2297,7 @@ a)gnwmosu/nhn
 a)gnw/mona
 a)gorai/
 a)gora=|
+a)gri/a
 a)gri/an
 a)gxisth=ra
 a)gxou=
@@ -2306,6 +2319,7 @@ a)hdw/n
 a)qumw=
 a)kinh/tou
 a)koi/tan
+a)kou=
 a)kta/n
 a)kth/
 a)kti/s
@@ -2371,6 +2385,7 @@ a)ndro/s
 a)ndrw=n
 a)neilo/mhn
 a)nemo/essa/
+a)nepi/fqonon
 a)nhufh/mhsen
 a)nqrw/poisi
 a)nqrw/pwn
@@ -2428,6 +2443,7 @@ a)polei=s
 a)postei/xousa
 a)posth/tw
 a)potru/ein
+a)poti/batos
 a)pofqi/sai
 a)poi/seis
 a)poi/xetai
@@ -2509,6 +2525,7 @@ a)/dhlon
 a)/eql'
 a)/elpton
 a)/zhlon
+a)/qeos
 a)/qikton
 a)/qlion
 a)/qlwn
@@ -2592,6 +2609,7 @@ a)/far
 a)/fraston
 a)/fukt'
 a)/xnan
+a)/xos
 a)/yorron
 a)/yofon
 a(/
@@ -2622,6 +2640,7 @@ a)=ron
 *)/artemin
 *(/aida
 *(/aidan
+*(/aidas
 *(/aidou
 *(/alion
 e)ggegramme/nhn
@@ -2825,6 +2844,7 @@ e)pe/bale
 e)pe/mole
 e)pe/rxetai
 e)pi/
+e)pi/doimi
 e)pi/ponon
 e)pi/stamai
 e)pi/stamai/
@@ -2877,6 +2897,7 @@ e)xqra=s
 e)xqi/stoisi
 e)xrh=to
 e)xi/dnhs
+e)xo/lwsen
 e)a/n
 e)a/sqw
 e)a=q'
@@ -3336,6 +3357,7 @@ w)rfanisme/nos
 w(rma=t'
 w(s
 w(sau/tws
+w)/lesen
 w)/lluto
 w)/moi
 w)/mois

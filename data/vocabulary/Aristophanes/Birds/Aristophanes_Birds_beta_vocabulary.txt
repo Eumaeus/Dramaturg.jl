@@ -241,6 +241,7 @@ ai(/
 ai)=re
 ai(=s
 au)da/n
+au)lei=
 au)lo/n
 au)lh=|
 au)lw=nas

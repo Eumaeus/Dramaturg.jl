@@ -885,6 +885,7 @@ ka/toid'
 ka/toisqa
 ka/twqen
 ke/klhso
+ke/leuqon
 ke/ntron
 ke/rdos
 kh/dei
@@ -1822,6 +1823,7 @@ soi=s
 sou=
 speu/dein
 spoudh/
+spoudh=|
 spe/ndein
 spe/rm'
 spo/ron
@@ -3125,6 +3127,7 @@ e(/n
 e(/na
 e(/cein
 e(/ceis
+e(/rpeis
 e(/rpete
 e(/rpontos
 e(/rph|s

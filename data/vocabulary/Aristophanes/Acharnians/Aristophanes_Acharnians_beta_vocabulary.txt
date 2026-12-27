@@ -426,6 +426,7 @@ diafqerw=
 didome/nou
 dida/cein
 dida/skalos
+dida/skwn
 dido/asin
 didw=|
 didw=|s
@@ -762,6 +763,7 @@ kisti/dos
 kixla=n
 kixlw=n
 kleino/n
+kleyu/dran
 kla/ein
 kla/wn
 kle/os
@@ -1497,6 +1499,7 @@ prokaloume/nou
 prokalou=ntai
 prosagoreu/ein
 prosaitw=n
+prosalisko/meqa
 prosbalei=n
 prosdokw=n
 prosdokw=si
@@ -2789,6 +2792,7 @@ e)pi/kwpos
 e)pi/nomen
 e)pi/chnon
 e)pi/stamai
+e)pi/wmen
 e)po/qoun
 e)pu/llia
 e)pa/|ceien

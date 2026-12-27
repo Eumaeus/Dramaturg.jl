@@ -21,6 +21,7 @@ form	token_urn	expanded_form	presentation_form
 καθ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:5.11.token12	κατά	κατά
 καθ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:12.25.token11	κατά	κατά
 καθ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:12.25.token21	κατά	κατά
+καθ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.55.token21	κατά	κατά
 κατ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:1.20.token8	κατά	κατά
 κατ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:2.12.token3	κατά	κατά
 κατ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:2.13.token8	κατά	κατά
@@ -61,6 +62,7 @@ form	token_urn	expanded_form	presentation_form
 μετ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.38.token18	μετά	μετά
 μετ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.40.token21	μετά	μετά
 μετ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.47.token12	μετά	μετά
+μετ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:27.54.token6	μετά	μετά
 οὐδ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:24.21.token17	οὐδέ	οὐδέ
 παρ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:2.4.token11	παρά	παρά
 παρ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:2.7.token8	παρά	παρά
@@ -98,6 +100,7 @@ form	token_urn	expanded_form	presentation_form
 ἀπ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:25.41.token8	ἀπό	ἀπό
 ἀπ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.29.token8	ἀπό	ἀπό
 ἀπ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.39.token19	ἀπό	ἀπό
+ἀπ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:26.64.token12	ἀπό	ἀπό
 ἀπ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:27.51.token9	ἀπό	ἀπό
 ἀφ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:21.43.token7		ἀφ’
 ἐπ’	urn:cts:greekLit:tlg0031.tlg001.wh.tok:3.17.token15		ἐπ’
