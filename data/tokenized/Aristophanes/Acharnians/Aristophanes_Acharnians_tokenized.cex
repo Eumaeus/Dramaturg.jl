@@ -1779,6 +1779,7 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:211.1.text.token8#ὅτ’
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:211.1.text.token9#ἐγὼ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:211.1.text.token10#φέρων
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:211.1.text.token11#ἀνθράκων
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:211.1.text.token12#φορτίον
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:215.1.speaker.token1#Χορός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:215.1.text.token1#ἠκολούθουν
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:215.1.text.token2#Φαΰλλῳ
@@ -5111,6 +5112,8 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:627.1.text.token5#ἀλλ’
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:627.1.text.token6#ἀποδύντες
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:627.1.text.token7#τοῖς
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:627.1.text.token8#ἀναπαίστοις
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:627.1.text.token9#ἐπίωμεν
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:627.1.text.token10#.
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:628.1.speaker.token1#Χορός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:628.1.text.token1#ἐξ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:628.1.text.token2#οὗ
@@ -5406,6 +5409,8 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:656.1.text.token6#ἀγάθ’
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:656.1.text.token7#,
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:656.1.text.token8#ὥστ’
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:656.1.text.token9#εὐδαίμονας
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:656.1.text.token10#εἶναι
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:656.1.text.token11#,
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:657.1.speaker.token1#Χορός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:657.1.text.token1#οὐ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:657.1.text.token2#θωπεύων
@@ -5424,6 +5429,8 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:658.1.text.token5#,
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:658.1.text.token6#ἀλλὰ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:658.1.text.token7#τὰ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:658.1.text.token8#βέλτιστα
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:658.1.text.token9#διδάσκων
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:658.1.text.token10#.
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:659.1.speaker.token1#Χορός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:659.1.text.token1#πρὸς
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:659.1.text.token2#ταῦτα
@@ -5673,6 +5680,8 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:692.1.text.token6#ἀπολέσαι
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:692.1.text.token7#πολιὸν
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:692.1.text.token8#ἄνδρα
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:692.1.text.token9#περὶ
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:692.1.text.token10#κλεψύδραν
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:692.1.text.token11#,
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:695.1.speaker.token1#Χορός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:695.1.text.token1#πολλὰ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:695.1.text.token2#δὴ
@@ -5716,6 +5725,8 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:700.1.text.token6#σφόδρα
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:700.1.text.token7#διωκόμεθα
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:700.1.text.token8#,
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:700.1.text.token9#κᾆτα
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:700.1.text.token10#προσαλισκόμεθα
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:700.1.text.token11#.
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:702.1.speaker.token1#Χορός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:702.1.text.token1#πρὸς
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:702.1.text.token2#τάδε
@@ -6120,10 +6131,10 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token2#;
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token3#ἀνὴρ
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token4#Μεγαρικός
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token5#;
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.speaker.token1#Μεγαρεύς
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token1#ἀγορασοῦντες
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2#ἵκομες
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token3#.
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.speaker.token1#Μεγαρεύς
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.text.token1#ἀγορασοῦντες
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.text.token2#ἵκομες
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.text.token3#.
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:751.1.speaker.token1#Δικαιόπολις
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:751.1.text.token1#πῶς
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:751.1.text.token2#ἔχετε

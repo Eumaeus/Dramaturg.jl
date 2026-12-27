@@ -800,7 +800,7 @@ urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:102.1.text.token2#οἰκτρῶς
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:102.1.text.token3#τε
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:102.1.text.token4#θανόντος
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:102.1.text.token5#.
-:103.1.speaker.token1#Ἠλέκτρα
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:103.1.speaker.token1#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:103.1.text.token1#ἀλλ’
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:103.1.text.token2#οὐ
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:103.1.text.token3#μὲν
@@ -9580,6 +9580,12 @@ urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.1.text.token3#,
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.1.text.token4#ὦ
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.1.text.token5#παῖ
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.1.text.token6#;
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.2.speaker.token1#Ὀρέστης
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.2.text.token1#ψεῦδος
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.2.text.token2#οὐδὲν
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.2.text.token3#ὧν
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.2.text.token4#λέγω
+urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1220.2.text.token5#.
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1221.1.speaker.token1#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1221.1.text.token1#ἦ
 urn:cts:greekLit:tlg0011.tlg005.fu-sp.tok:1221.1.text.token2#ζῇ
