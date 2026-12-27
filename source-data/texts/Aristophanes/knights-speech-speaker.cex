@@ -42,10 +42,10 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:12.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:12.1.text#σωτηρίαν νῷν, ἀλλὰ μὴ κλάειν ἔτι;
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:13.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:13.1.text#τίς οὖν γένοιτ' ἄν;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 13.2.speaker#Δημοσθένης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 13.2.text#λέγε σύ.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 13.3.speaker#Νικίας
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 13.3.text#σὺ μὲν οὖν μοι λέγε,
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:13.2.speaker#Δημοσθένης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:13.2.text#λέγε σύ.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:13.3.speaker#Νικίας
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:13.3.text#σὺ μὲν οὖν μοι λέγε,
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:14.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:14.1.text#ἵνα μὴ μάχωμαι.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:14.2.speaker#Δημοσθένης
@@ -70,10 +70,10 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:22.2.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:22.2.text#ἐξόπισθε νῦν
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:23.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:23.1.text#αὐτὸ φάθι τοῦ μόλωμεν.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 23.2.speaker#Δημοσθένης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 23.2.text#αὐτό.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 23.3.speaker#Νικίας
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 23.3.text#πάνυ καλῶς.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:23.2.speaker#Δημοσθένης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:23.2.text#αὐτό.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:23.3.speaker#Νικίας
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:23.3.text#πάνυ καλῶς.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:24.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:24.1.text#ὥσπερ δεφόμενος νῦν ἀτρέμα πρῶτον λέγε
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:25.1.speaker#Νικίας
@@ -296,10 +296,10 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:122.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:122.1.text#ἐν τοῖς λογίοις ἔνεστιν "ἑτέραν ἔγχεον;"
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:123.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:123.1.text#ὦ Βάκι.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 123.2.speaker#Νικίας
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 123.2.text#τί ἔστι;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 123.3.speaker#Δημοσθένης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 123.3.text#δὸς τὸ ποτήριον ταχύ.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:123.2.speaker#Νικίας
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:123.2.text#τί ἔστι;
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:123.3.speaker#Δημοσθένης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:123.3.text#δὸς τὸ ποτήριον ταχύ.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:124.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:124.1.text#πολλῷ γ' ὁ Βάκις ἐχρῆτο τῷ ποτηρίῳ.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:125.1.speaker#Δημοσθένης
@@ -336,20 +336,20 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:138.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:138.1.text#τὸν προβατοπώλην ἦν ἄρ' ἀπολέσθαι χρεὼν
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:139.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:139.1.text#ὑπὸ βυρσοπώλου;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 139.2.speaker#Δημοσθένης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 139.2.text#νὴ Δί'.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 139.3.speaker#Νικίας
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 139.3.text#οἴμοι δείλαιος.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:139.2.speaker#Δημοσθένης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:139.2.text#νὴ Δί'.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:139.3.speaker#Νικίας
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:139.3.text#οἴμοι δείλαιος.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:140.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:140.1.text#πόθεν οὖν ἂν ἔτι γένοιτο πώλης εἶς μόνος;
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:141.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:141.1.text#ἔτ' ἐστὶν εἷς ὑπερφυᾶ τέχνην ἔχων.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:142.1.speaker#Νικίας
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:142.1.text#εἴπ', ἀντιβολῶ, τίς ἐστιν;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 142.2.speaker#Δημοσθένης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 142.2.text#εἴπω;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 142.3.speaker#Νικίας
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 142.3.text#νὴ Δία.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:142.2.speaker#Δημοσθένης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:142.2.text#εἴπω;
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:142.3.speaker#Νικίας
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:142.3.text#νὴ Δία.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:143.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:143.1.text#ἀλλαντοπώλης ἔσθ' ὁ τοῦτον ἐξολῶν.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:144.1.speaker#Νικίας
@@ -760,12 +760,12 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:337.1.speaker#Χορός
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:337.1.text#ἐὰν δὲ μὴ ταύτῃ γ' ὑπείκῃ, λέγ' ὅτι κἀκ πονηρῶν.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.1.speaker#Κλέων
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.1.text#οὐκ αὖ μ' ἐάσεις;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 338.2.speaker#Ἀλλαντοπώλης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 338.2.text#μὰ Δία.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 338.3.speaker#Κλέων
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 338.3.text#ναὶ μὰ Δία.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 338.4.speaker#Ἀλλαντοπώλης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 338.4.text#μὰ τὸν Ποσειδῶ.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.2.speaker#Ἀλλαντοπώλης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.2.text#μὰ Δία.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.3.speaker#Κλέων
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.3.text#ναὶ μὰ Δία.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.4.speaker#Ἀλλαντοπώλης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:338.4.text#μὰ τὸν Ποσειδῶ.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:339.1.speaker#Ἀλλαντοπώλης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:339.1.text#ἀλλ' αὐτὸ περὶ τοῦ πρότερος εἰπεῖν πρῶτα διαμαχοῦμαι.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:340.1.speaker#Κλέων
@@ -1086,10 +1086,10 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:494.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:494.1.text#ἵν' ἄμεινον ὦ τᾶν ἐσκοροδισμένος μάχῃ.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:495.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:495.1.text#καὶ σπεῦδε ταχέως.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 495.2.speaker#Ἀλλαντοπώλης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 495.2.text#ταῦτα δρῶ.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 495.3.speaker#Δημοσθένης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 495.3.text#μέμνησό νυν
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:495.2.speaker#Ἀλλαντοπώλης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:495.2.text#ταῦτα δρῶ.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:495.3.speaker#Δημοσθένης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:495.3.text#μέμνησό νυν
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:496.1.speaker#Δημοσθένης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:496.1.text#δάκνειν διαβάλλειν, τοὺς λόφους κατεσθίειν,
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:497.1.speaker#Δημοσθένης
@@ -2044,10 +2044,10 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:956.1.speaker#Ἀλλαντοπώλης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:956.1.text#λάρος κεχηνὼς ἐπὶ πέτρας δημηγορῶν.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:957.1.speaker#Δῆμος
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:957.1.text#αἰβοῖ τάλας.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 957.2.speaker#Ἀλλαντοπώλης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 957.2.text#τί ἔστιν;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 957.3.speaker#Δῆμος
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 957.3.text#ἀπόφερ' ἐκποδών.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:957.2.speaker#Ἀλλαντοπώλης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:957.2.text#τί ἔστιν;
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:957.3.speaker#Δῆμος
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:957.3.text#ἀπόφερ' ἐκποδών.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:958.1.speaker#Δῆμος
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:958.1.text#οὐ τὸν ἐμὸν εἶχεν ἀλλὰ τὸν Κλεωνύμου.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:959.1.speaker#Δῆμος
@@ -2140,12 +2140,12 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:998.1.speaker#Ἀλλαντοπώλης
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:998.1.text#οἴμ' ὡς χεσείω, κοὐχ ἅπαντας ἐκφέρω.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.1.speaker#Δῆμος
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.1.text#ταυτὶ τί ἔστι;
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 999.2.speaker#Κλέων
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 999.2.text#λόγια.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 999.3.speaker#Δῆμος
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 999.3.text#πάντ';
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 999.4.speaker#Κλέων
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 999.4.text#ἐθαύμασας;
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.2.speaker#Κλέων
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.2.text#λόγια.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.3.speaker#Δῆμος
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.3.text#πάντ';
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.4.speaker#Κλέων
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:999.4.text#ἐθαύμασας;
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1000.1.speaker#Κλέων
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1000.1.text#καὶ νὴ Δί' ἔτι γέ μοὔστι κιβωτὸς πλέα.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1001.1.speaker#Ἀλλαντοπώλης
@@ -2498,12 +2498,12 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp:1160.2.speaker#Δῆμος
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1160.2.text#δρᾶν ταῦτα χρή.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.1.speaker#Δῆμος
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.1.text#ἄπιτον.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 1161.2.speaker#Κλέων καὶ Ἀλλαντοπώλης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 1161.2.text#ἰδού.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 1161.3.speaker#Δῆμος
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 1161.3.text#θέοιτ' ἄν.
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 1161.4.speaker#Ἀλλαντοπώλης
-urn:cts:greekLit:tlg0019.tlg002.fu-sp: 1161.4.text#ὑποθεῖν οὐκ ἐῶ.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.2.speaker#Κλέων καὶ Ἀλλαντοπώλης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.2.text#ἰδού.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.3.speaker#Δῆμος
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.3.text#θέοιτ' ἄν.
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.4.speaker#Ἀλλαντοπώλης
+urn:cts:greekLit:tlg0019.tlg002.fu-sp:1161.4.text#ὑποθεῖν οὐκ ἐῶ.
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1162.1.speaker#Δῆμος
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1162.1.text#ἀλλ' ἢ μεγάλως εὐδαιμονήσω τήμερον
 urn:cts:greekLit:tlg0019.tlg002.fu-sp:1163.1.speaker#Δῆμος

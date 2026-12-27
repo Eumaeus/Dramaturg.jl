@@ -9,7 +9,7 @@ license#Creative Commons Attribution Share Alike
 
 #!ctscatalog
 urn#citationScheme#groupName#workTitle#versionLabel#exemplarLabel#online#lang
-urn:cts:greekLit:tlg0011.tlg006.fu-sp::#line/speaker,line/speech#Sophocles#Philoctetes#Furman University, after F.W. Hall and W.M. Geldart (1907). Citable by speech, speaker, and dialog##true#grc
+urn:cts:greekLit:tlg0011.tlg006.fu-sp:#line/speaker,line/speech#Sophocles#Philoctetes#Furman University, after F.W. Hall and W.M. Geldart (1907). Citable by speech, speaker, and dialog##true#grc
 
 
 #!ctsdata
@@ -283,7 +283,6 @@ urn:cts:greekLit:tlg0011.tlg006.fu-sp:133.1.speaker#Ὀδυσσεύς
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:133.1.text#Ἑρμῆς δ' ὁ πέμπων δόλιος ἡγήσαιτο νῷν
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:134.1.speaker#Ὀδυσσεύς
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:134.1.text#Νίκη τ' Ἀθάνα Πολιάς, ἣ σῴζει μ' ἀεί.
-      
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:135.1.speaker#Χορός
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:135.1.text#τί χρὴ τί χρή με, δέσποτ', ἐν ξένᾳ ξένον
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:136.1.speaker#Χορός
@@ -1964,7 +1963,6 @@ urn:cts:greekLit:tlg0011.tlg006.fu-sp:984.1.speaker#Φιλοκτήτης
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:984.1.text#ἔμ', ὦ κακῶν κάκιστε καὶ τολμήστατε, 
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:985.1.speaker#Φιλοκτήτης
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:985.1.text#οἵδ' ἐκ βίας ἄξουσιν;
- 
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:985.2.speaker#Ὀδυσσεύς
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:985.2.text#ἢν μὴ ἕρπῃς ἑκών.
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:986.1.speaker#Φιλοκτήτης
@@ -2417,7 +2415,8 @@ urn:cts:greekLit:tlg0011.tlg006.fu-sp:1219.1.speaker#Χορός
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:1219.1.text#Ὀδυσσέα στείχοντα τόν τ' Ἀχιλλέως
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:1220.1.speaker#Χορός
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:1220.1.text#γόνον πρὸς ἡμᾶς δεῦρ' ἰόντ' ἐλεύσσομεν.
-<l speaker="Ὀδυσσεύς"1222.1">κέλευθον ἕρπεις ὧδε σὺν σπουδῇ ταχύς;
+urn:cts:greekLit:tlg0011.tlg006.fu-sp:1222.1.speaker#Ὀδυσσεύς
+urn:cts:greekLit:tlg0011.tlg006.fu-sp:1222.1.text#κέλευθον ἕρπεις ὧδε σὺν σπουδῇ ταχύς;
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:1223.1.speaker#Νεοπτόλεμος
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:1223.1.text#λύσων ὅσ' ἐξήμαρτον ἐν τῷ πρὶν χρόνῳ.
 urn:cts:greekLit:tlg0011.tlg006.fu-sp:1224.1.speaker#Ὀδυσσεύς

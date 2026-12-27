@@ -472,8 +472,8 @@ urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.1.speaker#Χορός
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.1.text#ἐκ σέθεν ἂν πυθοίμεθ' αὐδάν;
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.2.speaker#Ἴων
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.2.text#τίνα τήνδε θέλεις;
-urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.2.speaker#Χορός
-urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.2.text#ἆρ' ὄντως μέσον ὀμφαλὸν
+urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.3.speaker#Χορός
+urn:cts:greekLit:tlg0006.tlg010.fu-sp:223.3.text#ἆρ' ὄντως μέσον ὀμφαλὸν
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:224.1.speaker#Χορός
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:224.1.text#γᾶς Φοίβου κατέχει δόμος;
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:224.2.speaker#Ἴων
@@ -1636,8 +1636,8 @@ urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.1.speaker#Κρέουσα
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.1.text#ἐγὼ συμφορᾶς, ἔλαβον ἔπαθον ἄχος
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.2.speaker#Κρέουσα
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.2.text#ἀβίοτον, φίλαι.
-urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.2.speaker#Κρέουσα
-urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.2.text#διοιχόμεσθα.
+urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.3.speaker#Κρέουσα
+urn:cts:greekLit:tlg0006.tlg010.fu-sp:764.3.text#διοιχόμεσθα.
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:765.1.speaker#Πρεσβύτης
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:765.1.text#τέκνον.
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:765.2.speaker#Κρέουσα
@@ -3392,6 +3392,3 @@ urn:cts:greekLit:tlg0006.tlg010.fu-sp:1621.1.speaker#Χορός
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:1621.1.text#ἐς τέλος γὰρ οἱ μὲν ἐσθλοὶ τυγχάνουσιν ἀξίων,
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:1622.1.speaker#Χορός
 urn:cts:greekLit:tlg0006.tlg010.fu-sp:1622.1.text#οἱ κακοὶ δ', ὥσπερ πεφύκασ', οὔποτ' εὖ πράξειαν ἄν.
-</body>
-</text>
-</TEI>

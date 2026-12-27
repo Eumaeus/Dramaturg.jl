@@ -9,7 +9,7 @@ license#Creative Commons Attribution Share Alike
 
 #!ctscatalog
 urn#citationScheme#groupName#workTitle#versionLabel#exemplarLabel#online#lang
-urn:cts:greekLit:tlg0011.tlg007.fu-sp::#line/speaker,line/speech#Sophocles#Oedipous at Colonus#Furman University, after F.W. Hall and W.M. Geldart (1907). Citable by speech, speaker, and dialog##true#grc
+urn:cts:greekLit:tlg0011.tlg007.fu-sp:#line/speaker,line/speech#Sophocles#Oedipous at Colonus#Furman University, after F.W. Hall and W.M. Geldart (1907). Citable by speech, speaker, and dialog##true#grc
 
 #!ctsdata
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1.1.speaker#Οἰδίπους
@@ -458,7 +458,6 @@ urn:cts:greekLit:tlg0011.tlg007.fu-sp:220.1.speaker#Οἰδίπους
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:220.1.text#Λαΐου ἴστε τιν';
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:220.2.speaker#Χορός
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:220.2.text#ὢ ἰοὺ ἰού.
- 
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:221.1.speaker#Οἰδίπους
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:221.1.text#τό τε Λαβδακιδᾶν γένος;
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:221.2.speaker#Χορός
@@ -1387,7 +1386,6 @@ urn:cts:greekLit:tlg0011.tlg007.fu-sp:655.2.speaker#Θησεύς
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:655.2.text#τοὐμὸν οὐκ ὀκνεῖ κέαρ.
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:656.1.speaker#Οἰδίπους
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:656.1.text#οὐκ οἶσθ' ἀπειλὰς
- 
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:656.2.speaker#Θησεύς
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:656.2.text#οἶδ' ἐγώ σε μή τινα
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:657.1.speaker#Θησεύς
@@ -3574,7 +3572,8 @@ urn:cts:greekLit:tlg0011.tlg007.fu-sp:1744.1.speaker#Ἀντιγόνη
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1744.1.text#μόγος ἔχει.
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1744.2.speaker#Χορός
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1744.2.text#καὶ πάρος ἐπεῖχε.
-<l speaker="Ἀντιγόνη" n="1745.1" part="F">τοτὲ μὲν ἄπορα, τοτὲ δ' ὕπερθεν.
+urn:cts:greekLit:tlg0011.tlg007.fu-sp:1745.1.speaker#Ἀντιγόνη
+urn:cts:greekLit:tlg0011.tlg007.fu-sp:1745.1.text#τοτὲ μὲν ἄπορα, τοτὲ δ' ὕπερθεν.
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1746.1.speaker#Χορός
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1746.1.text#μέγ' ἄρα πέλαγος ἐλάχετόν τι.
 urn:cts:greekLit:tlg0011.tlg007.fu-sp:1747.1.speaker#Ἀντιγόνη
