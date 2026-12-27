@@ -19469,13 +19469,10 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.1.text.token2	urn:cite2:fufolio:gre
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.1.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260607T0312404138
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.1.text.token3	urn:cite2:fufolio:greekmorph.2026a:20260607T03125138439
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.1.text.token3	urn:cite2:fufolio:greekmorph.2026a:20260607T03125138440
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260607T0312442380
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130032
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130033
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260607T03124010254
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260607T03124010255
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256136405
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256136406
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130117
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130118
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130119
@@ -19484,7 +19481,6 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:gre
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130122
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130123
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130124
-urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256138656
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token3	urn:cite2:fufolio:greekmorph.2026a:20260607T0312405369
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:75.2.text.token3	urn:cite2:fufolio:greekmorph.2026a:20260607T0312405370
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130032
@@ -19497,6 +19493,10 @@ urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token1	urn:cite2:fufolio:gr
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260607T0312406401
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token3	urn:cite2:fufolio:greekmorph.2026a:20260607T0312407586
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.1.text.token4	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130204
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260607T0312442380
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256136405
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256136406
+urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:750.2.text.token2	urn:cite2:fufolio:greekmorph.2026a:20260610T1256138656
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:751.1.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130032
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:751.1.speaker.token1	urn:cite2:fufolio:greekmorph.2026a:20260610T1256130033
 urn:cts:greekLit:tlg0019.tlg001.fu-sp.tok:751.1.text.token1	urn:cite2:fufolio:greekmorph.2026a:20260607T0312405431
