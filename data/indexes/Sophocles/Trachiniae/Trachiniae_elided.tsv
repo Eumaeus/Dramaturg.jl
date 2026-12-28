@@ -48,6 +48,7 @@ form	token_urn	expanded_form	presentation_form
 δείν’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:723.1.text.token4		δείν’
 δεῦρ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:342.1.text.token4	δεῦρο	δεῦρο
 διείποιμ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:22.1.text.token3		διείποιμ’
+διολοῦσ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1027.1.text.token1		διολοῦσ’
 δι’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:864.1.text.token2	διά	διά
 δι’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1019.1.text.token4	διά	διά
 δραστέ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1204.1.text.token2		δραστέ’
@@ -166,6 +167,8 @@ form	token_urn	expanded_form	presentation_form
 δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:968.1.text.token2	δέ	δέ
 δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:987.1.text.token2	δέ	δέ
 δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1021.1.text.token2	δέ	δέ
+δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1026.1.text.token2	δέ	δέ
+δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1035.1.text.token7	δέ	δέ
 δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1075.1.text.token2	δέ	δέ
 δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1103.1.text.token2	δέ	δέ
 δ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1135.1.text.token6	δέ	δέ
@@ -289,6 +292,9 @@ form	token_urn	expanded_form	presentation_form
 μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:996.1.text.token2	με	με
 μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1005.1.text.token2	με	με
 μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1008.1.text.token2	με	με
+μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1031.1.text.token6	με	με
+μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1035.1.text.token11	με	με
+μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1040.1.text.token6	με	με
 μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1041.1.text.token7	με	με
 μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1083.1.text.token6	με	με
 μ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1085.1.text.token5	με	με
@@ -583,6 +589,7 @@ form	token_urn	expanded_form	presentation_form
 φέρ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:890.1.text.token6	φέρε	φέρε
 φίλτατ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:232.1.text.token2		φίλτατ’
 φύλακ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1100.1.text.token3		φύλακ’
+φύτορ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1032.1.text.token2		φύτορ’
 χαίρεθ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:921.1.text.token4		χαίρεθ’
 χαίροιμ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:293.1.text.token5		χαίροιμ’
 χρήστ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1137.1.text.token1		χρήστ’
@@ -788,6 +795,8 @@ form	token_urn	expanded_form	presentation_form
 ὥστ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:705.1.text.token1	ὥστε	ὥστε
 ὥστ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:943.1.text.token5	ὥστε	ὥστε
 ὥστ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1152.1.text.token3	ὥστε	ὥστε
+ὧδ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1036.1.text.token6		ὧδ’
+ὧδ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1040.1.text.token3		ὧδ’
 ὧδ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1103.1.text.token3		ὧδ’
 ὧδ’	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:1231.1.text.token3		ὧδ’
 ’βόησε	urn:cts:greekLit:tlg0011.tlg001.fu-sp.tok:772.1.text.token3		’βόησε

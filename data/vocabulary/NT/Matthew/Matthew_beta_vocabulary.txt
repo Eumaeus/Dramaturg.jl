@@ -28,6 +28,7 @@ form
 *galilai/a
 *galilai/an
 *galilai/as
+*galilai/ou
 *galilai/a|
 *geqshmanei/
 *genea/
@@ -52,6 +53,7 @@ form
 *dh/santes
 *do/s
 *do/te
+*du/namai
 *dw=ron
 *ei)
 *ei)dw/s
@@ -87,6 +89,7 @@ form
 *kaqi/sate
 *kaisari/as
 *kaia/fa
+*kaia/fan
 *kakou/s
 *kananai=os
 *kataba/ntos
@@ -142,6 +145,7 @@ form
 *nazara/
 *nazare/q
 *nazare/t
+*nazwrai/ou
 *nazwrai=os
 *nai/
 *nefqalei/m
@@ -154,6 +158,7 @@ form
 *ou)ai/
 *ou)dei/s
 *ou)de/
+*ou)de/n
 *ou)de/pote
 *ou)k
 *ou)ri/ou
@@ -167,6 +172,7 @@ form
 *pata/cw
 *pate/ra
 *peila/tw|
+*peila=ton
 *peila=tos
 *peripatw=n
 *peri/
@@ -185,8 +191,10 @@ form
 *pou=
 *proseuxo/menoi
 *prose/xete
+*profh/teuson
 *prwi/
 *prwi/as
+*pri/n
 *pa/lin
 *pa/nta
 *pa/ntes
@@ -306,6 +314,8 @@ ai(=ma/
 ai(=s
 au)lhta/s
 au)lh/n
+au)lh=s
+au)lh=|
 au)chqh=|
 au)ca/nousin
 au)ta
@@ -374,6 +384,7 @@ bia/zetai
 blasfhmei=
 blasfhmi/a
 blasfhmi/ai
+blasfhmi/an
 blhqei/sh|
 blhqe/n
 blhqh/sh|
@@ -449,6 +460,7 @@ gee/nnhs
 gee/nnh|
 geu/swntai
 ginwske/tw
+gino/mena
 ginw/skei
 ginw/sketai
 ginw/skete
@@ -463,6 +475,7 @@ grammateu/s
 grammatei=s
 grammateu=sin
 grammate/wn
+grafai/
 grafai=s
 grafa/s
 grhgorei=te
@@ -475,6 +488,7 @@ gunaikw=n
 gunaici/n
 gunai=ka
 gunai=kas
+gunai=kes
 gunai=ka/
 gunh/
 gwni/ais
@@ -552,6 +566,7 @@ diabo/lw|
 diaqh/khs
 diakaqariei=
 diakonhqh=nai
+diakonou=sai
 diakonh=sai
 diakriqh=te
 diakri/nein
@@ -615,6 +630,7 @@ diwko/ntwn
 dia/
 dia/bolos
 dia/konos
+die/rhcen
 die/rxetai
 dio/
 diw/kwsin
@@ -623,6 +639,7 @@ diw/cwsin
 doqh/setai
 doqh=nai
 dokei=
+dokei=s
 dokei=te
 dokou=sin
 doko/n
@@ -703,6 +720,7 @@ dw/rw|
 dw/sei
 dw/sousin
 dw/sw
+dh=lo/n
 dw=ra
 dw=ron
 dw=ro/n
@@ -721,6 +739,7 @@ ei)pe/
 ei)po/n
 ei)po/ntos
 ei)pw/n
+ei)rhko/tos
 ei)rhnopoioi/
 ei)rh/nh
 ei)rh/nhn
@@ -822,11 +841,13 @@ zu/mh|
 zw/nas
 zw/nhn
 zw/ntwn
+zw=n
 zw=ntos
 hu)li/sqh
 qala/sshs
 qala/ssh|
 qanatw/sousin
+qanatw/swsin
 qanatw=sai
 qana/tou
 qana/tw|
@@ -849,6 +870,7 @@ qeristai=s
 qeri/zousin
 qeri/zw
 qeri/zwn
+qewrou=sai
 qewrh=sai
 qea/sasqai
 qea/sasqai/
@@ -908,6 +930,7 @@ qu/gater
 qu/ra
 qu/rais
 qu/ran
+qu/ra|
 qh=lu
 qw=
 kaqaroi/
@@ -916,6 +939,7 @@ kaqari/zontai
 kaqari/sai
 kaqari/sqhti
 kaqaro/n
+kaqara=|
 kaqeu/dei
 kaqeu/dein
 kaqeu/dontas
@@ -926,6 +950,7 @@ kaqhme/nw|
 kaqa/
 kaqa/rison
 kaqe/dras
+kaqh/menai
 kaqh/menoi
 kaqh/menon
 kaqh/menos
@@ -941,6 +966,7 @@ kaqh=sqai
 kainou/s
 kaina/
 kaino/n
+kainw=|
 kairoi=s
 kairou=
 kairo/s
@@ -985,6 +1011,7 @@ kataba/s
 kataba/tw
 katabh/sh|
 katadikasqh/sh|
+kataqemati/zein
 katakai/etai
 katakau/sei
 katakau=sai
@@ -1046,6 +1073,7 @@ kekalumme/non
 keklhme/noi
 keklhme/nois
 keklhme/nous
+kekoimhme/nwn
 kekoniame/nois
 kekosmhme/non
 kekrumme/na
@@ -1093,6 +1121,7 @@ kle/ptai
 kle/pths
 kle/ptousin
 kle/yeis
+kle/ywsin
 kli/banon
 kli/nhn
 kli/nhs
@@ -1117,6 +1146,7 @@ korasi/w|
 korbana=n
 kora/sion
 kosmei=te
+koustwdi/an
 koustwdi/as
 kofi/nous
 kraspe/dou
@@ -1182,6 +1212,7 @@ ka/mhlon
 ka/minon
 ka/rfos
 ka/tw
+ke/leuson
 ke/leuso/n
 kh/nsou
 kh/rugma
@@ -1212,6 +1243,7 @@ lalei=
 lalei=n
 lalei=s
 lalhqh/setai
+lalia/
 lalou=n
 lalou=ntas
 lalou=ntes
@@ -1234,6 +1266,7 @@ laxa/nwn
 lao/n
 lao/s
 law=|
+legiw=nas
 legome/nhn
 legome/nou
 lego/menon
@@ -1305,6 +1338,7 @@ lu/tron
 lu/xnon
 lu/xnos
 lh|stai/
+lh|sth/n
 lh|stw=n
 maqhtai/
 maqhtai=s
@@ -1316,6 +1350,7 @@ maqhth/s
 maqhth=|
 maqhtw=n
 makra/n
+makro/qen
 maka/rioi
 maka/rios
 maka/rioi/
@@ -1333,6 +1368,7 @@ mastigw/sete
 mastigw/sousin
 mastigw=sai
 maxairw=n
+maxai/rh|
 me
 megalu/nousi
 mega/la
@@ -1395,6 +1431,7 @@ mish/seis
 mish/sousin
 mnhmei/ou
 mnhmei/wn
+mnhmei/w|
 mnhmei=a
 mnhmoneu/ete
 mnhmo/sunon
@@ -1419,7 +1456,9 @@ ma/gwn
 ma/qete
 ma/thn
 ma/xairan
+ma/xaira/n
 me/ga
+me/gan
 me/gas
 me/lainan
 me/lei
@@ -1524,6 +1563,7 @@ oi)kodomei=te
 oi)kodomou=ntes
 oi)kodoma/s
 oi)kodomh/sw
+oi)kodomh=sai
 oi)kodomw=n
 oi)koume/nh|
 oi)ki/a
@@ -1589,6 +1629,7 @@ paidi/a
 paidi/ois
 paidi/on
 paidi/ou
+paidi/skh
 paidi/wn
 paisi/n
 palaiou/s
@@ -1616,6 +1657,7 @@ paradw/sw
 paradw=sin
 paradw=|
 paraqalassi/an
+parakale/sai
 parakalw=n
 paraklhqh/sontai
 paraklhqh=nai
@@ -1631,6 +1673,8 @@ paralutiko/s
 paralutikw=|
 paraporeuo/menoi
 paraptw/mata
+paraskeuh/n
+parasth/sei
 paraxrh=ma
 parege/nonto
 paredo/qh
@@ -1673,6 +1717,7 @@ pata/cas
 pate/ra
 pate/rwn
 path/r
+pai/sas
 pai=das
 pai=s
 pezh=|
@@ -1729,6 +1774,7 @@ petrw/dh
 pefortisme/noi
 pei/somen
 piei=n
+pikrw=s
 pipto/ntwn
 pisteuo/ntwn
 pisteu/ontes
@@ -1748,12 +1794,14 @@ platei=a
 platu/nousi
 pleura/n
 plei/onas
+plei/w
 plei=on
 plei=stai
 plei=stos
 plei=o/n
 plhqunqh=nai
 plhrwqh=|
+plhrwqw=sin
 plhrw/sate
 plhrw=sai
 plhsi/on
@@ -1763,6 +1811,8 @@ plou/sion
 plou/sios
 plou/tou
 ploi=on
+pla/nh
+pla/nos
 ple/cantes
 plh/n
 plh/reis
@@ -1804,8 +1854,10 @@ poiw=
 poiw=n
 poiw=sin
 pollaplasi/ona
+pollai/
 polloi/
 pollou/s
+polloi=s
 pollou=
 polla/
 polla/kis
@@ -1878,6 +1930,7 @@ proseku/nhsan
 proselqou=sa
 proselqou=sai
 proselqo/ntes
+proselqo/ntwn
 proselqw/n
 proseuxo/menos
 proseuxh=s
@@ -1893,6 +1946,7 @@ proshne/xqhsan
 proshu/cato
 prosqei=nai
 proskalesa/menos
+proskuli/sas
 proskunou=sa
 proskunh/seis
 proskunh/sw
@@ -1953,6 +2007,7 @@ pro/swpa
 pro/swpon
 pro/swpo/n
 prw/th
+prw/ths
 prw/twn
 prw/th|
 prw/tw|
@@ -1968,6 +2023,7 @@ pte/rugas
 ptu/on
 ptw=ma
 ptw=sis
+pulw=na
 pureto/s
 purra/zei
 pure/ssousan
@@ -2063,6 +2119,7 @@ sbe/sei
 se
 seauto/n
 seismoi/
+seismo/n
 seismo/s
 selhniazome/nous
 selhnia/zetai
@@ -2071,6 +2128,7 @@ sesarwme/non
 shmei=a
 shmei=on
 siago/na
+sindo/ni
 sina/pews
 sitista/
 siwph/swsin
@@ -2156,6 +2214,7 @@ sto/matos
 sukh=
 sukh=n
 sukh=s
+sullabei=n
 sulle/getai
 sulle/gontes
 sulle/gousin
@@ -2207,6 +2266,7 @@ suna/gw
 suna/gwn
 suna/cei
 sune/dria
+sune/drion
 sune/zeucen
 sune/lecan
 sune/tacen
@@ -2219,6 +2279,7 @@ suna=rai
 sunh=kan
 sunh=te
 sunw=sin
+sfragi/santes
 sfuri/das
 sfo/dra
 sxola/zonta
@@ -2247,6 +2308,7 @@ su/n
 su/ndouloi
 su/ndoulos
 su/ndoulo/n
+sw/mata
 sw/mati
 sw/mato/s
 sw/sei
@@ -2318,6 +2380,7 @@ toiou=to
 tosau/thn
 tosou=toi
 tosou=ton
+tou)/noma
 tou/s
 tou/tou
 tou/tous
@@ -2348,6 +2411,7 @@ tri/a
 tri/bous
 tri/s
 tri/thn
+tri/ths
 tri/tos
 tri/tou
 tri/th|
@@ -2369,6 +2433,7 @@ ta/lanto/n
 ta/s
 ta/fois
 ta/fon
+ta/fou
 ta/fous
 te/kna
 te/knois
@@ -2499,6 +2564,7 @@ xersi/n
 xei/lesi/n
 xei/r
 xei/rona
+xei/rwn
 xei=ra
 xei=ras
 xei=ron
@@ -2517,6 +2583,7 @@ xrhmatisqei/s
 xrhmatisqe/ntes
 xrhsto/s
 xristou=
+xriste/
 xristo/s
 xroni/zontos
 xruso/n
@@ -2541,6 +2608,8 @@ xw/ran
 xw/ra|
 yeudomarturh/seis
 yeudomarturi/ai
+yeudomarturi/an
+yeudomartu/rwn
 yeudoprofhtw=n
 yeudoprofh=tai
 yeudo/menoi
@@ -2651,6 +2720,7 @@ a)llh/lous
 a)llh/lwn
 a)la/bastron
 a)le/ktora
+a)le/ktwr
 a)lh/qousai
 a)lw/pekes
 a)melh/santes
@@ -2700,6 +2770,7 @@ a)nekto/teron
 a)nexw/rhsan
 a)nexw/rhsen
 a)nei=len
+a)new/|xqhsan
 a)nqrw/pois
 a)nqrw/pou
 a)nqrw/pous
@@ -2788,6 +2859,7 @@ a)pokriqe/ntes
 a)pokriqh/setai
 a)pokriqh/sontai
 a)pokriqh=nai
+a)pokri/nh|
 a)poktanqh=nai
 a)pokteino/ntwn
 a)poktenei=te
@@ -2798,6 +2870,7 @@ a)poktei/nwsin
 a)poktei=nai
 a)polelume/nhn
 a)pollu/meqa
+a)polou=ntai
 a)polwlo/ta
 a)pole/sai
 a)pole/sas
@@ -2831,6 +2904,7 @@ a)pe/lqhte
 a)pe/lqwsin
 a)pe/lqh|
 a)pe/lusen
+a)pe/nanti
 a)pe/pnican
 a)pe/rxh|
 a)pe/spasen
@@ -2871,8 +2945,10 @@ a)rca/menos
 a)rou=si/n
 a)rrw/stous
 a)rxai/ois
+a)rxiereu/s
 a)rxierei=s
 a)rxiereu=sin
+a)rxiere/a
 a)rxiere/wn
 a)rxiere/ws
 a)rxh/
@@ -2895,6 +2971,8 @@ a)ste/ra
 a)ste/res
 a)ste/ros
 a)sth/r
+a)sfalisqh=nai
+a)sfali/sasqe
 a)su/netoi/
 a)fani/zei
 a)fani/zousin
@@ -2927,6 +3005,7 @@ a(gia/zon
 a(gia/sas
 a(gi/an
 a(gi/ou
+a(gi/wn
 a(gi/w|
 a(leei=s
 a(lisqh/setai
@@ -3053,6 +3132,7 @@ a)=ro/n
 *)apo/dos
 *)apo/dote
 *)apo/luson
+*)apo/streyon
 *)arxe/laos
 *)ara/m
 *)asa/f
@@ -3060,6 +3140,7 @@ a)=ro/n
 *)axei/m
 *(agiasqh/tw
 *(alfai/ou
+*(arimaqai/as
 *)/allhn
 *)/allous
 *)/anqrwpos
@@ -3090,6 +3171,7 @@ e)gerqh=nai/
 e)gerqh=|
 e)gei/resqe
 e)gei/rete
+e)gei/romai
 e)gei/rontai
 e)gei=rai
 e)gkate/lipes
@@ -3116,6 +3198,7 @@ e)du/nato
 e)dw/kate/
 e)zumw/qh
 e)zh/tei
+e)zh/toun
 e)qau/masan
 e)qau/masen
 e)qerapeu/qh
@@ -3127,6 +3210,7 @@ e)qrhnh/samen
 e)qre/yamen
 e)qumw/qh
 e)k
+e)kaqezo/mhn
 e)kaqeri/sqh
 e)kaumati/sqh
 e)kbalei=n
@@ -3171,6 +3255,7 @@ e)kluqw=sin
 e)kla/myousin
 e)klh/qh
 e)kolobw/qhsan
+e)kola/fisan
 e)komisa/mhn
 e)kpeira/seis
 e)kplh/ssesqai
@@ -3178,6 +3263,7 @@ e)kporeuome/nwn
 e)kporeuome/nw|
 e)kporeuo/mena
 e)kporeuo/menon
+e)krath/sate/
 e)krizwqh/setai
 e)krizw/shte
 e)kra/thsan
@@ -3202,6 +3288,7 @@ e)ke/rdhsen
 e)ko/pasen
 e)ko/smhsan
 e)ko/yasqe
+e)lato/mhsen
 e)lafro/n
 e)laxi/sth
 e)laxi/stwn
@@ -3234,6 +3321,7 @@ e)la/lhsen
 e)la/xistos
 e)le/hson
 e)le/hso/n
+e)maqhteu/qh
 e)mauto/n
 e)mble/yas
 e)mble/yate
@@ -3244,6 +3332,8 @@ e)mba/yas
 e)mbh=nai
 e)meri/sqh
 e)misqw/sato
+e)mnh/sqh
+e)mnh/sqhmen
 e)moi/
 e)moi/xeusen
 e)moi=s
@@ -3269,6 +3359,8 @@ e)nepai/xqh
 e)nergou=sin
 e)neteila/mhn
 e)netei/lato
+e)netu/licen
+e)nefani/sqhsan
 e)nqumei=sqe
 e)nqumhqe/ntos
 e)nqumh/seis
@@ -3288,6 +3380,7 @@ e)ne/dusan
 e)ne/kruyen
 e)ne/paican
 e)ne/prhsen
+e)ne/ptusan
 e)no/misan
 e)nu/stacan
 e)c
@@ -3297,6 +3390,7 @@ e)ceba/lomen
 e)celeu/setai
 e)celeu/sontai
 e)celqou=sa
+e)celqo/nta
 e)celqo/ntes
 e)celqw/n
 e)ceplh/ssonto
@@ -3329,6 +3423,7 @@ e)ch=lqon
 e)panagagw/n
 e)panasth/sontai
 e)paxu/nqh
+e)pau/rion
 e)pequ/mhsan
 e)peka/qisen
 e)peka/lesan
@@ -3427,6 +3522,7 @@ e)rxome/nous
 e)rxo/menon
 e)rxo/menos
 e)rwta=|s
+e)ra/pisan
 e)rh/mw|
 e)ri/sei
 e)ri/fia
@@ -3441,6 +3537,7 @@ e)sqi/ontes
 e)sqi/wn
 e)sqi/wsin
 e)sqi/h|
+e)siw/pa
 e)skandali/zonto
 e)skandali/sqhsan
 e)skulme/noi
@@ -3454,6 +3551,7 @@ e)strw/nnuon
 e)sta/qh
 e)ste/
 e)sti/n
+e)sxa/th
 e)sxa/twn
 e)sxa/tw|
 e)sxi/sqh
@@ -3520,6 +3618,7 @@ e(te/rou
 e(te/rous
 e)/balen
 e)/balon
+e)/gersin
 e)/gnwn
 e)/gnwsan
 e)/dei
@@ -3529,6 +3628,7 @@ e)/dramon
 e)/dwkan
 e)/dwken
 e)/qayan
+e)/qhken
 e)/qnei
 e)/qnesin
 e)/qnh
@@ -3537,6 +3637,7 @@ e)/kbale
 e)/keito
 e)/kkoyon
 e)/klasen
+e)/klausen
 e)/kleyan
 e)/kopton
 e)/krazen
@@ -3602,6 +3703,7 @@ e)/sxata
 e)/sxatoi
 e)/sxaton
 e)/sxon
+e)/sw
 e)/swqen
 e)/swsen
 e)/teken
@@ -3644,6 +3746,7 @@ e(/toima
 e(/toimoi
 e(/toimo/s
 e(/ws
+*)eblasfh/mhsen
 *)egerqei/s
 *)ege/rqhte
 *)egw/
@@ -3666,6 +3769,7 @@ e(/ws
 *)ecelqo/ntes
 *)ecerxo/menoi
 *)ecomologou=mai/
+*)ecorki/zw
 *)epi/
 *)erre/qh
 *)erwth/sw
@@ -3681,10 +3785,12 @@ e(/ws
 *)/egeire
 *)/ekteino/n
 *)/eleos
+*)/enoxos
 *)/erhmo/s
 *)/erxou
 *)/esesqe
 *)/eti
+*)/exete
 *(/eneka
 *(/eteros
 h)gana/kthsan
@@ -3714,9 +3820,11 @@ h)na/gkasen
 h)ne/xqh
 h)rga/sato
 h)riqmhme/nai
+h)rnh/sato
 h)rw/ta
 h)rw/toun
 h)sqe/nhsa
+h)sfali/santo
 h(
 h(gemo/na
 h(gemo/nas
@@ -3767,6 +3875,7 @@ h(/lios
 h(/n
 h(/cei
 h(/cousin
+h(/tis
 h(/yanto
 h(/yato
 h)=lqan
@@ -3778,6 +3887,7 @@ h)=ran
 h)=ren
 h)=s
 h)=san
+h)=sqa
 h(=s
 *)hge/rqh
 *)hkou/sate
@@ -3799,6 +3909,7 @@ h(=s
 *)/hggiken
 *(/hmarton
 *)=hn
+*)=hsan
 i)aqh/setai
 i)atrou=
 i)dei=n
@@ -3844,6 +3955,7 @@ i)/sqi
 i)/sous
 i(/na
 *)iakw/b
+*)iakw/bou
 *)idou/
 *)ido/ntes
 *)idw/n
@@ -3902,6 +4014,7 @@ o)li/ga
 o)li/goi
 o)mma/twn
 o)mnu/ei
+o)mnu/ein
 o)mo/sai
 o)mo/sas
 o)mo/sh|
@@ -4028,6 +4141,7 @@ u(ma=s
 u(mi=n
 u(mw=n
 u(pakou/ousin
+u(phretw=n
 u(phre/th|
 u(podh/mata
 u(pozugi/ou
@@ -4100,12 +4214,14 @@ w)=ta
 w(=de
 w(=n
 *(wmoiw/qh
+*(ws
 *(wsanna/
 *(/wsper
 *)=w
 *(=wde
 o/
 a)/|dou
+h)|th/sato
 h(|re/tisa
 h)/|dei
 h)/|deis
@@ -4124,6 +4240,7 @@ r(a/bdon
 r(a/kous
 r(h/gnuntai
 r(h/mati
+r(h/matos
 r(h/cwsin
 r(i/zan
 r(i/yas

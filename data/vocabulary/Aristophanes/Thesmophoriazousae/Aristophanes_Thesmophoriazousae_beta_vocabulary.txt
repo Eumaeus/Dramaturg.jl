@@ -446,6 +446,7 @@ dokw=n
 doula/ria
 dou/lh
 dou/lhs
+dou/lois
 dou/lwn
 dou=nai
 draxmh/n
@@ -1408,6 +1409,7 @@ pai/swmen
 pau/sasqe
 pai=
 pai=da
+pai=da/
 pai=d'
 pai=s
 pai='
@@ -1761,6 +1763,7 @@ sou
 sofai/
 sofou=
 sofa/
+sou)ch|rh/sato
 sou)sti/
 sou)/pisqen
 soi/
@@ -2287,6 +2290,7 @@ a)gaqoi=s
 a)gaqh/n
 a)gaqo/n
 a)gaqh=|
+a)gaphth/n
 a)ggeli/as
 a)ggelw=
 a)ggelw=n
@@ -2864,6 +2868,7 @@ e)/ceisin
 e)/cele
 e)/cesti
 e)/cestin
+e)/cest'
 e)/oike
 e)/oiken
 e)/oix'

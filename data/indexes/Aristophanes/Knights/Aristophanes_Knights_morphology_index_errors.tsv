@@ -27,8 +27,8 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:10.1.speaker.token3	Νικίας	Νι
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:11.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:12.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:13.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 13.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 13.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:13.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:13.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:14.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:14.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:16.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
@@ -41,8 +41,8 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:21.1.speaker.token1	Νικίας	Νι
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:22.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:22.2.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:23.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 23.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 23.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:23.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:23.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:24.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:25.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:26.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
@@ -162,8 +162,8 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:121.1.speaker.token1	Νικίας	Ν�
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:121.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:122.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:123.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 123.2.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 123.3.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:123.2.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:123.3.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:124.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:125.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:126.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
@@ -182,13 +182,13 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:136.1.speaker.token1	Δημοσθέν
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:137.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:138.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:139.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 139.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 139.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:139.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:139.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:140.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:141.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:142.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 142.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 142.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:142.2.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:142.3.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:143.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:144.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:145.1.speaker.token1	Νικίας	Νικίας	no_match_in_morph_dict
@@ -382,8 +382,8 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:334.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:335.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:336.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:337.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 338.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 338.4.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:338.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:338.4.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:339.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:340.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:341.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -504,8 +504,8 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:493.1.speaker.token1	Δημοσθέν
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:493.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:494.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:495.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 495.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 495.3.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:495.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:495.3.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:496.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:497.1.speaker.token1	Δημοσθένης	Δημοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:497.1.text.token3	κάλλαἰ	κάλλαἰ	no_match_in_morph_dict
@@ -917,7 +917,7 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:941.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:953.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:955.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:956.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 957.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:957.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:958.1.text.token7	Κλεωνύμου	Κλεωνύμου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:962.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:963.2.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
@@ -1048,8 +1048,8 @@ urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1157.1.text.token4	προπαλαιπ�
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1158.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1159.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1160.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 1161.2.speaker.token3	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 1161.4.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1161.2.speaker.token3	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1161.4.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1165.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1168.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1169.1.speaker.token1	Ἀλλαντοπώλης	Ἀλλαντοπώλης	no_match_in_morph_dict

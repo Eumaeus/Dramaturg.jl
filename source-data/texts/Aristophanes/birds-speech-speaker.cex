@@ -495,7 +495,8 @@ urn:cts:greekLit:tlg0019.tlg006.fu-sp:190.1.speaker#Πισθέταιρος
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:190.1.text#οὕτως, ὅταν θύσωσιν ἄνθρωποι θεοῖς,
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:191.1.speaker#Πισθέταιρος
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:191.1.text#ἢν μὴ φόρον φέρωσιν οἱ ὑμῖν οἱ θεοί,
-<l speaker="Πισθέταιρος" xml:base="urn:cts:greekLit:tlg0019.tlg006.fu-sp:" n="192.1">
+urn:cts:greekLit:tlg0019.tlg006.fu-sp:192.1.speaker#Πισθέταιρος
+urn:cts:greekLit:tlg0019.tlg006.fu-sp:192.1.text#διὰ τῆς πόλεως τῆς ἀλλοτρίας καὶ τοῦ χάους
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:193.1.speaker#Πισθέταιρος
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:193.1.text#τῶν μηρίων τὴν κνῖσαν οὐ διαφρήσετε.
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:194.1.speaker#Ἔποψ
@@ -562,7 +563,7 @@ urn:cts:greekLit:tlg0019.tlg006.fu-sp:221.1.speaker#Ἔποψ
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:221.1.text#στομάτων χωρεῖ ξύμφωνος ὁμοῦ
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:222.1.speaker#Ἔποψ
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:222.1.text#θεία μακάρων ὀλολυγή.
-<stage>(ἁὐλεἶ)</stage>
+urn:cts:greekLit:tlg0019.tlg006.fu-sp:222stage.1.stage#[ αὐλεῖ ]
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:223.1.speaker#Πισθέταιρος
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:223.1.text#ὦ Ζεῦ βασιλεῦ τοῦ φθέγματος τοὐρνιθίου·
 urn:cts:greekLit:tlg0019.tlg006.fu-sp:224.1.speaker#Πισθέταιρος

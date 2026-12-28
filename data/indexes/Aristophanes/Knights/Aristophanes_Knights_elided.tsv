@@ -3,7 +3,7 @@ form	token_urn	expanded_form	presentation_form
 Δήμητρ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:833.1.text.token3		Δήμητρ’
 Δήμητρ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1021.1.text.token4		Δήμητρ’
 Δί’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:85.1.text.token2	Δία	Δία
-Δί’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 139.2.text.token2	Δία	Δία
+Δί’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:139.2.text.token2	Δία	Δία
 Δί’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:282.1.text.token2	Δία	Δία
 Δί’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:336.2.text.token2	Δία	Δία
 Δί’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:375.1.text.token3	Δία	Δία
@@ -257,7 +257,7 @@ form	token_urn	expanded_form	presentation_form
 εἶτ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:572.1.text.token5	εἶτε	εἶτε
 εἶτ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:647.1.text.token1	εἶτε	εἶτε
 εἶτ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1345.1.text.token1	εἶτε	εἶτε
-θέοιτ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 1161.3.text.token1		θέοιτ’
+θέοιτ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1161.3.text.token1		θέοιτ’
 θ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:428.1.text.token3	τε	τε
 θ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:459.1.text.token6	τε	τε
 θ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:533.1.text.token2	τε	τε
@@ -423,7 +423,7 @@ form	token_urn	expanded_form	presentation_form
 πάνθ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:478.1.text.token2		πάνθ’
 πάντ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:75.1.text.token4	πάντα	πάντα
 πάντ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:402.1.text.token3	πάντα	πάντα
-πάντ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 999.3.text.token1	πάντα	πάντα
+πάντ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:999.3.text.token1	πάντα	πάντα
 πέπονθ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:888.1.text.token7		πέπονθ’
 πόλλ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:1276.1.text.token8	πόλλα	πόλλα
 πόνηρ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:891.1.text.token8		πόνηρ’
@@ -655,7 +655,7 @@ form	token_urn	expanded_form	presentation_form
 ἀπολέσαιμ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:694.1.text.token4		ἀπολέσαιμ’
 ἀπράγμον’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:261.1.text.token5		ἀπράγμον’
 ἀπόλωλ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:752.1.text.token4		ἀπόλωλ’
-ἀπόφερ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok: 957.3.text.token1		ἀπόφερ’
+ἀπόφερ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:957.3.text.token1		ἀπόφερ’
 ἀπ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:323.1.text.token4	ἀπό	ἀπό
 ἀπ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:744.1.text.token5	ἀπό	ἀπό
 ἀφ’	urn:cts:greekLit:tlg0019.tlg002.fu-sp.tok:427.1.text.token9		ἀφ’

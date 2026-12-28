@@ -9,7 +9,7 @@ license#Creative Commons Attribution Share Alike
 
 #!ctscatalog
 urn#citationScheme#groupName#workTitle#versionLabel#exemplarLabel#online#lang
-urn:cts:greekLit:tlg0011.tlg005.fu-sp::#line/speaker,line/speech#Sophocles#Electra#Furman University, after F.W. Hall and W.M. Geldart (1907). Citable by speech, speaker, and dialog##true#grc
+urn:cts:greekLit:tlg0011.tlg005.fu-sp:#line/speaker,line/speech#Sophocles#Electra#Furman University, after F.W. Hall and W.M. Geldart (1907). Citable by speech, speaker, and dialog##true#grc
 
 
 #!ctsdata
@@ -217,7 +217,7 @@ urn:cts:greekLit:tlg0011.tlg005.fu-sp:101.1.speaker#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:101.1.text#ἢ 'μοῦ φέρεται, σοῦ, πάτερ, οὕτως
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:102.1.speaker#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:102.1.text#αἰκῶς οἰκτρῶς τε θανόντος.
- :103.1.speaker#Ἠλέκτρα
+urn:cts:greekLit:tlg0011.tlg005.fu-sp:103.1.speaker#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:103.1.text#ἀλλ' οὐ μὲν δὴ
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:104.1.speaker#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:104.1.text#λήξω θρήνων στυγερῶν τε γόων,
@@ -2383,7 +2383,8 @@ urn:cts:greekLit:tlg0011.tlg005.fu-sp:1219.1.speaker#Ὀρέστης
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:1219.1.text#οὐκ ἔστι· τοῦ γὰρ ζῶντος οὐκ ἔστιν τάφος.
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:1220.1.speaker#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:1220.1.text#πῶς εἶπας, ὦ παῖ;
-<l speaker="Ὀρέστης" n="1220.2" part="F">ψεῦδος οὐδὲν ὧν λέγω.
+urn:cts:greekLit:tlg0011.tlg005.fu-sp:1220.2.speaker#Ὀρέστης
+urn:cts:greekLit:tlg0011.tlg005.fu-sp:1220.2.text#ψεῦδος οὐδὲν ὧν λέγω.
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:1221.1.speaker#Ἠλέκτρα
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:1221.1.text#ἦ ζῇ γὰρ ἁνήρ;
 urn:cts:greekLit:tlg0011.tlg005.fu-sp:1221.2.speaker#Ὀρέστης

@@ -733,7 +733,8 @@ urn:cts:greekLit:tlg0019.tlg008.fu-sp:292.1.speaker#Μνησίλοχος
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:292.1.text#ποῦ ποῦ καθίζωμ' ἐν καλῷ, τῶν ῥητόρων
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:293.1.speaker#Μνησίλοχος
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:293.1.text#ἵν' ἐξακούω; σὺ δ' ἄπιθ' ὦ Θρᾷττ' ἐκποδών.
-<l speaker="Μνησίλοχος" xml:base="urn:cts:greekLit:tlg0019.tlg008.fu-sp:" n="294.1">
+urn:cts:greekLit:tlg0019.tlg008.fu-sp:294.1.speaker#Μνησίλοχος
+urn:cts:greekLit:tlg0019.tlg008.fu-sp:294.1.text#δούλοις γὰρ οὐκ ἔξεστ' ἀκούειν τῶν λόγων.
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:295.1.speaker#Κηρύκαινα
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:295.1.text#εὐφημία 'στω, εὐφημία 'στω. εὔχεσθε τοῖν
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:296.1.speaker#Κηρύκαινα
@@ -1744,7 +1745,8 @@ urn:cts:greekLit:tlg0019.tlg008.fu-sp:759.2.speaker#Μνησίλοχος
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:759.2.text#τουτί. λαβέ.
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:760.1.speaker#Γυνὴ Γ
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:760.1.text#ταλαντάτη Μίκκα τίς ἐξεκόρησέ σε;
-<l speaker="Γυνὴ Γ" xml:base="urn:cts:greekLit:tlg0019.tlg008.fu-sp:" n="761.1">
+urn:cts:greekLit:tlg0019.tlg008.fu-sp:761.1.speaker#Γυνὴ Γ
+urn:cts:greekLit:tlg0019.tlg008.fu-sp:761.1.text#τίς τὴν ἀγαπητὴν παῖδά σοὐξῃρήσατο;
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:762.1.speaker#Γυνὴ Α
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:762.1.text#ὁ πανοῦργος οὗτος. ἀλλ' ἐπειδήπερ πάρει,
 urn:cts:greekLit:tlg0019.tlg008.fu-sp:763.1.speaker#Γυνὴ Α

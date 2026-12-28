@@ -2361,6 +2361,7 @@ tosau=ta
 tosou=ton
 tosh/nd'
 toso/nd'
+tote/
 tou
 tou)k
 tou)kei=qen
@@ -3216,6 +3217,7 @@ a)/cwn
 a)/pelq'
 a)/polin
 a)/pona
+a)/pora
 a)/poros
 a)/pusta
 a)/ra
@@ -4089,6 +4091,7 @@ u(/bris
 u(/datos
 u(/lhn
 u(/peike
+u(/perqen
 w)gugi/ous
 w)di=nos
 w)kupo/dwn

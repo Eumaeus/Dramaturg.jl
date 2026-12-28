@@ -8716,6 +8716,7 @@ parh/ggeile
 parh/ggellen
 parh/kousi
 parh/lqomen
+pari/hmi
 pari/ppeuon
 paro/dou
 paro/dw|
@@ -11355,6 +11356,7 @@ strateiw=n
 strateuome/nois
 strateuome/nous
 strateuome/nwn
+strateusome/nois
 strateusome/nous
 strateusa/menoi
 strateusa/menos
@@ -11567,6 +11569,7 @@ swthri/a
 swthri/an
 swthri/as
 swthri/a|
+swth/ria
 swth/rios
 swth=ras
 swth=ra/
