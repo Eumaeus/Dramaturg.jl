@@ -24,4 +24,14 @@ julia --project=. utilities/convert_greek_tsv.jl -i PATH/TO/UNICODE/TSV.tsv -o P
 
 ## `align_lemmata.jl`
 
+## `update_oedipus_lsj_defs.jl`
+
+Replace each `<span class="ot_lsj_def">` in `webapps/Oedipus2020/html/pages` with the current short definition from `source-data/dictionaries/lsj_short_defs.tsv`. Page links use `urn:cite2:hmt:lsj:`; the TSV uses `urn:cite2:hmt:lsj.chicago_md:` for the same entry number.
+
+```
+julia utilities/update_oedipus_lsj_defs.jl
+```
+
+Add `--dry-run` to report the changes without writing the HTML files.
+
 
