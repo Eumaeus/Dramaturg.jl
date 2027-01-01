@@ -353,7 +353,7 @@ dw/somen
 dh=ta
 ei)
 ei)ko/t'
-ei)mi
+ei)mi/
 ei)m'
 ei)pe/
 ei)pw/n
@@ -1900,6 +1900,7 @@ e)pu/kteusen
 e)ph|sqo/mhn
 e)pw|dh/n
 e)pw=rsen
+e)p'
 e)rasth/n
 e)retmoi=s
 e)rhmi/an
@@ -1912,7 +1913,6 @@ e)safigme/nous
 e)safi/konto
 e)sbalei=n
 e)sdexw/meqa
-e)smen
 e)sme/n
 e)spa/sqhmen
 e)spa/sqhte
@@ -2248,5 +2248,4 @@ r(i=yai
 'cegerqh=|
 'cele/tw
 'piqumi/a
-'s
 ''painh=|s

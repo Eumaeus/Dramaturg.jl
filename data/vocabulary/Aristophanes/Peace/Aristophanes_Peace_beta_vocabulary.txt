@@ -515,7 +515,7 @@ dw=ron
 ei)
 ei)ko/s
 ei)ko/tws
-ei)mi
+ei)mi/
 ei)pei=n
 ei)pa/tw
 ei)pe/
@@ -1484,7 +1484,6 @@ pepra/gamen
 pepra=sqai
 peptwko/tes
 pepo/nhka
-per
 perigra/feis
 periezw/sato
 perielh/luqa
@@ -1734,6 +1733,7 @@ pe/peptai
 pe/ponqen
 pe/porda
 pe/pwn
+pe/r
 pe/sh|
 pe/tei
 pe/tesqai
@@ -2926,6 +2926,7 @@ e)pi/
 e)pi/thdes
 e)pi/thde/s
 e)ph/|nei
+e)p'
 e)rastai=s
 e)rasth/s
 e)rei/dei
@@ -2947,7 +2948,6 @@ e)sqi/h|s
 e)skima/lisen
 e)spara/ttete
 e)stefanwme/nos
-e)sti
 e)stin
 e)ston
 e)stuko/tes

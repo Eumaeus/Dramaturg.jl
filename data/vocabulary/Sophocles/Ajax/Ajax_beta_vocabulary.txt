@@ -481,7 +481,6 @@ ei)
 ei)dui/as
 ei)dw/s
 ei)ko/s
-ei)mi
 ei)mi/
 ei)po/nti
 ei)resi/as
@@ -1464,7 +1463,6 @@ pepaume/nos
 peponqo/tos
 peptw=ta
 peptw=t'
-per
 peripete/s
 periptuxei=
 periptuxh/s
@@ -1719,6 +1717,7 @@ pe/nqos
 pe/pautai
 pe/phge
 pe/poiqa
+pe/r
 pe/sh|s
 pe/troisi
 pe/feuge/
@@ -2977,7 +2976,7 @@ e)s
 e)sqlo/n
 e)sqlo/s
 e)sleu/ssein
-e)smen
+e)sme/n
 e)ssu/qh
 e)stei/lamen
 e)stin

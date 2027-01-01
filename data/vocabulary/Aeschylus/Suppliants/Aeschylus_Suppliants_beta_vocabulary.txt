@@ -1243,7 +1243,6 @@ penqei=
 penthkonta/pais
 peplwma/twn
 pepusme/noi
-per
 perai/nei
 perinai/ousin
 peri/
@@ -1449,6 +1448,7 @@ pe/nqimon
 pe/plhktai
 pe/ploisi
 pe/plwn
+pe/r
 pe/ras
 pe/tra
 pe/trais
@@ -2409,6 +2409,7 @@ e)pi/fqonon
 e)po/rnutai
 e)pw/numon
 e)pw/numos
+e)p'
 e)rgome/na
 e)reqome/na
 e)rei=t'
@@ -2423,7 +2424,6 @@ e)sqh/s
 e)sorw=ntes
 e)ste
 e)stemme/nhn
-e)sti
 e)stin
 e)sti/
 e)thtu/mws

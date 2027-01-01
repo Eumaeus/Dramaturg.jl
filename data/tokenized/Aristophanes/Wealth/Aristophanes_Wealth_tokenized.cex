@@ -10,7 +10,7 @@ license#Creative Commons Attribution Share Alike
 
 #!ctscatalog
 urn#citationScheme#groupName#workTitle#versionLabel#exemplarLabel#online#lang
-urn:cts:greekLit:tlg0019.tlg011.fucex.tok:#line/speech/speaker,text/token#Aristophanes#Wealth#Furman University#tokenized by speech#true#grc
+urn:cts:greekLit:tlg0019.tlg011.fucex.tok:#line/speech/speaker,text/token#Aristophanes#Wealth#Furman University. Citable by speech, speaker, and dialog#tokenized#true#grc
 
 #!ctsdata
 urn:cts:greekLit:tlg0019.tlg011.fucex.tok:1.1.speaker.token1#Καρίων

@@ -8,6 +8,8 @@ urn	citationScheme	citationScheme	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:	line/token	line/token	no_match_in_morph_dict
 	!ctsdata	!ctsdata	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:24.token3	Περσαίου	Περσαίου	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:48.token3	δαΐδας	δαΐδας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:61.token3	δαΐδας	δαΐδας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:79.token7	ἄκοιτιν	ἄκοιτιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:105.token5	Ἐλευσινίδαο	Ἐλευσινίδαο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:109.token1	Καλλιδίκη	Καλλιδίκη	no_match_in_morph_dict
@@ -15,13 +17,14 @@ urn:cts:greekLit:tlg0013.tlg002.fucex.tok:109.token3	Κλεισιδίκη	Κλ�
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:110.token1	Καλλιθόη	Καλλιθόη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:122.token1	Δωσὼ	Δωσώ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:123.token3	Κρήτηθεν	Κρήτηθεν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:126.token3	Θόρικόνδε	Θόρικόνδε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:128.token3	ἐπηρτύνοντο	ἐπηρτύνοντο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:137.token8	οἰκτείρατε	οἰκτείρατε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:146.token1	Καλλιδίκη	Καλλιδίκη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:153.token5	Διόκλου	Διόκλου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:161.token5	Μετανείρῃ	Μετανείρῃ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:180.token1	κάλλιπον	κάλλιπον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:195.token7	Ἰάμβη	Ἰάμβη	no_match_in_morph_dict
-urn:cts:greekLit:tlg0013.tlg002.fucex.tok:197.token2	καθεζομένη	καθεζομένη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:202.token7	Ἰάμβη	Ἰάμβη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:206.token4	Μετάνειρα	Μετάνειρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:209.token2	μίξασαν	μίξασαν	no_match_in_morph_dict
@@ -35,7 +38,7 @@ urn:cts:greekLit:tlg0013.tlg002.fucex.tok:248.token3	Δημοφόων	Δημο�
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:255.token6	Μετάνειραν	Μετάνειραν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:279.token7	κατενήνοθεν	κατενήνοθεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:286.token6	ἐγκάτθετο	ἐγκάτθετο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0013.tlg002.fucex.tok:303.token2	καθεζομένη	καθεζομένη	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:344.token1	πόλλ’	πόλλ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:349.token2	Ἐρέβευσφι	Ἐρέβευσφι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:355.token1	μίσγεται	μίσγεται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:376.token1	ἔντυεν	ἔντυεν	no_match_in_morph_dict
@@ -49,6 +52,8 @@ urn:cts:greekLit:tlg0013.tlg002.fucex.tok:421.token5	Ἀκάστη	Ἀκάστ�
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:422.token2	Ῥοδόπη	Ῥοδόπη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:422.token3	Πλουτώ	Πλουτώ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:423.token5	Γαλαξαύρη	Γαλαξαύρη	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:430.token5	ἔκθορ’	ἔκθορ’	no_match_in_morph_dict
+urn:cts:greekLit:tlg0013.tlg002.fucex.tok:432.token1	πόλλ’	πόλλ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:450.token4	Ῥάριον	Ῥάριον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:474.token4	Διοκλεῖ	Διοκλεῖ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0013.tlg002.fucex.tok:477.token8	Διοκλεῖ	Διοκλεῖ	no_match_in_morph_dict

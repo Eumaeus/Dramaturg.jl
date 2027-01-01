@@ -69,7 +69,7 @@ master_morph_dict = "data/morphology/Greek_Morphology.cex"
 
 user_morphology_dir = "source-data/morphology/user-generated"
 
-editor_index_files = "source-data/edited_morphology/Philosophy/Epictetus_Encheiridion/"
+editor_index_files = "source-data/edited_morphology_morpheus2027/Philosophy/Epictetus_Encheiridion/"
 
 editor_index_error = "data/morphology/Philosophy/editorial_index_error_epictetus-encheiridion.txt"
 

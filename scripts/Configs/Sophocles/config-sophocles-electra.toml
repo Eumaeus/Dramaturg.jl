@@ -76,7 +76,7 @@ master_morph_dict = "data/morphology/Greek_Morphology.cex"
 
 user_morphology_dir = "source-data/morphology/user-generated"
 
-editor_index_files = "source-data/edited_morphology/Sophocles/Electra/"
+editor_index_files = "source-data/edited_morphology_morpheus2027/Sophocles/Electra/"
 
 editor_index_error = "data/morphology/Sophocles/editorial_index_error_electra.txt"
 

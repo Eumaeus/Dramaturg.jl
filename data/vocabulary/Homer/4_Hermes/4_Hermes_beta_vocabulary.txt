@@ -284,7 +284,7 @@ ei)dh/seis
 ei)lume/non
 ei)lume/nos
 ei)li/podas
-ei)mi
+ei)mi/
 ei)pe/
 ei)pw/n
 ei)ropo/kois
@@ -791,7 +791,6 @@ penth/konta
 penth/kont'
 pepalagme/nai
 peparme/na
-per
 perizamenw=s
 perikalle/a
 perikalle/as
@@ -919,6 +918,7 @@ pe/lontai
 pe/lwra
 pe/lwr'
 pe/pon
+pe/r
 pe/trhs
 pe/trh|
 ph/xeis
@@ -1598,6 +1598,7 @@ e)pi/
 e)pi/kouros
 e)pw/mosen
 e)pw/|xeto
+e)p'
 e)rateinou/s
 e)rateino/n
 e)rateinh=s
@@ -1631,7 +1632,6 @@ e)sqh=ta
 e)ske/yato
 e)ssume/nws
 e)ssu/meno/s
-e)sti
 e)stin
 e)stramme/nai
 e)sth/rikto

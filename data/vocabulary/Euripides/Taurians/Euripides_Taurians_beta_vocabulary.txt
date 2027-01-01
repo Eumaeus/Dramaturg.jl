@@ -544,7 +544,7 @@ ei)ko/s
 ei)ko/tws
 ei)kw/
 ei)lati/nas
-ei)mi
+ei)mi/
 ei)m'
 ei)nali/as
 ei)pw/n
@@ -3204,6 +3204,7 @@ e)po/mnus
 e)po/rqmeusas
 e)pw/mos'
 e)pw/numon
+e)p'
 e)retmoi=si
 e)retma/
 e)rei/yimon
@@ -3224,7 +3225,6 @@ e)sei/domen
 e)sqlo/s
 e)sidw/n
 e)ski/azon
-e)smen
 e)sme/n
 e)spe/mywn
 e)sre/onta

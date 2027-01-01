@@ -3917,7 +3917,7 @@ ei)lh/fasi
 ei)lh/fate
 ei)lh/fei
 ei)lh/fesan
-ei)mi
+ei)mi/
 ei)pei=n
 ei)pou=sin
 ei)po/nta
@@ -8953,7 +8953,6 @@ pepo/mfasi
 pepo/nqasi
 pepo/nqate
 pepu/sqai
-per
 peraiou/menoi
 peraiou=ntai
 peraiou=sqai
@@ -11018,6 +11017,7 @@ pe/nesqai
 pe/nte
 pe/pautai
 pe/ponqe
+pe/r
 pe/ra
 pe/ran
 pe/ras
@@ -18705,6 +18705,7 @@ e)ph=re
 e)ph=rtai
 e)ph=|san
 e)pw|kei=to
+e)p'
 e)rasta/s
 e)rasth/s
 e)rgazome/nou
@@ -18880,7 +18881,6 @@ e)sko/poun
 e)sku/leuon
 e)sku/leusan
 e)sku/leuse
-e)smen
 e)sme/n
 e)some/nhn
 e)some/nou
@@ -18927,7 +18927,6 @@ e)sterhme/nous
 e)sterh/qhsan
 e)sterh=sqai
 e)stefanw/santo/
-e)sti
 e)stin
 e)strateu/onto
 e)strateu/samen

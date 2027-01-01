@@ -586,7 +586,6 @@ ei)dh=|s
 ei)ka/sai
 ei)ko/tws
 ei)kh=|
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1604,7 +1603,6 @@ pepoi/hka
 pepoi/hkas
 pepoi/htai
 peptwke/nai
-per
 perantiko/s
 perialei/fein
 peridramw/n
@@ -1883,6 +1881,7 @@ pe/ponq'
 pe/pragas
 pe/praktai
 pe/pwn
+pe/r
 pe/rdetai
 pe/rnatai
 pe/soien
@@ -3150,6 +3149,7 @@ e)pi/thde/s
 e)pi/fqonon
 e)pw/lei
 e)pw/leis
+e)p'
 e)rasth/s
 e)rastw=n
 e)rgasthri/ou
@@ -3180,7 +3180,6 @@ e)sphdh/sas
 e)stefanwme/non
 e)stefa/nica
 e)stefa/noun
-e)sti
 e)stin
 e)sti/
 e)sti/n

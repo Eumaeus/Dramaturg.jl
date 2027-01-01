@@ -566,7 +566,7 @@ ei)dei/h
 ei)dw/s
 ei)dh=|
 ei)dh=|s
-ei)mi
+ei)mi/
 ei)m'
 ei)pei=n
 ei)pe/
@@ -1474,7 +1474,6 @@ peplegme/nh
 peprwme/non
 pepusme/noi
 pepa=sqai
-per
 peraite/rw
 perai/nwn
 perga/mois
@@ -1683,6 +1682,7 @@ pe/poiqa
 pe/poiqas
 pe/ptwke
 pe/pustai
+pe/r
 pe/ras
 pe/ric
 pe/rsoi
@@ -2835,6 +2835,7 @@ e)pi/fqono/n
 e)ph/|nesa
 e)ph=lqe
 e)ph=lqon
+e)p'
 e)rga/tain
 e)rei/sw
 e)rhmwqei=sa
@@ -2851,7 +2852,7 @@ e)sqlou/s
 e)sqlou=
 e)sqlh=s
 e)sqlw=n
-e)smen
+e)sme/n
 e)sorw=
 e)stin
 e)sta/lhn

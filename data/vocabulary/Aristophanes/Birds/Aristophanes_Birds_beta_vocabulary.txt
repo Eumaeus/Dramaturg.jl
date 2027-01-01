@@ -681,7 +681,6 @@ ei)do/tes
 ei)kelo/neiroi
 ei)ko/tws
 ei)kw/s
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1910,7 +1909,6 @@ pepa/thkas
 pepo/nqamen
 pepu/lwtai
 pepu/sqai
-per
 peraite/rw
 periezwsme/nai
 perielqei=n
@@ -2266,6 +2264,7 @@ pe/patai
 pe/plon
 pe/poiq'
 pe/praktai
+pe/r
 pe/ra
 pe/rdic
 pe/tei
@@ -3632,6 +3631,7 @@ e)pi/fere
 e)pi/ws'
 e)pw=n
 e)pw=|ze
+e)p'
 e)rastai/
 e)rasta/
 e)rasta/s
@@ -3659,10 +3659,8 @@ e)s
 e)sbia/zetai
 e)sba/s
 e)sqei=
-e)smen
 e)sme/n
 e)sofi/sw
-e)sti
 e)stigme/nos
 e)stin
 e)sto

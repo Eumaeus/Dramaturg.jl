@@ -3,9 +3,11 @@ profile: all
 editorial choices: 6090
 user morphology rows: 262
 exact: 4809
-mapped: 1082
-carried over: 5891
+mapped: 1148
+greeklex kept: 24
+carried over: 5981
 ambiguous: 32
-no match: 429
-editorial exact/mapped/ambiguous/missing: 4746/1074/32/238
-morphology exact/mapped/ambiguous/missing: 63/8/0/191
+no match: 339
+editorial exact/mapped/kept/ambiguous/missing: 4746/1107/13/32/192
+morphology exact/mapped/kept/ambiguous/missing: 63/41/11/0/147
+greeklex rows: 90; unmatched: 0

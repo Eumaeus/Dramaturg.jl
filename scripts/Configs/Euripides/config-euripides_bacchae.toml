@@ -77,7 +77,7 @@ master_morph_dict = "data/morphology/Greek_Morphology.cex"
 
 user_morphology_dir = "source-data/morphology/user-generated"
 
-editor_index_files = "source-data/edited_morphology/Euripides/Bacchae/"
+editor_index_files = "source-data/edited_morphology_morpheus2027/Euripides/Bacchae/"
 
 editor_index_error = "data/morphology/Euripides/editorial_index_error_bacchae.txt"
 

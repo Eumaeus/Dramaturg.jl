@@ -587,7 +587,7 @@ ei)dw=s'
 ei)kou/s
 ei)ka/zw
 ei)lhgme/nas
-ei)mi
+ei)mi/
 ei)m'
 ei)nali/aisi
 ei)resi/a|
@@ -2993,6 +2993,7 @@ e)pi/fqono/n
 e)po/rqhse
 e)pu/rgwsas
 e)ph/|nes'
+e)p'
 e)rasth/s
 e)reipi/ois
 e)rhmi/a
@@ -3008,11 +3009,9 @@ e)sbh/setai
 e)sbh/tw
 e)sqlo/n
 e)sqh/masi
-e)smen
 e)sme/n
 e)spi/ptwn
 e)spi/tnwn
-e)sti
 e)sti/
 e)sti/n
 e)sfe/rete

@@ -160,7 +160,7 @@ ei)dui/h|
 ei)dui=an
 ei)dw/s
 ei)kui=a
-ei)mi
+ei)mi/
 ei)pei=n
 ei)pou=sa
 ei)pou=s'
@@ -454,7 +454,6 @@ pai=da
 pai=des
 pai=d'
 pepiqei=n
-per
 perikalle/es
 perifainome/nw|
 peri/
@@ -896,7 +895,6 @@ e)sqh=ta/
 e)ssi
 e)ssi/
 e)stefa/nwto
-e)sti
 e)strwme/non
 e)sti/
 e)sti/n

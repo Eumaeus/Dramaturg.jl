@@ -40,4 +40,4 @@ julia --project=. scripts/generate_html_reader_pages.jl
 
 ## Julia Morpheus
 
-The Docker steps above remain available. To re-run this text with Morpheus_2027, follow `docs/Recipes/Morpheus2027.md` and use this text's config.
+This text is rebuilt with Morpheus_2027. Follow `docs/Recipes/Morpheus2027.md` and use this text's config. The Docker steps above are the archived procedure; the earlier parsings are in `source-data/archive/pre-morpheus2027/`.

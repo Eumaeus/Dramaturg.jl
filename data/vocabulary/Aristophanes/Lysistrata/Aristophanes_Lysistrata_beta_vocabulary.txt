@@ -506,7 +506,7 @@ ei)ko/s
 ei)ko/tws
 ei)kh=|
 ei)lhmme/non
-ei)mi
+ei)mi/
 ei)m'
 ei)pei=n
 ei)pe/
@@ -1392,7 +1392,6 @@ penh/twn
 pepoi/htai
 pepo/nqamen
 pepo/nqate
-per
 perai/netai
 peribari/das
 peribari/des
@@ -1632,6 +1631,7 @@ pe/os
 pe/ous
 pe/pautai
 pe/prage/
+pe/r
 pe/tesqai
 pe/tou
 pe/fuka
@@ -2807,6 +2807,7 @@ e)pi/sxes
 e)ph|ne/samen
 e)ph=rtai
 e)pw=n
+e)p'
 e)ranno/n
 e)rgasai/ato
 e)rga/sei
@@ -2821,8 +2822,7 @@ e)rw=
 e)s
 e)sba=sa
 e)sqi/wn
-e)smen
-e)sti
+e)sme/n
 e)stin
 e)stukw/s
 e)ste/
@@ -3356,7 +3356,6 @@ r(u/pous
 'pila/bhtai
 'pixei=n
 'pole/sqai
-'s
 'sq'
 'si/gas
 'f'

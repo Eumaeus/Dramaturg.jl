@@ -39,7 +39,7 @@ This will generate several files:
 
 ## 3: Morphological Parsing
 
-The Docker Morpheus path below remains available. To analyze a text with the Julia engine instead, follow `docs/Recipes/Morpheus2027.md`. That path writes the six-column TSV directly, so the parse and LSJ-alignment steps can be skipped.
+Texts are rebuilt with the Julia engine. Follow `docs/Recipes/Morpheus2027.md`. That path writes the six-column TSV directly, so the parse and LSJ-alignment steps can be skipped. The earlier Docker Morpheus parsings are kept in `source-data/archive/pre-morpheus2027/`.
 
 Instructions for morphological parsing are to be found at `morph/README.md`. 
 

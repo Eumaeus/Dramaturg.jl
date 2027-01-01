@@ -508,7 +508,6 @@ ei)do/tes
 ei)dw/s
 ei)dh=te
 ei)kw/n
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pw/n
@@ -2526,8 +2525,8 @@ e)sqi/wn
 e)siw/pa
 e)siw/pwn
 e)skandali/zonto
-e)smen
 e)smurnisme/non
+e)sme/n
 e)sparme/non
 e)splagxni/sqh
 e)staurwme/non

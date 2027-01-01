@@ -474,7 +474,6 @@ ei)dw=
 ei)kaqo/nta
 ei)kasto/n
 ei)ko/s
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pe/
@@ -2854,6 +2853,7 @@ e)pi/xarton
 e)po/n
 e)pw/moton
 e)pw/motos
+e)p'
 e)rgasei/wn
 e)rgasqh/setai
 e)rgaste/on

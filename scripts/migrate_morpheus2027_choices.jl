@@ -14,6 +14,9 @@
 #   2. otherwise same LSJ URN, same Morpheus lemma or alias, compatible tag
 #   3. ties broken by a homograph number kept on the Unicode lemma, then by the old part of speech
 # A missing degree on the old tag may match a new comparative or superlative.
+# Links to urn:cite2:fu:greeklex.md: are kept. Those URNs are not in LSJ; the
+# short meaning lives only in lsj_short_defs.tsv. The morphology may be mapped
+# onto a unique new analysis, but the greeklex URN itself is not replaced.
 
 using Morpheus2027
 using Morpheus2027: lemma_key
@@ -87,7 +90,75 @@ function meaning_of(a, urn::AbstractString)::String
     return isempty(a.short_meanings) ? "" : a.short_meanings[1]
 end
 
-function classify(fields::Vector{String}, analyses)::Migrated
+const GREEKLEX_PREFIX = "urn:cite2:fu:greeklex.md:"
+
+function load_greeklex_urns(path::String)::Set{String}
+    urns = Set{String}()
+    isfile(path) || return urns
+    for line in readlines(path)
+        startswith(line, GREEKLEX_PREFIX) || continue
+        push!(urns, String(split(line, '\t')[1]))
+    end
+    return urns
+end
+
+function greeklex_row(token::AbstractString, analysis, tag::AbstractString, urn::AbstractString)
+    rows = dramaturg_rows(token, [analysis]; keep_unlinked=true)
+    for r in rows
+        r[6] == tag || continue
+        mapped = copy(r)
+        mapped[5] = String(urn)
+        # Keep the recorded tag. A greeklex link is an editorial lexicon choice,
+        # and the hand tag may differ from the analyzer, as with Πηληϊάδης.
+        return mapped
+    end
+    return nothing
+end
+
+function classify_greeklex(fields::Vector{String}, analyses, known::Set{String})::Migrated
+    urn = fields[5]
+    if !(urn in known)
+        return Migrated("missing", fields, "", "", "greeklex URN is not in lsj_short_defs.tsv")
+    end
+    token = fields[1]
+    lk = legacy_lemma(fields[4])
+    hits = Dict{Tuple{String,String},Any}()
+    numbered = Dict{Tuple{String,String},Any}()
+    loose = Dict{Tuple{String,String},Any}()
+    num = homograph(fields[3])
+    for a in analyses
+        ks = [k for k in (a.key, a.aliases...) if legacy_lemma(k) == lk]
+        lemma_ok = !isempty(ks)
+        for t in postags(a)
+            legacy_tag_match(fields[6], t) || continue
+            row = greeklex_row(token, a, t, urn)
+            row === nothing && continue
+            loose[(a.lexeme_id, t)] = (a, row)
+            lemma_ok || continue
+            hits[(a.lexeme_id, t)] = (a, row)
+            !isempty(num) && any(k -> homograph(k) == num, ks) && (numbered[(a.lexeme_id, t)] = (a, row))
+        end
+    end
+    isempty(numbered) || (hits = numbered)
+    isempty(hits) && length(loose) == 1 && (hits = loose)
+    if length(hits) > 1
+        same = Dict(k => v for (k, v) in hits if k[2][1] == fields[6][1])
+        isempty(same) || (hits = same)
+    end
+    if length(hits) == 1
+        a, row = first(values(hits))
+        row[6] = fields[6]
+        return Migrated("mapped", row, a.lexeme_id, "", "")
+    elseif length(hits) > 1
+        detail = join(["$(k[1]) $(k[2])" for k in keys(hits)], "; ")
+        return Migrated("ambiguous", fields, "", "", detail)
+    else
+        return Migrated("kept", fields, "", "", "greeklex link kept; no unique Morpheus analysis")
+    end
+end
+
+function classify(fields::Vector{String}, analyses; greeklex::Set{String}=Set{String}())::Migrated
+    startswith(fields[5], GREEKLEX_PREFIX) && return classify_greeklex(fields, analyses, greeklex)
     token = fields[1]
     exact = nothing
     for a in analyses
@@ -133,8 +204,14 @@ function classify(fields::Vector{String}, analyses)::Migrated
     end
 end
 
+function editorial_root()
+    live = joinpath(ROOT, "source-data", "edited_morphology")
+    archived = joinpath(ROOT, "source-data", "archive", "pre-morpheus2027", "edited_morphology")
+    return isdir(live) ? live : archived
+end
+
 function editorial_files()
-    root = joinpath(ROOT, "source-data", "edited_morphology")
+    root = editorial_root()
     files = String[]
     isdir(root) || return files
     for (dir, _, names) in walkdir(root)
@@ -146,7 +223,10 @@ function editorial_files()
 end
 
 function morphology_files()
-    dir = joinpath(ROOT, "source-data", "morphology", "user-generated")
+    live = joinpath(ROOT, "source-data", "archive", "pre-morpheus2027", "morphology", "user-generated")
+    current = joinpath(ROOT, "source-data", "morphology", "user-generated")
+    # Prefer the archived hand files. The live directory holds the migrated copy.
+    dir = isdir(live) ? live : current
     files = String[]
     isdir(dir) || return files
     for name in readdir(dir)
@@ -156,7 +236,7 @@ function morphology_files()
 end
 
 function migrated_editorial_path(src::String)::String
-    rel = relpath(src, joinpath(ROOT, "source-data", "edited_morphology"))
+    rel = relpath(src, editorial_root())
     return joinpath(ROOT, "source-data", "edited_morphology_morpheus2027", rel)
 end
 
@@ -196,14 +276,15 @@ function main()
 
     migrated = Dict{Tuple{String,Int},Migrated}()
     report = Vector{String}[]
-    counts = Dict("exact" => 0, "mapped" => 0, "ambiguous" => 0, "missing" => 0)
+    greeklex = load_greeklex_urns(joinpath(ROOT, "source-data", "dictionaries", "lsj_short_defs.tsv"))
+    counts = Dict("exact" => 0, "mapped" => 0, "kept" => 0, "ambiguous" => 0, "missing" => 0)
     kind_counts = Dict(
-        "editorial" => Dict("exact" => 0, "mapped" => 0, "ambiguous" => 0, "missing" => 0),
-        "morphology" => Dict("exact" => 0, "mapped" => 0, "ambiguous" => 0, "missing" => 0),
+        "editorial" => Dict("exact" => 0, "mapped" => 0, "kept" => 0, "ambiguous" => 0, "missing" => 0),
+        "morphology" => Dict("exact" => 0, "mapped" => 0, "kept" => 0, "ambiguous" => 0, "missing" => 0),
     )
 
     for c in choices
-        m = classify(c.fields, get(analyzed, c.fields[1], []))
+        m = classify(c.fields, get(analyzed, c.fields[1], []); greeklex=greeklex)
         migrated[(c.source, c.line)] = m
         counts[m.status] += 1
         kind = isempty(c.prefix) ? "morphology" : "editorial"
@@ -252,7 +333,7 @@ function main()
     leftovers = joinpath(ROOT, "source-data", "morphology", "morpheus2027", "choice_migration_leftovers.tsv")
     write_report(leftovers, [r for r in report if r[2] in ("ambiguous", "missing")])
 
-    carried = counts["exact"] + counts["mapped"]
+    carried = counts["exact"] + counts["mapped"] + counts["kept"]
     summary = joinpath(ROOT, "source-data", "morphology", "morpheus2027", "choice_migration_summary.txt")
     open(summary, "w") do io
         println(io, "Morpheus_2027 choice migration")
@@ -261,11 +342,15 @@ function main()
         println(io, "user morphology rows: $(length(morph))")
         println(io, "exact: $(counts["exact"])")
         println(io, "mapped: $(counts["mapped"])")
+        println(io, "greeklex kept: $(counts["kept"])")
         println(io, "carried over: $carried")
         println(io, "ambiguous: $(counts["ambiguous"])")
         println(io, "no match: $(counts["missing"])")
-        println(io, "editorial exact/mapped/ambiguous/missing: $(kind_counts["editorial"]["exact"])/$(kind_counts["editorial"]["mapped"])/$(kind_counts["editorial"]["ambiguous"])/$(kind_counts["editorial"]["missing"])")
-        println(io, "morphology exact/mapped/ambiguous/missing: $(kind_counts["morphology"]["exact"])/$(kind_counts["morphology"]["mapped"])/$(kind_counts["morphology"]["ambiguous"])/$(kind_counts["morphology"]["missing"])")
+        println(io, "editorial exact/mapped/kept/ambiguous/missing: $(kind_counts["editorial"]["exact"])/$(kind_counts["editorial"]["mapped"])/$(kind_counts["editorial"]["kept"])/$(kind_counts["editorial"]["ambiguous"])/$(kind_counts["editorial"]["missing"])")
+        println(io, "morphology exact/mapped/kept/ambiguous/missing: $(kind_counts["morphology"]["exact"])/$(kind_counts["morphology"]["mapped"])/$(kind_counts["morphology"]["kept"])/$(kind_counts["morphology"]["ambiguous"])/$(kind_counts["morphology"]["missing"])")
+        gk = [r for r in report if startswith(r[8], GREEKLEX_PREFIX)]
+        gk_missing = [r for r in gk if r[2] == "missing"]
+        println(io, "greeklex rows: $(length(gk)); unmatched: $(length(gk_missing))")
     end
 
     println(read(summary, String))

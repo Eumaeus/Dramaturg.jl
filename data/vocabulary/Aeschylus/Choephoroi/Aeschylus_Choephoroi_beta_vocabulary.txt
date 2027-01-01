@@ -428,7 +428,6 @@ ei)dw=men
 ei)ka/sai
 ei)ko/s
 ei)kw/s
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pou=s'
@@ -1258,7 +1257,6 @@ pepragme/nwn
 peprame/noi
 peptwke/nai
 peptwko/twn
-per
 perai=non
 peribalw/n
 perigrafa/
@@ -1484,6 +1482,7 @@ pe/plous
 pe/plwn
 pe/poiqa
 pe/pusqe
+pe/r
 pe/rain'
 ph/masin
 pi/etai
@@ -2510,13 +2509,13 @@ e)pi/sxes
 e)po/rsunen
 e)pw/numon
 e)pw/|mwcen
+e)p'
 e)rgaste/on
 e)rei/detai
 e)rw=
 e)s
 e)sqlw=n
 e)stalme/non
-e)sti
 e)stin
 e)ste/
 e)sti/

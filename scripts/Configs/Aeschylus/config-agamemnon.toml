@@ -76,7 +76,7 @@ master_morph_dict = "data/morphology/Greek_Morphology.cex"
 
 user_morphology_dir = "source-data/morphology/Aeschylus/user-generated"
 
-editor_index_files = "source-data/edited_morphology/Aeschylus_Agamemnon/"
+editor_index_files = "source-data/edited_morphology_morpheus2027/Aeschylus_Agamemnon/"
 
 editor_index_error = "data/morphology/Aeschylus/editorial_index_error_agamemnon.txt"
 

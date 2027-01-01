@@ -439,7 +439,6 @@ ei)ko/s
 ei)ko/tws
 ei)kh=|
 ei)lhmme/nw
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -2554,6 +2553,7 @@ e)po/nta
 e)po/ppusen
 e)ph/|noun
 e)pw=n
+e)p'
 e)rastai/
 e)rastw=n
 e)rgaso/meq'
@@ -2574,7 +2574,6 @@ e)sqi/wn
 e)skuqrw/pazo/n
 e)stefanwme/noi
 e)stefanwme/nos
-e)sti
 e)stin
 e)sti/
 e)sti/i

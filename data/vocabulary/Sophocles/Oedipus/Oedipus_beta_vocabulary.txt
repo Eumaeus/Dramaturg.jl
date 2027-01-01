@@ -516,7 +516,6 @@ ei)ka/sai
 ei)ko/s
 ei)ko/tos
 ei)kh=
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1488,7 +1487,6 @@ pepragme/non
 pepragme/n'
 peptwko/tes
 pepusme/nos
-per
 peribo/aton
 peripolou=nt'
 peripota=tai
@@ -1731,6 +1729,7 @@ pe/myon
 pe/myw
 pe/nqos
 pe/nt'
+pe/r
 pe/ra
 pe/rsai
 pe/tomai
@@ -3083,6 +3082,7 @@ e)pi/stw
 e)po/yimon
 e)pw/numon
 e)ph=re
+e)p'
 e)rasth/s
 e)rga/thn
 e)reuna=|
@@ -3102,7 +3102,6 @@ e)sme/n
 e)soi/mhn
 e)spa/rh
 e)steila/mhn
-e)sti
 e)stin
 e)sta/qh
 e)ste/

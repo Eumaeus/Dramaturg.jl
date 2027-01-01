@@ -537,6 +537,7 @@ frequency	form	turns
 2	οἴμ’	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:354.1.text.token1,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:587.1.text.token1
 2	κάρα	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:9.1.text.token7,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:308.1.text.token2
 2	εὔχου	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:393.1.text.token1,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:686.1.text.token1
+2	εἰμί	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:489.1.text.token3,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1299.1.text.token5
 2	αἰσχρά	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:505.1.text.token3,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1324.1.text.token2
 2	εἴπῃς	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:128.1.text.token3,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:386.1.text.token3
 2	ῥα	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:177.1.text.token2,urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:954.1.text.token2
@@ -1246,7 +1247,6 @@ frequency	form	turns
 1	Σουνίου	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1220.1.text.token3
 1	ἐλλείπειν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1379.1.text.token5
 1	θοόν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:247.1.text.token2
-1	εἰμί	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:489.1.text.token3
 1	ἠμείψατο	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:766.1.text.token5
 1	ἐμφανῆ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:538.1.text.token5
 1	ἡδονῆς	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:382.1.text.token6
@@ -1271,7 +1271,6 @@ frequency	form	turns
 1	ναυλόχους	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:460.1.text.token5
 1	ἐφορμήσαντα	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1143.1.text.token2
 1	ἀπορριφθήσομαι	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1019.1.text.token5
-1	περ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1117.1.text.token9
 1	χὤ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1041.1.text.token4
 1	φράσον	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:94.1.text.token7
 1	ἄρχοντές	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:668.1.text.token1
@@ -1512,6 +1511,7 @@ frequency	form	turns
 1	δέρχθη	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:425.1.text.token3
 1	ἔθρεψεν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:643.1.text.token4
 1	ποίαισι	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:46.1.text.token1
+1	πέρ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1117.1.text.token9
 1	κυνῆς	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1287.1.text.token1
 1	σχήσει	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:684.1.text.token6
 1	ἐλπίζει	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:799.1.text.token3
@@ -1843,7 +1843,6 @@ frequency	form	turns
 1	ὁμοίως	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:276.1.text.token3
 1	ἐχάλκευσεν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1034.1.text.token5
 1	δοκεῖς	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:594.2.text.token3
-1	εἰμι	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1299.1.text.token5
 1	νικώμενος	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1353.1.text.token7
 1	Ἐρινύες	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:843.1.text.token7
 1	ἐγκεκλῃμένους	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1274.1.text.token5
@@ -1872,6 +1871,7 @@ frequency	form	turns
 1	εἴσω	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:11.1.text.token4
 1	ἐπίστασθαί	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:281.1.text.token5
 1	ἐπεστράτευσεν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1056.1.text.token2
+1	ἐσμέν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1320.1.text.token4
 1	ἁμερίων	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:397.1.text.token9
 1	ἅπερ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:168.1.text.token2
 1	ὄκνῳ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:82.1.text.token7
@@ -2306,7 +2306,6 @@ frequency	form	turns
 1	ἐφήκεις	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:34.1.text.token3
 1	λάθρᾳ	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1137.1.text.token4
 1	κάκιστα	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:839.1.text.token4
-1	ἐσμεν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1320.1.text.token4
 1	λύει	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:676.1.text.token1
 1	σκαιόν	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1225.1.text.token4
 1	κἀνόητ’	urn:cts:greekLit:tlg0011.tlg003.fu-sp.tok:1272.1.text.token5

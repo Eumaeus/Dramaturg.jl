@@ -535,7 +535,7 @@ ei)de/nai
 ei)do/twn
 ei)ko/s
 ei)ko/tws
-ei)mi
+ei)mi/
 ei)m'
 ei)pei=n
 ei)pe/
@@ -2772,6 +2772,7 @@ e)pi/nomen
 e)pi/thdes
 e)po/yetai
 e)pw=n
+e)p'
 e)ratoi=s
 e)rei=n
 e)rei=s
@@ -2785,11 +2786,9 @@ e)sqh=q'
 e)skeu/asen
 e)skuklhsa/tw
 e)skuli/sas
-e)smen
 e)sme/n
 e)spoudakui=a
 e)ste
-e)sti
 e)stin
 e)stukw/s
 e)sti/

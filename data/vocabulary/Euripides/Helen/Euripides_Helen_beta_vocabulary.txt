@@ -648,7 +648,6 @@ ei)ka/sai
 ei)kw/
 ei)lapi/nas
 ei)lati/nas
-ei)mi
 ei)mi/
 ei)m'
 ei)nali/ais
@@ -3551,6 +3550,7 @@ e)pi/
 e)pi/statai
 e)pi/sxes
 e)pi/sxet'
+e)p'
 e)reipi/wn
 e)retma/
 e)reunh/sas
@@ -3575,12 +3575,10 @@ e)sqh=ta
 e)sqh=tes
 e)sqh=ti
 e)sqh=ta/
-e)smen
 e)sme/n
 e)sora=|
 e)soi/somai
 e)spesei=n
-e)sti
 e)stin
 e)sta/lh
 e)ste/rhs'

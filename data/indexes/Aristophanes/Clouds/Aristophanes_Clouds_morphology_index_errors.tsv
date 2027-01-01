@@ -7,9 +7,7 @@ urn	urn:cite2:furman:cex.2026:aristophanes_project	urn:cite2:furman:cex.2026:ari
 license	Creative Commons Attribution Share Alike	Creative Commons Attribution Share Alike	no_match_in_morph_dict
 	!ctscatalog	!ctscatalog	no_match_in_morph_dict
 urn	citationScheme	citationScheme	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu.sp.token:	line/speech/speaker/token,line/speech/text/token	line/speech/speaker/token,line/speech/text/token	no_match_in_morph_dict
-urn	citationScheme	citationScheme	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:	line/speech/speaker,line/speech/text	line/speech/speaker,line/speech/text	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:	line/speech/speaker,text/token	line/speech/speaker,text/token	no_match_in_morph_dict
 	!ctsdata	!ctsdata	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:2.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -27,7 +25,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:12.1.speaker.token1	Στρεψιάδ�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:13.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:14.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:15.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:15.1.text.token4	ξυνωρικεύεται	ξυνωρικεύεται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:16.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:17.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:18.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -77,6 +74,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:53.1.speaker.token1	Στρεψιάδ�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:54.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:55.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:56.1.speaker.token1	Θεράπων	Θεράπων	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:56.1.text.token4	ἔνεστ’	ἔνεστ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:57.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:58.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:58.2.speaker.token1	Θεράπων	Θεράπων	no_match_in_morph_dict
@@ -336,6 +334,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:287.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:288.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:290.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:293.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:293.1.text.token8	ἀνταποπαρδεῖν	ἀνταποπαρδεῖν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:294.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:295.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:298.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -352,7 +351,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:310.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:311.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:312.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:313.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:313.1.text.token2	μοῦσα	μοῦσα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:314.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:315.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:319.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -365,6 +363,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:326.1.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:326.3.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:328.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:330.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:331.1.text.token5	οἶσθ’	οἶσθ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:335.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:336.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:337.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -393,6 +392,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:360.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:361.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:362.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:363.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:363.1.text.token3	πόλλ’	πόλλ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:364.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:366.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:366.1.text.token11	οὑλύμπιος	οὑλύμπιος	no_match_in_morph_dict
@@ -414,6 +414,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:389.1.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:390.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:390.1.text.token3	παππὰξ	παππάξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:390.1.text.token4	παππάξ	παππάξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:390.1.text.token6	κἄπειτ’	κἄπειτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:390.1.text.token8	παπαπαππάξ	παπαπαππάξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:391.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:391.1.text.token6	παπαπαππὰξ	παπαπαππάξ	no_match_in_morph_dict
@@ -422,17 +423,18 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:394.1.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:394.1.text.token8	πορδὴ	πορδή	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:395.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:396.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:396.1.text.token9	περιφλύει	περιφλύει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:397.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:400.1.text.token2	Κλεώνυμον	Κλεώνυμον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:403.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:408.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:408.1.text.token9	Διασίοισιν	Διασίοισιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:409.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:410.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:411.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:412.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:413.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:414.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:414.1.text.token9	ἔνεστιν	ἔνεστιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:415.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:416.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:417.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -492,12 +494,13 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:481.1.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:483.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:484.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:485.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:486.1.text.token1	ἔνεστι	ἔνεστι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:487.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:487.1.text.token4	ἔνεστ’	ἔνεστ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:488.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:491.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:494.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:495.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:495.1.text.token2	ἐπισχὼν	ἐπισχών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:496.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:497.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:499.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -546,6 +549,8 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:540.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:541.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:542.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:543.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:543.1.text.token2	εἰσῇξε	εἰσῇξε	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:543.1.text.token3	δᾷδας	δᾷδας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:544.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:545.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:546.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -562,6 +567,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:553.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:553.1.text.token4	Μαρικᾶν	Μαρικᾶν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:554.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:555.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:555.1.text.token7	οὕνεχ’	οὕνεχ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:556.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:557.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:557.1.text.token2	Ἕρμιππος	Ἕρμιππος	no_match_in_morph_dict
@@ -617,7 +623,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:603.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:603.1.text.token1	Παρνασσίαν	Παρνασσίαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:604.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:605.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:605.1.text.token1	Βάκχαις	Βάκχαις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:606.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:607.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:608.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -640,7 +645,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:623.1.text.token9	Ὑπέρβολος
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:624.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:625.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:626.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:631.1.text.token2	ἐπιλέλησται	ἐπιλέλησται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:633.1.text.token2	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:634.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:635.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -763,6 +767,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:770a.speaker.token1	Στρεψιάδ�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:771.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:772.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:773.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:773.2.text.token1	οἴμ’	οἴμ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:774.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:775.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:778.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -773,7 +778,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:781.2.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:782.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:782.1.text.token4	τεθνεῶτος	τεθνεῶτος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:784.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:785.1.text.token3	ἐπιλήθει	ἐπιλήθει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:787.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:788.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:789.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -856,8 +860,8 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:851.1.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:852.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:853.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:854.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:854.1.text.token3	πόλλ’	πόλλ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:855.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:855.1.text.token1	ἐπελανθανόμην	ἐπελανθανόμην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:856.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:857.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:858.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
@@ -870,7 +874,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:862.1.speaker.token1	Στρεψιάδ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:863.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:864.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:864.1.text.token2	’πριάμην	’πριάμην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:864.1.text.token4	Διασίοις	Διασίοις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:865.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:866.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:867.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -900,6 +903,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:896.1.speaker.token1	Ἄδικος	Ἄ
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:899.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:900.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:901.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:901.1.text.token4	αὔτ’	αὔτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:902.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:903.2.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:904a.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
@@ -939,7 +943,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:950.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:951.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:955.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:956.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:956.1.text.token2	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:959.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:960.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:970.1.text.token6	Φρῦνιν	Φρῦνιν	no_match_in_morph_dict
@@ -993,6 +996,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1069.1.speaker.token1	Ἄδικος	�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1070.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1071.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1072.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1072.1.text.token1	ἅνεστιν	ἅνεστιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1073.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1074.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1075.1.speaker.token1	Ἄδικος	Ἄδικος	no_match_in_morph_dict
@@ -1042,7 +1046,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1129.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1130.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1131.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1132.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1132.1.text.token4	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1133.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1134.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1135.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1114,6 +1117,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1197.1.speaker.token1	Στρεψιά�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1198.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1199.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1200.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1200.1.text.token3	προὐτένθευσαν	προὐτένθευσαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1201.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1202.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1203.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1159,6 +1163,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1235.1.speaker.token1	Στρεψιά�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1236.1.speaker.token1	Πασίας	Πασίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1237.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1238.1.speaker.token1	Πασίας	Πασίας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1238.1.text.token1	οἴμ’	οἴμ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1238.2.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1239.1.speaker.token1	Πασίας	Πασίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1240.1.speaker.token1	Πασίας	Πασίας	no_match_in_morph_dict
@@ -1271,6 +1276,8 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1326.2.speaker.token1	Φειδιππ�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1327.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1328.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1329.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1329.1.text.token2	οἶσθ’	οἶσθ’	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1329.1.text.token5	πόλλ’	πόλλ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1330.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1330.2.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1331.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1297,7 +1304,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1347.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1348.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1349.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1350.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1350.1.text.token1	’σ’τὶ	’σ’τί	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1351.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1352.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1353.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1324,9 +1330,11 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1371.1.speaker.token1	Στρεψιά�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1372.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1372.1.text.token2	ὦλεξίκακε	ὦλεξίκακε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1373.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1373.1.text.token3	ἐξηνεσχόμην	ἐξηνεσχόμην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1374.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1375.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1376.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1376.1.text.token1	κἄπειτ’	κἄπειτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1377.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1378.1.speaker.token1	Φειδιππίδης	Φειδιππίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1379.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1335,7 +1343,6 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1379.3.speaker.token1	Φειδιππ�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1380.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1381.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1382.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1382.1.text.token11	ἐπέσχον	ἐπέσχον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1383.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1384.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1385.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1452,6 +1459,7 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1484.1.speaker.token1	Στρεψιά�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1485.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1486.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1487.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1487.1.text.token1	κἄπειτ’	κἄπειτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1488.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1489.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1490.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
@@ -1478,6 +1486,5 @@ urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1506.1.speaker.token1	Στρεψιά�
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1507.1.speaker.token1	Στρεψιάδης	Στρεψιάδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1508.1.speaker.token1	Ερμῆς	Ερμῆς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1509.1.speaker.token1	Ερμῆς	Ερμῆς	no_match_in_morph_dict
-urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1509.1.text.token1	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1510.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0019.tlg003.fu-sp.tok:1511.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict

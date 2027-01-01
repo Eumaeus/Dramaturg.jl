@@ -575,7 +575,6 @@ ei)kasqei/s
 ei)kasqh/somai
 ei)ka/sai
 ei)kh=|
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -3006,6 +3005,7 @@ e)pi/shmon
 e)pu/rgws'
 e)ph=lqon
 e)pw|do/s
+e)p'
 e)rga/sh|
 e)reqi/zwn
 e)reyo/mesqa
@@ -3022,7 +3022,6 @@ e)sei=de
 e)sei=don
 e)sora=|s
 e)sthri/zeto
-e)sti
 e)sth/rice
 e)sti/
 e)sti/n

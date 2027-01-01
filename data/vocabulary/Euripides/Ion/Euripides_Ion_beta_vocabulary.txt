@@ -594,7 +594,6 @@ ei)dh=|s
 ei)ka/dwn
 ei)ko/s
 ei)ko/tws
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1744,7 +1743,6 @@ peplasme/non
 peprwme/nw|
 peprwme/n'
 pepusme/nai
-per
 perai/nw
 peribalei=n
 peribalou=sa
@@ -2001,6 +1999,7 @@ pe/ponqen
 pe/ponqe/
 pe/ptwka
 pe/ptwke
+pe/r
 pe/ra
 pe/raine
 pe/sh|
@@ -3409,6 +3408,7 @@ e)pi/statai
 e)pi/sxes
 e)pw/numoi
 e)pw/numos
+e)p'
 e)reuna=|
 e)rei/dou
 e)rei=s
@@ -3427,14 +3427,12 @@ e)sqlou=
 e)sqlo/n
 e)sqlo/s
 e)sqlw=n
-e)smen
 e)sme/n
 e)spesou=mai
 e)spesou=sa
 e)spesw/n
 e)spa/rhmen
 e)spi/ptei
-e)sti
 e)stin
 e)sti/
 e)sti/n
@@ -4042,4 +4040,3 @@ r(i=yai
 'lelh/smeqa
 'ce/qhk'
 'ce/legxe/
-'s

@@ -695,7 +695,6 @@ ei)de/nai
 ei)dw/s
 ei)dh=t'
 ei)ko/s
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1851,7 +1850,6 @@ peponqw/s
 pepragme/noisin
 pepra=xqai
 peptwko/tes
-per
 peraite/rw
 perai/nei
 perai/netai
@@ -2142,6 +2140,7 @@ pe/plous
 pe/poiqa
 pe/poiq'
 pe/praktai
+pe/r
 pe/ric
 pe/rswn
 pe/sea
@@ -3700,6 +3699,7 @@ e)ph/|nesa
 e)ph=lqon
 e)ph=n
 e)pw|dw=n
+e)p'
 e)rei=
 e)rei=s
 e)rre/tw
@@ -3719,7 +3719,6 @@ e)ski/rtwn
 e)sku/leue/
 e)speso/ntes
 e)spei/santo
-e)sti
 e)stin
 e)sta/lass'
 e)ste/nazon

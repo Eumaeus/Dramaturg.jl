@@ -513,7 +513,6 @@ ei)kasqh/setai
 ei)ko/s
 ei)ko/ta
 ei)liggiw=
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1377,7 +1376,6 @@ peplw/mata
 pepoiqoi/h
 pepre/sbeukas
 pepra=sqai
-per
 perialourgo/s
 perido/sqai
 perieptisme/noi
@@ -1613,6 +1611,7 @@ pe/nt'
 pe/os
 pe/ous
 pe/plwn
+pe/r
 pe/rdomai
 pe/rusi
 pe/traisi
@@ -2798,6 +2797,7 @@ e)pu/llia
 e)pa/|ceien
 e)ph/|nes'
 e)pw=n
+e)p'
 e)rasth/s
 e)rga/zei
 e)rga/somai/
@@ -2825,14 +2825,12 @@ e)skeuasme/nos
 e)skhnhme/noi
 e)skhru/ttetai
 e)skorodisme/nois
-e)smen
 e)sme/n
 e)speisa/mhn
 e)spei/sato
 e)spei/sw
 e)spe/myeien
 e)ste
-e)sti
 e)stin
 e)sti/
 e)sti/n

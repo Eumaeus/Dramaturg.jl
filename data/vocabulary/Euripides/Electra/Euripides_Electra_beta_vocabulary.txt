@@ -3039,6 +3039,7 @@ e)pi/sxes
 e)pi/tnanto
 e)po/rsun'
 e)pw/numos
+e)p'
 e)ratai/
 e)rga/th|
 e)retmoi=s
@@ -3057,10 +3058,9 @@ e)sqloi=sin
 e)sqlo/n
 e)sidw/n
 e)skuqisme/non
-e)smen
+e)sme/n
 e)sporeue/tw
 e)stai
-e)sti
 e)stin
 e)strathla/tei
 e)sti/

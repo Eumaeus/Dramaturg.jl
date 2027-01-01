@@ -18,7 +18,7 @@ frequency	elided_form	expanded_form	presentation_form	turns
 7	ἄρ’	ἄρα	ἄρα	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:166.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:168.1.text.token2,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:532.1.text.token6,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:649.1.text.token6,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:702.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:887.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:911.1.text.token2
 6	παρ’	παρά	παρά	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:22.1.text.token5,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:183.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:440a.1.text.token5,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:479.1.text.token4,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1170.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1193.1.text.token4
 6	ὥστ’	ὥστε	ὥστε	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:132.1.text.token4,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:395.1.text.token1,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:400.1.text.token5,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:411.1.text.token5,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:440a.1.text.token1,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:452.1.text.token1
-5	ἐπ’	ἐπί	ἐπί	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:84.1.text.token2,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:313.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:328.1.text.token2,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:721.1.text.token1,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:769.1.text.token2
+5	ἐπ’		ἐπ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:84.1.text.token2,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:313.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:328.1.text.token2,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:721.1.text.token1,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:769.1.text.token2
 5	τίν’	τίνα	τίνα	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:87.1.text.token2,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:768.1.text.token6,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:905.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1098.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1105.1.text.token3
 5	θ’	τε	τε	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:410.1.text.token4,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:576.1.text.token4,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:579.1.text.token5,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:656.1.text.token5,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:727.1.text.token6
 4	ὅδ’		ὅδ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:635.1.text.token1,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:708.1.text.token3,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:929.1.text.token1,urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1165.1.text.token1
@@ -90,6 +90,7 @@ frequency	elided_form	expanded_form	presentation_form	turns
 1	γυναῖκ’		γυναῖκ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:591.1.text.token5
 1	ᾔδησθ’		ᾔδησθ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:554.1.text.token9
 1	ἀπότρεκ’		ἀπότρεκ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1214.1.text.token6
+1	ἔξεστ’		ἔξεστ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:294.1.text.token4
 1	ἔνεσθ’		ἔνεσθ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:155.1.text.token1
 1	’		’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:404.1.text.token9
 1	ἔχ’		ἔχ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:230.1.text.token1
@@ -325,4 +326,3 @@ frequency	elided_form	expanded_form	presentation_form	turns
 1	εὕρητ’		εὕρητ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:792.1.text.token8
 1	πεπόνθατ’		πεπόνθατ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:534.1.text.token8
 1	τοῖσδ’		τοῖσδ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:1045.1.text.token3
-1	ἔξεστ’		ἔξεστ’	urn:cts:greekLit:tlg0019.tlg008.fu-sp.tok:294.1.text.token4

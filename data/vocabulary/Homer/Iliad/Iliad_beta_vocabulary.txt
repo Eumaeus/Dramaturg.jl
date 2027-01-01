@@ -3297,7 +3297,6 @@ ei)li/podas
 ei)lo/menoi
 ei)lu/sw
 ei)men
-ei)mi
 ei)me/n
 ei)mi/
 ei)m'
@@ -8328,7 +8327,6 @@ pepo/nhto
 pepu/qoit'
 pepu/sqai
 pepu/sqhn
-per
 perhse/menai
 perqome/nh
 periba/lleton
@@ -16632,7 +16630,6 @@ e)ssu/meno/s
 e)ste
 e)stefa/nwtai
 e)stefa/nwto
-e)sti
 e)stin
 e)stixo/wnto
 e)ston
