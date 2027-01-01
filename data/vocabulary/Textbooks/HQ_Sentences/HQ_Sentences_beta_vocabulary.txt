@@ -145,7 +145,6 @@ bou/lh|
 ba/lle
 bi/on
 bi/os
-g /
 ge
 ge:
 gegramme/na
@@ -231,7 +230,6 @@ gh=
 gh=n
 gh=s
 gh=|
-d /
 dai/mones
 dai/moni
 dedhlw/kasin
@@ -472,7 +470,6 @@ qa=tton
 qh=|s
 qu=sai
 qw=si
-kaq /
 kaqista/s
 kaqi/sth
 kainoi=s
@@ -511,6 +508,7 @@ kalo/n
 kalo/s
 kalh=s
 kalh=|
+kalw=n
 kalw=s
 katablhqe/ntwn
 katalabei=n
@@ -1144,7 +1142,7 @@ pe/myaim'
 pe/myeian
 pe/myein
 pe/myeis
-pe/myht /
+pe/myht'
 pe/myomen
 pe/myousi
 pe/myousin
@@ -1296,7 +1294,7 @@ sw|zome/nhs
 sw/|zesqai
 sw/|zetai
 sw/|zetai/
-sw/|zoint /
+sw/|zoint'
 sw/|zontes
 sw=ma
 sw=sai
@@ -1305,7 +1303,6 @@ sw=|zesqai
 sw=|zoint'
 sw=|zon
 sw=|zousi
-t /
 tacai/meqa
 tacw/meqa
 taxei/as
@@ -1580,7 +1577,7 @@ xoreutai/
 xoreutai=s
 xoreutw=n
 xoreu/ein
-xoreu/oit /
+xoreu/oit'
 xoreu/ousai
 xoreu/somen
 xoreu/sousi
@@ -1689,7 +1686,6 @@ a)lhqei/a|
 a)lhqei=s
 a)lhqh=
 a)lhqw=s
-a)ll /
 a)lla/
 a)llh/las
 a)llh/lous
@@ -1903,7 +1899,6 @@ a(/pantes
 a(/te
 a)=qla
 a)=qlon
-a)=r /
 a)=ra
 *)aqhai=oi
 *)aqhnai/ois
@@ -2455,14 +2450,12 @@ u(me/tera
 u(ma=s
 u(mi=n
 u(mw=n
-u(p /
 u(pakou/ein
 u(pakou=sai
 u(perbai/nonto/s
 u(pomei/nate
 u(pe/r
 u(po/
-u(f /
 u(f'
 u(/brin
 u(/bris
