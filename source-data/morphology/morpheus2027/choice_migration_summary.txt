@@ -1,0 +1,11 @@
+Morpheus_2027 choice migration
+profile: all
+editorial choices: 6090
+user morphology rows: 262
+exact: 4809
+mapped: 1082
+carried over: 5891
+ambiguous: 32
+no match: 429
+editorial exact/mapped/ambiguous/missing: 4746/1074/32/238
+morphology exact/mapped/ambiguous/missing: 63/8/0/191

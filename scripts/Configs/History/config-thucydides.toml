@@ -57,7 +57,7 @@ vocabulary_beta_suffix = "_beta_vocabulary.txt"
 [editorial]
 elision_dict      = "source-data/dictionaries/editorial_dict_elision.tsv"
 
-enclitics_dict    = "source-data/dictionaries/editorial-dict-enclitics.tsv"
+enclitics_dict    = "source-data/dictionaries/editorial_dict_enclitics.tsv"
 
 anastrophe_dict   = "source-data/dictionaries/editorial_dict_anastrophe.tsv"
 
@@ -74,3 +74,9 @@ editor_index_files = "source-data/edited_morphology/HistoryThucydides/"
 editor_index_error = "data/morphology/History/editorial_index_error_thucydides.txt"
 
 editor_index_morphology = "data/morphology/History/editorial_index_morphology_thucydides.cex"
+
+[morpheus2027]
+# Empty home uses MORPHEUS2027, then a sibling Morpheus_2027 checkout.
+home = ""
+# Rank nothing away. Built-in attic/epic profiles drop some flags.
+profile = "all"

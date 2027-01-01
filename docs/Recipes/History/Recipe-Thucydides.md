@@ -36,5 +36,8 @@ cp scripts/Configs/History/config-thucydides.toml scripts/config.toml
 
 julia --project=. scripts/generate_html_index.jl
 
-julia --project=. scripts/generate_html_reader_pages.jl	
+julia --project=. scripts/generate_html_reader_pages.jl
 
+## Julia Morpheus
+
+The Docker steps above remain available. To re-run this text with Morpheus_2027, follow `docs/Recipes/Morpheus2027.md` and use this text's config.
