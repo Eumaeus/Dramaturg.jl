@@ -10,6 +10,7 @@ fi
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SITE_DIR="${DRAMATURG_SITE_DIR:-$ROOT/_site}"
+PREVIEW_DIR="${DRAMATURG_PREVIEW_DIR:-$ROOT/_preview}"
 REMOTE_HOST="${DRAMATURG_REMOTE_HOST:-cblackwell@folio3.furman.edu}"
 REMOTE_DIR="${DRAMATURG_REMOTE_DIR:-~/dramaturg/}"
 
@@ -31,6 +32,7 @@ Usage: ./sync.sh [--assemble] [--upload]
 
 Environment overrides:
   DRAMATURG_SITE_DIR      Local assemble directory (default: <repo>/_site)
+  DRAMATURG_PREVIEW_DIR   Local preview root with /dramaturg/ and /ot/ (default: <repo>/_preview)
   DRAMATURG_REMOTE_HOST   SSH destination (default: cblackwell@folio3.furman.edu)
   DRAMATURG_REMOTE_DIR    Remote staging path (default: ~/dramaturg/)
 
@@ -61,25 +63,42 @@ assemble() {
     --exclude='.DS_Store' \
     "$ROOT/editions/html"/ "$SITE_DIR"/
 
-  # Webapps sit beside the texts so homepage links stay relative.
+  # Lexicon and POS generator stay with the Dramaturg tree. The 2020 Oedipus
+  # site is published separately at /ot/pages/ and is not copied into _site/.
   copy_tree "$ROOT/webapps/lsj-lexicon" "$SITE_DIR/lsj"
-  copy_tree "$ROOT/webapps/Oedipus2020/html" "$SITE_DIR/ot"
   copy_tree "$ROOT/webapps/pos-generator" "$SITE_DIR/pos-generator"
+  if [[ -d "$SITE_DIR/ot" ]]; then
+    rm -rf "$SITE_DIR/ot"
+  fi
+
+  mkdir -p "$PREVIEW_DIR/dramaturg"
+  rsync -a --delete \
+    --exclude='ai_queries' \
+    --exclude='.git' \
+    --exclude='.gitignore' \
+    --exclude='.DS_Store' \
+    "$SITE_DIR"/ "$PREVIEW_DIR/dramaturg"/
+  copy_tree "$ROOT/webapps/Oedipus2020/html" "$PREVIEW_DIR/ot"
 
   cat <<EOF
-Assembled publish tree: $SITE_DIR
+Assembled Dramaturg publish tree: $SITE_DIR
+Assembled local preview root:     $PREVIEW_DIR
 
 Expected public layout after the server copy step:
   /dramaturg/                 editions homepage and texts
   /dramaturg/lsj/             LSJ lexicon from webapps/lsj-lexicon
-  /dramaturg/ot/pages/        legacy Oedipus 2020 edition
   /dramaturg/pos-generator/   POS-tag generator
+  /ot/pages/                  legacy Oedipus 2020 edition, published separately
+
+The 2020 Oedipus site is not part of ~/dramaturg/. This script does not
+upload it. See docs/Publishing.md.
 
 Canonical reader-page lexicon links still use https://folio3.furman.edu/lsj/.
 Confirm whether that sibling path should also be refreshed before a real upload.
 
 Preview locally:
-  python3 -m http.server 8080 --directory "$SITE_DIR"
+  python3 -m http.server 8080 --directory "$PREVIEW_DIR"
+  then open http://127.0.0.1:8080/dramaturg/
 EOF
 }
 

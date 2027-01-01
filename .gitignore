@@ -22,6 +22,7 @@ morph/output/
 morph/source-data/words.txt
 _new_texts/*
 _site/
+_preview/
 editions/html/*
 !editions/html/Aristophanes/
 editions/html/Aristophanes/*
