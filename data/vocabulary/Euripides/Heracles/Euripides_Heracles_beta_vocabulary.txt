@@ -584,7 +584,7 @@ ei)dei/hs
 ei)dw=s'
 ei)ka/sai
 ei)kw/n
-ei)mi
+ei)mi/
 ei)m'
 ei)s
 ei)sakou/etai
@@ -3051,6 +3051,7 @@ e)pi/statai
 e)pu/rgou
 e)pa/|ein
 e)ph/|nes'
+e)p'
 e)retmoi=s
 e)rei/sas
 e)rei/smaq'
@@ -3071,13 +3072,12 @@ e)sqh=tos
 e)skeya/mhn
 e)skomisqw=sin
 e)sko/mize
-e)smen
+e)sme/n
 e)sora=n
 e)sorw=
 e)spani/zomen
 e)spesw/n
 e)spe/mpeis
-e)sti
 e)stin
 e)sta/lhn
 e)sti/

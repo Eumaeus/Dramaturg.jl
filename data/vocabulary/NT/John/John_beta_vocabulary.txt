@@ -504,7 +504,6 @@ ei)
 ei)de/nai
 ei)do/tes
 ei)dw/s
-ei)mi
 ei)mi/
 ei)pou=sa
 ei)pe/
@@ -2281,15 +2280,14 @@ e)rh/mou
 e)rh/mw|
 e)rw/thson
 e)skh/nwsen
-e)smen
 e)sme/n
 e)staurw/qh
 e)stau/rwsan
 e)ste
-e)sti
 e)stin
 e)stra/fh
 e)ste/
+e)sti/
 e)sti/n
 e)sfra/gisen
 e)sxa/th|

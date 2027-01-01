@@ -1211,7 +1211,6 @@ peplagme/nous
 peplw/matos
 pepoiqw/s
 peptwke/nai
-per
 perai/nei
 perqome/nan
 periba/llontai
@@ -1446,6 +1445,7 @@ pe/plwn
 pe/poiqa
 pe/ptwken
 pe/pwken
+pe/r
 pe/soi
 pe/trwn
 pe/feugen
@@ -2464,6 +2464,7 @@ e)pi/xaris
 e)pw/numon
 e)pw/numos
 e)ph=n
+e)p'
 e)ratw=n
 e)rgma/twn
 e)reiyi/toixoi
@@ -2478,7 +2479,6 @@ e)sqorei=n
 e)sqh/mata
 e)sqh=sin
 e)sme/n
-e)sti
 e)stin
 e)ste/
 e)sti/
@@ -2884,5 +2884,4 @@ r(u/tores
 'cwqen
 'potru/nou
 'ph/dhsen
-'s
 's'ti

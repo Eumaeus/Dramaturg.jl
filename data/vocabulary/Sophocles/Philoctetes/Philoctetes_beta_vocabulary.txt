@@ -474,7 +474,6 @@ ei)ko/s
 ei)ko/t'
 ei)luo/menos
 ei)luo/mhn
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1443,7 +1442,6 @@ pela/zein
 pela/tan
 pemfqei/s
 pepleu/kate
-per
 perirru/tou
 periste/llousin
 peri/
@@ -1733,6 +1731,7 @@ pe/paumai
 pe/pleukas
 pe/ponqas
 pe/pramai
+pe/r
 pe/ra
 pe/rgama
 pe/rgam'
@@ -2915,6 +2914,7 @@ e)pi/sxwmen
 e)po/yioi
 e)ph|sqo/mhn
 e)pw=n
+e)p'
 e)rgasei/eis
 e)rga/sei
 e)rga/tin
@@ -2929,8 +2929,7 @@ e)sqlou=
 e)sqlo/n
 e)sqlo/s
 e)sidw/n
-e)smen
-e)sti
+e)sme/n
 e)stin
 e)sti/
 e)sti/n

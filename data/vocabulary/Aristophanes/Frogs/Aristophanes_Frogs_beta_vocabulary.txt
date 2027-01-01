@@ -608,7 +608,6 @@ ei)ko/n'
 ei)ko/s
 ei)ko/tws
 ei)kh=|
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1683,7 +1682,6 @@ peplh/gmeq'
 peponqe/nai
 pepoi/hkas
 pepra/gamen
-per
 peraiwqh/somai
 perai/neis
 peridhsa/menos
@@ -1948,6 +1946,7 @@ pe/mpei
 pe/mpeis
 pe/nesqai
 pe/ptwken
+pe/r
 pe/raine
 pe/talon
 pe/tra
@@ -3282,11 +3281,10 @@ e)s
 e)sbolai/
 e)sbola/s
 e)sqlo/s
-e)smen
+e)sme/n
 e)spouda/kwsi
 e)spa=to
 e)stai
-e)sti
 e)stin
 e)strateume/noi
 e)sti/

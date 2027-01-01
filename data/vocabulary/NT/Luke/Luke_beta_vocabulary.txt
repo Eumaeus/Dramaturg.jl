@@ -1086,7 +1086,6 @@ ei)dw/s
 ei)dh=te
 ei)qisme/non
 ei)ko/na
-ei)mi
 ei)mi'
 ei)mi/
 ei)pei=n
@@ -4381,7 +4380,6 @@ e)sqi/ousin
 e)sqi/wn
 e)sqh=ta
 e)ski/rthsen
-e)smen
 e)sme/n
 e)sparganwme/non
 e)sparga/nwsen

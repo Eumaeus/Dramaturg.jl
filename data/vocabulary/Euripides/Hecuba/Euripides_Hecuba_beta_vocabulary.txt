@@ -520,7 +520,6 @@ ei)do/sin
 ei)dh=|s
 ei)ko/tws
 ei)lati/nan
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -2843,6 +2842,7 @@ e)pi/fqonoi
 e)pi/xeira
 e)pa/|cas
 e)pw|do/n
+e)p'
 e)reunw=n
 e)rei=
 e)rei=s
@@ -2863,7 +2863,6 @@ e)sqlo/s
 e)sqlw=n
 e)sme/n
 e)spa/nizes
-e)sti
 e)stin
 e)sti/
 e)sti/n

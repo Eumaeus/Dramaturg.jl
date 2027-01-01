@@ -594,7 +594,7 @@ ei)dw/s
 ei)ko/s
 ei)ko/ta
 ei)ko/tws
-ei)mi
+ei)mi/
 ei)m'
 ei)pei=n
 ei)pe/
@@ -1809,7 +1809,6 @@ pepusme/nh
 pepusme/noi
 pepwkw/s
 pepo/rqhtai
-per
 peribalw/n
 peripeth=
 peristixi/zw
@@ -2126,6 +2125,7 @@ pe/plhgmai
 pe/plois
 pe/ploisi
 pe/praktai
+pe/r
 pe/ran
 pe/sh|
 pe/traisi
@@ -3671,6 +3671,7 @@ e)po/yesqai
 e)po/yetai
 e)ph=n
 e)pw|do/n
+e)p'
 e)reidome/nou
 e)reipi/ois
 e)remnh=|
@@ -3692,7 +3693,6 @@ e)sqlh/n
 e)sqlw=n
 e)sqh=t'
 e)sko/mize
-e)sti
 e)stin
 e)sti/
 e)sti/n

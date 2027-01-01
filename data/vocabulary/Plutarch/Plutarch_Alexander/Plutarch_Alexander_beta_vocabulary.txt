@@ -1223,7 +1223,7 @@ ei)ko/tws
 ei)kw/n
 ei)lhfo/tes
 ei)lhfw/s
-ei)mi
+ei)mi/
 ei)pei=n
 ei)pe/
 ei)po/ntos
@@ -5957,7 +5957,6 @@ e)sterh=sqai
 e)stefanwme/noi
 e)stefanwme/nous
 e)stefa/nwse
-e)sti
 e)stin
 e)strath/ghse
 e)sti/

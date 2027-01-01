@@ -1654,7 +1654,6 @@ pepoihme/non
 pepoihme/nwn
 pepoi/hken
 pepoi/htai
-per
 peraino/menon
 periaptome/nhn
 peribolh=s
@@ -1992,6 +1991,7 @@ pe/nhtas
 pe/nqos
 pe/nte
 pe/ptwke
+pe/r
 pe/tron
 pe/fuke
 pe/fuken
@@ -3466,7 +3466,6 @@ e)rwtikh/
 e)rwtw=nta
 e)re/yei
 e)ru/masi
-e)sti
 e)stin
 e)sti/
 e)sti/n

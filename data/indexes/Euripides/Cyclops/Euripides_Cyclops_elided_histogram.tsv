@@ -25,7 +25,7 @@ frequency	elided_form	expanded_form	presentation_form	turns
 3	ποτ’	ποτε	ποτε	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:90.1.text.token2,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:142.1.text.token5,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:689.1.text.token5
 3	τᾷδ’		τᾷδ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:44.1.text.token2,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:49.1.text.token5,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:62a.1.text.token6
 3	ξέν’		ξέν’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:102.1.text.token4,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:548.1.text.token5,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:566.1.text.token4
-3	ἐπ’	ἐπί	ἐπί	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:424.1.text.token2,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:702.1.text.token3,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:706.1.text.token3
+3	ἐπ’		ἐπ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:424.1.text.token2,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:702.1.text.token3,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:706.1.text.token3
 2	’πὶ	ἐπί	ἐπί	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:603.1.text.token3,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:703.1.text.token2
 2	δῆτ’	δῆτα	δῆτα	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:198.1.text.token2,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:704.1.text.token2
 2	εἴμ’	εἴμι	εἴμι	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:249.1.text.token6,urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:520.1.text.token3
@@ -79,7 +79,7 @@ frequency	elided_form	expanded_form	presentation_form	turns
 1	διεκροτήσατ’		διεκροτήσατ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:180.1.text.token3
 1	κατθανούμεθ’		κατθανούμεθ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:201.1.text.token7
 1	τυρεύματ’		τυρεύματ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:162.1.text.token3
-1	’ς		’ς	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:240.1.text.token5
+1	’ς	εἰς	εἰς	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:240.1.text.token5
 1	κᾆτ’	κᾆτι	κᾆτι	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:563.1.text.token7
 1	ψύττ’		ψύττ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:49.1.text.token2
 1	γίγνεσθ’		γίγνεσθ’	urn:cts:greekLit:tlg0006.tlg001.fu-sp.tok:94.1.text.token3

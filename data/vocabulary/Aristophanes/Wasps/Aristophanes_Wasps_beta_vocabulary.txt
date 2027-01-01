@@ -645,7 +645,7 @@ ei)dh=q'
 ei)dh=|
 ei)qi/sqhs
 ei)ko/tas
-ei)mi
+ei)mi/
 ei)m'
 ei)pe/
 ei)po/ntes
@@ -3503,6 +3503,7 @@ e)pi/xalkon
 e)pi/xeira
 e)ph|tiw=nto
 e)pw=n
+e)p'
 e)rasta/
 e)rasth/s
 e)rei=n
@@ -3526,11 +3527,9 @@ e)skalw=
 e)skeko/mismai
 e)skeku/klhken
 e)ski/rta
-e)smen
 e)sme/n
 e)spouda/katon
 e)spe/tesq'
-e)sti
 e)stigme/nhn
 e)stin
 e)sta/lhs

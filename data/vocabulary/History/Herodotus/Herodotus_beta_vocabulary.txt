@@ -5787,7 +5787,6 @@ ei)ko/nos
 ei)kw/
 ei)lado/n
 ei)men
-ei)mi
 ei)me/n
 ei)mi/
 ei)nakisxi/lia
@@ -11709,7 +11708,6 @@ pepwko/ta
 pepo/listai
 pepo/nqamen
 pepo/nqasi
-per
 peraiwqei/s
 perai/hn
 perei)re/atai
@@ -24878,7 +24876,6 @@ e)stefanwme/noi
 e)stefanwme/nos
 e)stefanw=sqai
 e)stefa/nwnto
-e)sti
 e)stigme/non
 e)storgw/s
 e)strateu/eto

@@ -17,7 +17,6 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.9.token10	Ναζαρὲτ	Ναζαρέ�
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.9.token12	Γαλιλαίας	Γαλιλαίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.9.token17	Ἰορδάνην	Ἰορδάνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.9.token19	Ἰωάνου	Ἰωάνου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.13.token11	Σατανᾶ	Σατανᾶ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.14.token6	Ἰωάνην	Ἰωάνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.14.token12	Γαλιλαίαν	Γαλιλαίαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.15.token10	ἤγγικεν	ἤγγικεν	no_match_in_morph_dict
@@ -52,6 +51,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.18.token5	Ἰωάνου	Ἰωάνου	
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.18.token8	Φαρισαῖοι	Φαρισαῖοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.18.token20	Ἰωάνου	Ἰωάνου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.18.token25	Φαρισαίων	Φαρισαίων	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.21.token5	ἐπιράπτει	ἐπιράπτει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.23.token6	σάββασιν	σάββασιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.24.token3	Φαρισαῖοι	Φαρισαῖοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.24.token10	σάββασιν	σάββασιν	no_match_in_morph_dict
@@ -61,6 +61,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.28.token10	σαββάτου	σαββά
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.2.token6	σάββασιν	σάββασιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.4.token6	σάββασιν	σάββασιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.4.token12	σῶσαι	σῶσαι	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.5.token7	συνλυπούμενος	συνλυπούμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.5.token27	ἀπεκατεστάθη	ἀπεκατεστάθη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.6.token4	Φαρισαῖοι	Φαρισαῖοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.6.token8	Ἡρῳδιανῶν	Ἡρῳδιανῶν	no_match_in_morph_dict
@@ -84,11 +85,8 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.19.token2	Ἰούδαν	Ἰούδαν	
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.19.token3	Ἰσκαριώθ	Ἰσκαριώθ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.22.token6	Ἰεροσολύμων	Ἰεροσολύμων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.22.token10	Βεεζεβοὺλ	Βεεζεβούλ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.23.token10	Σατανᾶς	Σατανᾶς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.23.token11	Σατανᾶν	Σατανᾶν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.26.token4	Σατανᾶς	Σατανᾶς	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.32.token2	ἐκάθητο	ἐκάθητο	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.15.token19	Σατανᾶς	Σατανᾶς	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.19.token18	συνπνίγουσιν	συνπνίγουσιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.28.token9	εἶτεν	εἶτεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.28.token12	εἶτεν	εἶτεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.29.token2	δε	δε	no_match_in_morph_dict
@@ -101,7 +99,6 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.15.token19	λεγιῶνα	λεγιῶ�
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.22.token8	Ἰάειρος	Ἰάειρος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.23.token28	σωθῇ	σωθῇ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.28.token10	σωθήσομαι	σωθήσομαι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.29.token15	ἴαται	ἴαται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.34.token10	σέσωκέν	σέσωκέν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.35.token13	ἀπέθανεν	ἀπέθανεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.37.token13	Ἰάκωβον	Ἰάκωβον	no_match_in_morph_dict
@@ -120,6 +117,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.14.token5	Ἡρῴδης	Ἡρῴδης
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.14.token17	Ἰὼάνης	Ἰώάνης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.15.token5	Ἠλείας	Ἠλείας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.16.token4	Ἡρῴδης	Ἡρῴδης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.16.token8	ἀπεκεφάλισα	ἀπεκεφάλισα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.16.token9	Ἰωάνην	Ἰωάνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.17.token4	Ἡρῴδης	Ἡρῴδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.17.token8	Ἰωάνην	Ἰωάνην	no_match_in_morph_dict
@@ -137,6 +135,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.22.token6	Ἡρῳδιάδος	Ἡρ�
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.22.token12	Ἡρῴδῃ	Ἡρῴδῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.24.token15	Ἰωάνου	Ἰωάνου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.25.token20	Ἰωάνου	Ἰωάνου	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.27.token15	ἀπεκεφάλισεν	ἀπεκεφάλισεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.33.token2	εἶδαν	εἶδαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.40.token2	ἀνέπεσαν	ἀνέπεσαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.45.token17	Βηθσαιδάν	Βηθσαιδάν	no_match_in_morph_dict
@@ -144,7 +143,6 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.50.token4	εἶδαν	εἶδαν	no_ma
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.53.token8	Γεννησαρὲτ	Γεννησαρέτ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.53.token10	προσωρμίσθησαν	προσωρμίσθησαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.55.token10	κραβάττοις	κραβάττοις	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.56.token16	ἐτἵθεσαν	ἐτἵθεσαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.56.token37	ἐσώζοντο	ἐσώζοντο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:7.1.token6	Φαρισαῖοι	Φαρισαῖοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:7.1.token13	Ἰεροσολύμων	Ἰεροσολύμων	no_match_in_morph_dict
@@ -164,7 +162,6 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.7.token2	εἶχαν	εἶχαν	no_mat
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.10.token15	Δαλμανουθά	Δαλμανουθά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.11.token4	Φαρισαῖοι	Φαρισαῖοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.11.token7	συνζητεῖν	συνζητεῖν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.14.token2	ἐπελάθοντο	ἐπελάθοντο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.15.token12	Φαρισαίων	Φαρισαίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.15.token16	Ἡρῴδου	Ἡρῴδου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.22.token4	Βηθσαιδάν	Βηθσαιδάν	no_match_in_morph_dict
@@ -172,7 +169,6 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.25.token15	ἀπεκατέστη	ἀπ
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.27.token12	Καισαρίας	Καισαρίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.28.token7	Ἰωάνην	Ἰωάνην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.28.token13	Ἠλείαν	Ἠλείαν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.33.token17	Σατανᾶ	Σατανᾶ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.35.token8	σῶσαι	σῶσαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.35.token26	σώσει	σώσει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.37.token3	δοῖ	δοῖ	no_match_in_morph_dict
@@ -181,19 +177,21 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.2.token14	Ἰωάνην	Ἰωάνην	
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.3.token17	λευκᾶναι	λευκᾶναι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.4.token4	Ἠλείας	Ἠλείας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.4.token6	Μωυσεῖ	Μωυσεῖ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.4.token10	συνλαλοῦντες	συνλαλοῦντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.5.token8	Ῥαββεί	Ῥαββεί	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.5.token24	Μωυσεῖ	Μωυσεῖ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.5.token27	Ἠλείᾳ	Ἠλείᾳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.10.token7	συνζητοῦντες	συνζητοῦντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.11.token10	Ἠλείαν	Ἠλείαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.12.token6	Ἠλείας	Ἠλείας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.12.token12	ἀποκατιστάνει	ἀποκατιστάνει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.13.token6	Ἠλείας	Ἠλείας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.14.token6	εἶδαν	εἶδαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.14.token13	συνζητοῦντας	συνζητοῦντας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.15.token8	ἐξεθαμβήθησαν	ἐξεθαμβήθησαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.16.token5	συνζητεῖτε	συνζητεῖτε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.18.token6	ῥἤσσει	ῥἤσσει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.26.token17	ἀπέθανεν	ἀπέθανεν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.30.token1	Κἀκεῖθεν	Κἀκεῖθεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.30.token6	Γαλιλαίας	Γαλιλαίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.30.token13	γνοῖ	γνοῖ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.33.token4	Καφαρναούμ	Καφαρναούμ	no_match_in_morph_dict
@@ -201,6 +199,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.33.token16	ὁδῳ	ὁδῳ	no_match_i
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.38.token4	Ἰωάνης	Ἰωάνης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.38.token7	εἴδαμέν	εἴδαμέν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.1.token13	Ἰορδάνου	Ἰορδάνου	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.1.token16	συνπορεύονται	συνπορεύονται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.2.token4	Φαρισαῖοι	Φαρισαῖοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.3.token9	Μωυσῆς	Μωυσῆς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.4.token5	Μωυσῆς	Μωυσῆς	no_match_in_morph_dict
@@ -215,7 +214,6 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.41.token10	Ἰωάνου	Ἰωάνο�
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.46.token4	Ἰερειχώ	Ἰερειχώ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.46.token10	Ἰερειχὼ	Ἰερειχώ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.46.token21	Βαρτίμαιος	Βαρτίμαιος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.46.token24	ἐκάθητο	ἐκάθητο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.47.token6	Ναζαρηνός	Ναζαρηνός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.47.token13	Δαυεὶδ	Δαυείδ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.48.token14	Δαυείδ	Δαυείδ	no_match_in_morph_dict
@@ -248,6 +246,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.4.token10	ἐκεφαλίωσαν	ἐ
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.5.token17	ἀποκτέννυντες	ἀποκτέννυντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.13.token7	Φαρισαίων	Φαρισαίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.13.token10	Ἡρῳδιανῶν	Ἡρῳδιανῶν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.17.token17	ἐξεθαύμαζον	ἐξεθαύμαζον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.19.token3	Μωυσῆς	Μωυσῆς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.19.token11	ἀποθάνῃ	ἀποθάνῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.20.token12	ἀποθνήσκων	ἀποθνήσκων	no_match_in_morph_dict
@@ -291,6 +290,7 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.42.token8	ἤγγικεν	ἤγγικ�
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.43.token10	Ἰούδας	Ἰούδας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.45.token7	Ῥαββεί	Ῥαββεί	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.54.token18	συνκαθήμενος	συνκαθήμενος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.63.token4	διαρήξας	διαρήξας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.67.token13	Ναζαρηνοῦ	Ναζαρηνοῦ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.70.token22	Γαλιλαῖος	Γαλιλαῖος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.1.token23	Πειλάτῳ	Πειλάτῳ	no_match_in_morph_dict
@@ -304,9 +304,11 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.12.token3	Πειλᾶτος	Πειλ�
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.14.token3	Πειλᾶτος	Πειλᾶτος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.15.token3	Πειλᾶτος	Πειλᾶτος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.15.token13	Βαραββᾶν	Βαραββᾶν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.16.token15	συνκαλοῦσιν	συνκαλοῦσιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.21.token6	Κυρηναῖον	Κυρηναῖον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.21.token15	Ῥούφου	Ῥούφου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.22.token6	Γολγοθὰν	Γολγοθάν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.23.token4	ἐσμυρνισμένον	ἐσμυρνισμένον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.30.token1	σῶσον	σῶσον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.31.token18	σῶσαι	σῶσαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.32.token5	Ἰσραὴλ	Ἰσραήλ	no_match_in_morph_dict
@@ -347,13 +349,13 @@ urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.1.token22	ἱνα	ἱνα	no_match_in_
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.2.token8	των	των	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.2.token9	σαββάτων	σαββάτων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.3.token6	ἀποκυλίσει	ἀποκυλίσει	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.4.token5	ἀνακεκύλισται	ἀνακεκύλισται	no_match_in_morph_dict
+urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.5.token17	ἐξεθαμβήθησαν	ἐξεθαμβήθησαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.6.token11	Ναζαρηνὸν	Ναζαρηνόν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.7.token15	Γαλιλαίαν	Γαλιλαίαν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.9.token1	⟦Ἀναστὰς	⟦Ἀναστάς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.9.token5	σαββάτου	σαββάτου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.9.token8	Μαρίᾳ	Μαρίᾳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.9.token10	Μαγδαληνῇ	Μαγδαληνῇ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.16.token5	σωθήσεται	σωθήσεται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.19.token13	ἀνελήμφθη	ἀνελήμφθη	no_match_in_morph_dict
-urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.20a.token2	⟦Πάντα	⟦Πάντα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.20a.token23	ἀχρὶ	ἀχρί	no_match_in_morph_dict

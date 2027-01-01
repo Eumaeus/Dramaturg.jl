@@ -64,7 +64,7 @@ vocabulary_beta_suffix = "_beta_vocabulary.txt"
 [editorial]
 elision_dict      = "source-data/dictionaries/editorial_dict_elision.tsv"
 
-enclitics_dict    = "source-data/dictionaries/editorial-dict-enclitics.tsv"
+enclitics_dict    = "source-data/dictionaries/editorial_dict_enclitics.tsv"
 
 anastrophe_dict   = "source-data/dictionaries/editorial_dict_anastrophe.tsv"
 
@@ -76,6 +76,12 @@ master_morph_dict = "data/morphology/Greek_Morphology.cex"
 
 user_morphology_dir = "source-data/morphology/Aristophanes/user-generated"
 
-editor_index_files = "source-data/edited_morphology/Aristophanes/Aristophanes_Knights/"
+editor_index_files = "source-data/edited_morphology_morpheus2027/Aristophanes/Aristophanes_Knights/"
 
 editor_index_error = "data/morphology/Aristophanes/editorial_index_error_knights.txt"
+
+[morpheus2027]
+# Empty home uses MORPHEUS2027, then a sibling Morpheus_2027 checkout.
+home = ""
+# Rank nothing away. Built-in attic/epic profiles drop some flags.
+profile = "all"

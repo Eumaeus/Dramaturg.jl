@@ -16,6 +16,11 @@ _cwb/
 Dramaturg.code-workspace
 data/html_temp/
 morph/output/
+data/indexes/**/*_morpheus2027.tsv
+data/indexes/**/*_morpheus2027.tsv.unanalyzed
+data/indexes/**/*_morpheus2027.tsv.unlinked
+data/indexes/**/*_morpheus2027_full.tsv
+
 #*.log
 .DS_Store
 .gitignore

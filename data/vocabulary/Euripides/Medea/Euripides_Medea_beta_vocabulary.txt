@@ -500,7 +500,6 @@ ei)qi/sqai
 ei)ko/s
 ei)kw/
 ei)lapi/nais
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -2912,6 +2911,7 @@ e)pi/stasai
 e)pi/fqonos
 e)po/reuse
 e)ph/|nesa
+e)p'
 e)rasqei/s
 e)rasqh=nai
 e)rgaste/on
@@ -2932,13 +2932,11 @@ e)sbola/n
 e)sba=s'
 e)sei=de
 e)sqlou=
-e)smen
 e)sme/n
 e)spei=sqai
 e)spa/rass'
 e)sterhme/nh
 e)sterhme/noi
-e)sti
 e)stin
 e)sta/lhs
 e)sti/

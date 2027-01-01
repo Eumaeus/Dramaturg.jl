@@ -540,7 +540,6 @@ ei)ka/sai
 ei)ko/s
 ei)ko/tws
 ei)lhfo/tas
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pw/n
@@ -1697,7 +1696,6 @@ peponqo/t'
 peponqw/s
 peprwme/nhn
 pepra/cetai
-per
 perible/pois
 peri/
 pera=|s
@@ -1996,6 +1994,7 @@ pe/ponqa
 pe/ponq'
 pe/ptwken
 pe/pwn
+pe/r
 pe/ra
 pe/ran
 pe/rasin
@@ -3541,6 +3540,7 @@ e)pw/numos
 e)ph/|sqeto
 e)ph/|sqet'
 e)pw|dai=s
+e)p'
 e)ratu/ei
 e)rei/petai
 e)rei/sat'
@@ -3564,7 +3564,6 @@ e)sqh=ti/
 e)sme/n
 e)ste
 e)sterhme/nos
-e)sti
 e)stin
 e)sti/
 e)sti/n

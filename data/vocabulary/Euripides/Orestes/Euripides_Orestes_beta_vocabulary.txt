@@ -627,7 +627,6 @@ ei)dh=|
 ei)dh=|s
 ei)ko/s
 ei)ko/tws
-ei)mi
 ei)mi/
 ei)pei=n
 ei)rgasme/nos
@@ -1767,7 +1766,6 @@ penqi/mw|
 peprago/tas
 pepu/rgwsai
 pepa=sqai
-per
 perga/mwn
 peribalei=n
 peribalou=s'
@@ -2052,6 +2050,7 @@ pe/plwn
 pe/ponqa
 pe/prwtai/
 pe/ptwx'
+pe/r
 pe/raine
 pe/rain'
 pe/ras
@@ -3524,6 +3523,7 @@ e)ph/|nesa
 e)ph/|nes'
 e)ph/|noun
 e)ph=lqe
+e)p'
 e)rgma/twn
 e)rebo/qen
 e)rei=s
@@ -3539,7 +3539,6 @@ e)ske/yato
 e)spani/smeq'
 e)spesou=sa
 e)speso/ntos
-e)sti
 e)stin
 e)sti/
 e)sti/n

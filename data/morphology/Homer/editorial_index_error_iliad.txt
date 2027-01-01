@@ -1,0 +1,8 @@
+EDITORIAL INDEX CONFLICTS / NO-MATCHES
+======================================
+Generated: 2027-01-01T22:55:31.706
+Directory: source-data/edited_morphology_morpheus2027/Homer/Iliad/
+
+NO MATCH in master_morph_dict for CTS-URN: urn:cts:greekLit:tlg0012.tlg001.allen.tok:1.10.token7 (key: ("ὀλέκοντο", "o)le/konto", "ὀλέκω", "o)le/kw", "urn:cite2:hmt:lsj.chicago_md:n72934a", "v3piim---"))
+
+Build continuing WITHOUT editorial choices for the entries above.

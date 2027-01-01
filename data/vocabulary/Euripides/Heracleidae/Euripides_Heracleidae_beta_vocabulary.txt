@@ -363,7 +363,6 @@ ei)
 ei)de/nai
 ei)dw/s
 ei)ko/s
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -2271,6 +2270,7 @@ e)pi/fqonon
 e)po/rqeis
 e)ph/|nes'
 e)ph=lqon
+e)p'
 e)rasta/s
 e)rato/n
 e)rga/sh|
@@ -2288,9 +2288,7 @@ e)sqla/
 e)sqlo/s
 e)sqlw=n
 e)skemme/noi
-e)smen
 e)sme/n
-e)sti
 e)stin
 e)sti/
 e)sti/n

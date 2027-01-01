@@ -2299,7 +2299,6 @@ ei)lh/louqmen
 ei)li/podas
 ei)lu/atai
 ei)men
-ei)mi
 ei)me/n
 ei)mi/
 ei)n
@@ -6587,7 +6586,6 @@ pepthw=tes
 pepukasme/nos
 pepa/lakto
 pepo/thtai
-per
 peraiwqe/ntes
 periballome/nous
 periba/llei
@@ -13523,7 +13521,6 @@ e)ssu/meno/s
 e)ss'
 e)ste
 e)stefa/nwtai
-e)sti
 e)stin
 e)ston
 e)stufe/licen

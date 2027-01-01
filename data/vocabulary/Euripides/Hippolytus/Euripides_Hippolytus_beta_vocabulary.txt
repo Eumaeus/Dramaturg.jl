@@ -517,7 +517,6 @@ ei)
 ei)de/nai
 ei)dh=|
 ei)ko/s
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -3073,6 +3072,7 @@ e)po/reusas
 e)ph=ge
 e)pw|dai/
 e)pw|do/s
+e)p'
 e)rei=
 e)rw/twn
 e)ra=n
@@ -3087,7 +3087,6 @@ e)sqlh/n
 e)sqlo/n
 e)sko/poun
 e)sme/n
-e)sti
 e)stin
 e)ste/llou
 e)sth/samen

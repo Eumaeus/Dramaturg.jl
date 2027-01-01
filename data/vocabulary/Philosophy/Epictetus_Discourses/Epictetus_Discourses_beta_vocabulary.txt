@@ -1796,7 +1796,6 @@ ei)lhfw/s
 ei)likrinw=s
 ei)lh/fasi
 ei)lh/fate
-ei)mi
 ei)mi/
 ei)nai/
 ei)pei=n
@@ -12574,7 +12573,6 @@ e)siw/pa
 e)siw/pas
 e)skuqrwpako/ta
 e)ske/ptou
-e)smen
 e)smhgme/nas
 e)sme/n
 e)soloi/kizen
@@ -12594,7 +12592,6 @@ e)staurwme/noi
 e)ste
 e)stefanw=sqai
 e)stei/lw
-e)sti
 e)stin
 e)stoli/sqai
 e)strateume/non

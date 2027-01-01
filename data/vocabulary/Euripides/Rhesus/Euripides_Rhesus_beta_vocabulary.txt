@@ -415,7 +415,7 @@ ei)do/sin
 ei)do/tes
 ei)dh=|s
 ei)ka/sai
-ei)mi
+ei)mi/
 ei)pei=n
 ei)pw/n
 ei)rga/smeqa
@@ -2334,6 +2334,7 @@ e)pi/statai
 e)pi/fqonon
 e)po/reuse
 e)pw/numos
+e)p'
 e)rasqei/s
 e)reqi/zwn
 e)rei/sas
@@ -2350,7 +2351,7 @@ e)sdromh/n
 e)sqlou=
 e)sqlo/s
 e)sidw/n
-e)smen
+e)sme/n
 e)spai/sas
 e)stin
 e)sti/

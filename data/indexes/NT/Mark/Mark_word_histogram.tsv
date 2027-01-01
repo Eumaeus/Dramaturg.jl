@@ -338,6 +338,7 @@ frequency	form	turns
 4	ποιῆσαι	urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.5.token5,urn:cts:greekLit:tlg0031.tlg002.wh.tok:7.12.token5,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.7.token18,urn:cts:greekLit:tlg0031.tlg002.wh.tok:15.15.token9
 4	περιβλεψάμενος	urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.5.token2,urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.34.token2,urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.23.token2,urn:cts:greekLit:tlg0031.tlg002.wh.tok:11.11.token10
 4	οὗ	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.7.token13,urn:cts:greekLit:tlg0031.tlg002.wh.tok:13.30.token12,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.21.token19,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.32.token5
+4	εἰμί	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.7.token15,urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.50.token21,urn:cts:greekLit:tlg0031.tlg002.wh.tok:13.6.token10,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.62.token6
 4	ζωήν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.43.token19,urn:cts:greekLit:tlg0031.tlg002.wh.tok:45.token18,urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.17.token19,urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.30.token30
 4	ἀκάθαρτον	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.26.token7,urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.30.token4,urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.8.token8,urn:cts:greekLit:tlg0031.tlg002.wh.tok:25.token14
 4	ἔρημον	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.12.token9,urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.35.token12,urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.31.token10,urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.32.token7
@@ -473,7 +474,6 @@ frequency	form	turns
 3	βασιλείας	urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.11.token9,urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.23.token13,urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.34.token18
 3	Ῥαββεί	urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.5.token8,urn:cts:greekLit:tlg0031.tlg002.wh.tok:11.21.token7,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.45.token7
 3	φάγωσιν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.36.token15,urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.1.token13,urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.2.token15
-3	εἰμι	urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.50.token21,urn:cts:greekLit:tlg0031.tlg002.wh.tok:13.6.token10,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.62.token6
 3	ὕδατος	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.10.token6,urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.41.token7,urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.13.token20
 3	χερσίν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:7.2.token9,urn:cts:greekLit:tlg0031.tlg002.wh.tok:7.5.token25,urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.18.token5
 3	διεστείλατο	urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.43.token2,urn:cts:greekLit:tlg0031.tlg002.wh.tok:36.token2,urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.9.token7
@@ -1337,7 +1337,6 @@ frequency	form	turns
 1	δένδρα	urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.24.token9
 1	πεντακισχιλίους	urn:cts:greekLit:tlg0031.tlg002.wh.tok:8.19.token8
 1	τοιαῦτα	urn:cts:greekLit:tlg0031.tlg002.wh.tok:7.13.token14
-1	εἰμί	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.7.token15
 1	βλασφημίαι	urn:cts:greekLit:tlg0031.tlg002.wh.tok:3.28.token16
 1	ἀνέκραξαν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:6.49.token14
 1	δακτύλους	urn:cts:greekLit:tlg0031.tlg002.wh.tok:33.token11
@@ -1764,6 +1763,7 @@ frequency	form	turns
 1	Ἀβιάθαρ	urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.26.token11
 1	βιβλίον	urn:cts:greekLit:tlg0031.tlg002.wh.tok:10.4.token7
 1	ἐξελήλυθεν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:29.token10
+1	ἐσμέν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.9.token17
 1	ἐξελθοῦσαν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.30.token12
 1	κρατοῦσιν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:14.51.token12
 1	Σιώπα	urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.39.token10
@@ -2094,7 +2094,6 @@ frequency	form	turns
 1	εἰδότες	urn:cts:greekLit:tlg0031.tlg002.wh.tok:12.24.token10
 1	ὕδατα	urn:cts:greekLit:tlg0031.tlg002.wh.tok:9.22.token10
 1	ἀναβλέψασαι	urn:cts:greekLit:tlg0031.tlg002.wh.tok:16.4.token2
-1	ἐσμεν	urn:cts:greekLit:tlg0031.tlg002.wh.tok:5.9.token17
 1	οὕτω	urn:cts:greekLit:tlg0031.tlg002.wh.tok:2.7.token3
 1	ἠδύναντο	urn:cts:greekLit:tlg0031.tlg002.wh.tok:4.33.token11
 1	πνεύμασι	urn:cts:greekLit:tlg0031.tlg002.wh.tok:1.27.token16

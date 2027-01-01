@@ -631,7 +631,6 @@ ei)ko/s
 ei)ko/sin
 ei)ko/tws
 ei)ko/t'
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pe/
@@ -3367,6 +3366,7 @@ e)po/nei
 e)pa/|dous'
 e)ph/|nes'
 e)ph=lqon
+e)p'
 e)rai/net'
 e)rei/sas'
 e)rei=
@@ -3397,7 +3397,6 @@ e)sidoi/man
 e)sora=n
 e)spou/dazes
 e)sterh/somai
-e)sti
 e)stin
 e)stolisme/nas
 e)strateuo/mhn

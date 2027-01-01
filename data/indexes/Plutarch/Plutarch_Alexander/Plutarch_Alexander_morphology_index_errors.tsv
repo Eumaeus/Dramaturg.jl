@@ -8,19 +8,18 @@ urn	citationScheme	citationScheme	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:	Plaintext/token	Plaintext/token	no_match_in_morph_dict
 	!ctsdata	!ctsdata	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:1.1.token13	Πομπήϊος	Πομπήϊος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:1.2.token14	ἔνεστι	ἔνεστι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:1.2.token27	παιδιά	παιδιά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.1.token16	Αἰακίδης	Αἰακίδης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.1.token29	θρᾴκῃ	θρᾴκῃ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.1.token53	Ἀρύμβαν	Ἀρύμβαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.3.token20	Ἀρίστανδρος	Ἀρίστανδρος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.3.token22	Τελμησσεὺς	Τελμησσεύς	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.4.token15	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.5.token29	Κλώδωνές	Κλώδωνές	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.5.token32	Μιμαλλόνες	Μιμαλλόνες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.5.token38	Ἠδωνίσι	Ἠδωνίσι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:2.5.token44	Θρῄσσαις	Θρῄσσαις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.1.token11	Χαίρωνα	Χαίρωνα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.1.token28	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.2.token6	Ἐρατοσθένης	Ἐρατοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.2.token38	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.2.token48	ʹ	ʹ	no_match_in_morph_dict
@@ -29,9 +28,8 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.3.token27	Ἡγησίας	Ἡγη
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.5.token8	Παρμενίωνος	Παρμενίωνος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:3.5.token41	συγγεγεννημένον	συγγεγεννημένον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.1.token8	Λυσίππειοι	Λυσίππειοι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.1.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.1.token24	μάλισθ’	μάλισθ’	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.2.token31	μάλιστα	μάλιστα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.2.token26	ἐπεφοίνισσεν	ἐπεφοίνισσεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.2.token60	Ἀριστοξενείοις	Ἀριστοξενείοις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.3.token25	Θεόφραστος	Θεόφραστος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:4.5.token58	ʹ	ʹ	no_match_in_morph_dict
@@ -105,7 +103,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:9.6.token45	ʹ	ʹ	no_match_in_morph_
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:9.6.token64	ἐμπέπληκας	ἐμπέπληκας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:9.6.token66	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:10.1.token3	Πιξόδαρος	Πιξόδαρος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:10.1.token9	ὑποδυόμενος	ὑποδυόμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:10.1.token22	Ἀρριδαίῳ	Ἀρριδαίῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:10.1.token30	Ἀριστόκριτον	Ἀριστόκριτον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:10.1.token50	Ἀρριδαῖον	Ἀρριδαῖον	no_match_in_morph_dict
@@ -134,6 +131,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:11.5.token78	Θηβαίων	Θηβ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:11.6.token14	Πινδάρου	Πινδάρου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:11.6.token33	ἀποθανόντες	ἀποθανόντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:12.1.token18	Τιμοκλείας	Τιμοκλείας	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:12.2.token33	κατασκεπτομένου	κατασκεπτομένου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:12.3.token56	Χαιρωνείᾳ	Χαιρωνείᾳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:13.2.token56	Θηβαίων	Θηβαίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:13.3.token38	Θηβαίων	Θηβαίων	no_match_in_morph_dict
@@ -149,7 +147,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.3.token39	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.3.token49	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.4.token56	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.4.token63	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.5.token24	ʹἦν	ʹἦν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.5.token30	ποχὺν	ποχύν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:14.5.token43	Ἀρίστανδρος	Ἀρίστανδρος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.1.token42	Δοῦρις	Δοῦρις	no_match_in_morph_dict
@@ -164,8 +161,10 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.2.token73	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.2.token76	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.2.token86	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.3.token4	Περδίκκου	Περδίκκου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.4.token7	Ἀθηνᾷ	Ἀθηνᾷ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.3.token35	κατηνάλωσε	κατηνάλωσε	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:15.5.token4	περιϊέναι	περιϊέναι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:16.1.token16	Γρανικοῦ	Γρανικοῦ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:16.2.token17	ἐπηνωρθώσατο	ἐπηνωρθώσατο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:16.2.token25	Παρμενίωνος	Παρμενίωνος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:16.2.token44	Γρανικὸν	Γρανικόν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:16.4.token55	Ῥοισάκου	Ῥοισάκου	no_match_in_morph_dict
@@ -188,7 +187,8 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:17.5.token42	Ἀριστοτέλη�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:18.1.token3	Πισιδῶν	Πισιδῶν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:18.1.token12	Γόρδιον	Γόρδιον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:18.3.token5	Καππαδόκας	Καππαδόκας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:19.4.token11	ἀν	ἀν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:19.3.token4	Παρμενίων	Παρμενίων	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:19.5.token12	κατέδυσεν	κατέδυσεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:19.5.token47	ἐπέδειξε	ἐπέδειξε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:20.2.token15	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:20.2.token20	ʹ	ʹ	no_match_in_morph_dict
@@ -208,7 +208,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:20.8.token60	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:20.8.token67	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:20.8.token70	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:20.8.token74	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:21.1.token37	ἐπισχὼν	ἐπισχών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:21.1.token53	Λεοννάτον	Λεοννάτον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:21.1.token60	τέθνηκεν	τέθνηκεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:21.3.token38	υλαττομένας	υλαττομένας	no_match_in_morph_dict
@@ -227,7 +226,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.2.token31	Παρμενίωνι	�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.2.token35	Παρμενίωνι	Παρμενίωνι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.3.token12	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.3.token38	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.3.token41	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.4.token16	Ἄδαν	Ἄδαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.5.token8	Λεωνίδου	Λεωνίδου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.5.token26	ʹ	ʹ	no_match_in_morph_dict
@@ -236,10 +234,8 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.5.token36	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:22.5.token59	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:23.1.token27	ἀει	ἀει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:23.1.token52	παιδιά	παιδιά	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:23.1.token65	ἐπέσχε	ἐπέσχε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:23.2.token15	ἐνέπλησεν	ἐνέπλησεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:23.4.token46	κόλαζι	κόλαζι	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:23.5.token6	ἐκάθευδε	ἐκάθευδε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.1.token7	Ἰσσῷ	Ἰσσῷ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.1.token10	Δαμασκόν	Δαμασκόν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.1.token49	ἐνεπλήσθη	ἐνεπλήσθη	no_match_in_morph_dict
@@ -247,6 +243,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.5.token33	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.5.token38	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.6.token12	Ἀντιλιβάνῳ	Ἀντιλιβάνῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.6.token20	ἐξηκολούθησε	ἐξηκολούθησε	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:24.8.token36	περικαθημένους	περικαθημένους	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.1.token35	Ἀρίστανδρος	Ἀρίστανδρος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.1.token44	διωρίσατο	διωρίσατο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.2.token47	διενοήθη	διενοήθη	no_match_in_morph_dict
@@ -261,7 +258,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.5.token28	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.5.token46	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.5.token53	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:25.5.token68	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:26.1.token26	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:26.2.token14	Ἀλεξανδρεῖς	Ἀλεξανδρεῖς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:26.3.token57	Κανωβικοῦ	Κανωβικοῦ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:26.5.token14	μελαγγείῳ	μελαγγείῳ	no_match_in_morph_dict
@@ -277,7 +273,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:27.5.token62	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:27.5.token64	παιδίος	παιδίος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:27.5.token66	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:27.6.token4	Ψάμμωνος	Ψάμμωνος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:27.6.token11	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.1.token35	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.1.token41	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.1.token44	ʹ	ʹ	no_match_in_morph_dict
@@ -294,7 +289,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.2.token72	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.2.token75	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.2.token103	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:28.3.token6	Ἀνάξαρχον	Ἀνάξαρχον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.1.token53	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.1.token55	Νικοκρέων	Νικοκρέων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.1.token59	Πασικράτης	Πασικράτης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.1.token61	Σόλιος	Σόλιος	no_match_in_morph_dict
@@ -313,9 +307,11 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.4.token52	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.4.token53	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.4.token59	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.4.token64	ʹ	ʹ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.4.token66	Παρμενίων	Παρμενίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:29.4.token67	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.1.token3	μετεμελήθη	μετεμελήθη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.1.token7	ἀποθανούσης	ἀποθανούσης	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.1.token36	συνεαλώκεισαν	συνεαλώκεισαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.1.token49	Τείρεως	Τείρεως	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.2.token8	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.2.token12	ʹ	ʹ	no_match_in_morph_dict
@@ -340,7 +336,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.5.token8	Τείρεως	Τείρ
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.5.token18	τεθνεῶσαν	τεθνεῶσαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.5.token58	ἐπιδεδειγμένον	ἐπιδεδειγμένον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.6.token37	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.6.token43	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.6.token73	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.7.token1	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:30.7.token30	ʹ	ʹ	no_match_in_morph_dict
@@ -350,10 +345,9 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.2.token43	Φιλώτας	Φιλ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.2.token82	Ἐρατοσθένης	Ἐρατοσθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.3.token18	Γαυγαμήλοις	Γαυγαμήλοις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.4.token54	Ἀριστάνδρου	Ἀριστάνδρου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.5.token8	μάλιστα	μάλιστα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.5.token9	Παρμενίων	Παρμενίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.5.token18	Νιφάτου	Νιφάτου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.5.token23	Γορδυαίων	Γορδυαίων	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.5.token35	συμμεμιγμένη	συμμεμιγμένη	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.7.token7	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.7.token13	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:31.8.token11	τηλικαύτης	τηλικαύτης	no_match_in_morph_dict
@@ -365,8 +359,8 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.2.token43	ἐπεδείξατο	
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.3.token13	Παρμενίωνα	Παρμενίωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.3.token16	Βακτριανῆς	Βακτριανῆς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.3.token28	Μαζαίου	Μαζαίου	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.3.token45	Παρμενίων	Παρμενίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.4.token19	Παρμενίωνος	Παρμενίωνος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.4.token32	ἐπιλελῆσθαι	ἐπιλελῆσθαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.4.token53	ἀποθανοῦνται	ἀποθανοῦνται	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.5.token3	Παρμενίωνι	Παρμενίωνι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:32.5.token32	Ἰσσῷ	Ἰσσῷ	no_match_in_morph_dict
@@ -377,13 +371,13 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.2.token4	Ἀρίστανδρος
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.2.token11	ἐπεδείκνυτο	ἐπεδείκνυτο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.3.token3	συμμεμῖξαι	συμμεμῖξαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.3.token57	συνεσπειραμένοις	συνεσπειραμένοις	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.4.token39	περισπαίροντες	περισπαίροντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.6.token15	Παρμενίωνος	Παρμενίωνος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.6.token35	Παρμενίωνα	Παρμενίωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:33.6.token62	Καλλισθένης	Καλλισθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:34.1.token54	Πλαταιεῦσι	Πλαταιεῦσι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:34.2.token12	Φαΰλλου	Φαΰλλου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:35.1.token4	Βαβυλωνίαν	Βαβυλωνίαν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:35.1.token11	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:35.2.token1	ἐπιδεικνύμενοι	ἐπιδεικνύμενοι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:35.3.token4	Ἀθηνοφάνης	Ἀθηνοφάνης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:35.3.token24	ῥᾴθυμον	ῥᾴθυμον	no_match_in_morph_dict
@@ -403,7 +397,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:37.3.token29	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:37.3.token47	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:37.4.token37	τεθνηκότες	τεθνηκότες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:38.1.token13	παιδιὰν	παιδιάν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:38.1.token34	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:38.2.token25	Ξέρξου	Ξέρξου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.1.token43	ἐπιδειξάμενος	ἐπιδειξάμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.1.token46	ʹ	ʹ	no_match_in_morph_dict
@@ -433,6 +426,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.5.token1	ʹ	ʹ	no_match_in_morph_
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.5.token4	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.5.token7	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.5.token29	ʹ	ʹ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.5.token51	συναναγινώσκοντος	συναναγινώσκοντος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.6.token1	Μαζαίου	Μαζαίου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.6.token20	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.6.token37	ʹ	ʹ	no_match_in_morph_dict
@@ -440,6 +434,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.6.token38	Παρμενίωνι	�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.6.token59	Ἀντίπατρον	Ἀντίπατρον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.7.token26	Ἀντιπάτρου	Ἀντιπάτρου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:39.7.token35	Ἀντίπατρον	Ἀντίπατρον	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:40.1.token8	ἐκτετρυφηκότας	ἐκτετρυφηκότας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:40.1.token18	Ἅγνωνα	Ἅγνωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:40.1.token29	Λεοννάτῳ	Λεοννάτῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:40.1.token41	Φιλώτᾳ	Φιλώτᾳ	no_match_in_morph_dict
@@ -479,9 +474,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.1.token17	Σελεύκου	Σε�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.1.token25	Πευκέσταν	Πευκέσταν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.1.token28	Νίκωνα	Νίκωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.1.token36	Μεγαβύζῳ	Μεγαβύζῳ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.1.token44	καθεζομένου	καθεζομένου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.2.token49	μάλιστα	μάλιστα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.3.token51	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.3.token54	ἀνυδρίον	ἀνυδρίον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.4.token39	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:42.4.token42	ʹ	ʹ	no_match_in_morph_dict
@@ -498,7 +490,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:43.2.token71	Πολυστράτου
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:43.3.token35	ἐκατέρῳ	ἐκατέρῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:43.3.token73	Ἐξάθρην	Ἐξάθρην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:44.1.token8	Ὑρκανίαν	Ὑρκανίαν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:44.1.token36	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:44.1.token40	Μαιώτιδος	Μαιώτιδος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:44.2.token31	Ὑρκάνιον	Ὑρκάνιον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:44.2.token34	Κάσπιον	Κάσπιον	no_match_in_morph_dict
@@ -528,8 +519,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:47.2.token33	Ἀντίπατρον	
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:47.3.token18	Μακεδονικοῖς	Μακεδονικοῖς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:47.3.token49	Μακεδονικοῖς	Μακεδονικοῖς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:47.4.token4	Ῥωξάνην	Ῥωξάνην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:47.5.token42	μάλιστα	μάλιστα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:47.7.token16	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:48.1.token1	Φιλώτας	Φιλώτας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:48.1.token4	Παρμενίωνος	Παρμενίωνος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:48.1.token34	συνήθων	συνήθων	no_match_in_morph_dict
@@ -560,7 +549,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.4.token28	Φιλώταν	Φιλ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.5.token6	Φιλώταν	Φιλώταν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.5.token17	ῥᾳθυμία	ῥᾳθυμία	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.5.token24	Χαλαιστραῖον	Χαλαιστραῖον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.5.token53	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.6.token15	Φιλώτου	Φιλώτου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.6.token47	Φιλώτου	Φιλώτου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.6.token56	ʹ	ʹ	no_match_in_morph_dict
@@ -571,9 +559,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.7.token1	ἀποθανόντος
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.7.token4	Φιλώτου	Φιλώτου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.7.token6	Παρμενίωνα	Παρμενίωνα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.7.token10	Μηδίαν	Μηδίαν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.7.token22	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.7.token45	ἀποθανόντας	ἀποθανόντας	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.8.token11	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.8.token13	Ἀντιπάτρῳ	Ἀντιπάτρῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.8.token16	Αἰτωλοὺς	Αἰτωλούς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:49.8.token27	Αἰτωλοὶ	Αἰτωλοί	no_match_in_morph_dict
@@ -584,12 +570,13 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.1.token17	Φιλώταν	Φιλ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.2.token27	ἐπιδεῖξαι	ἐπιδεῖξαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.3.token8	Ἀριστάνδρῳ	Ἀριστάνδρῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.3.token10	Κλεομάντει	Κλεομάντει	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.3.token22	ἐκθύσασθαι	ἐκθύσασθαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.3.token47	Παρμενίωνος	Παρμενίωνος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.3.token52	καθέζεσθαι	καθέζεσθαι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.3.token54	τεθνηκότων	τεθνηκότων	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.4.token6	ἐκθυσάμενος	ἐκθυσάμενος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.4.token24	ᾔδετο	ᾔδετο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.4.token26	Πρανίχου	Πρανίχου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.4.token34	Πιερίωνος	Πιερίωνος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.5.token39	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.6.token18	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.6.token23	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:50.6.token26	ʹ	ʹ	no_match_in_morph_dict
@@ -620,7 +607,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token2	Καλλισθένην	
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token8	Ἀριστοτέλους	Ἀριστοτέλους	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token15	Ἀνάξαρχον	Ἀνάξαρχον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token18	Καλλισθένης	Καλλισθένης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token25	ὑποδυόμενος	ὑποδυόμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token38	Ἀνάξαρχος	Ἀνάξαρχος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.2.token55	συνήθων	συνήθων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:52.3.token1	ʹ	ʹ	no_match_in_morph_dict
@@ -660,6 +646,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:54.4.token59	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:54.4.token66	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:55.1.token14	Καλλισθένης	Καλλισθένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:55.1.token22	Ἅγνωνες	Ἅγνωνες	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:55.1.token25	περιϊέναι	περιϊέναι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:55.2.token5	Ἑρμόλαον	Ἑρμόλαον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:55.2.token31	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:55.2.token37	ʹ	ʹ	no_match_in_morph_dict
@@ -720,7 +707,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:58.5.token47	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:58.5.token50	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:58.5.token65	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:59.1.token3	Ταξίλης	Ταξίλης	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:59.1.token22	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:59.1.token35	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:59.1.token40	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:59.1.token43	ʹ	ʹ	no_match_in_morph_dict
@@ -740,6 +726,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.4.token4	Ὀνησίκριτος
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.7.token9	ἐπεδείξατο	ἐπεδείξατο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.8.token13	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.8.token16	ʹ	ʹ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.8.token18	προσπυθομένου	προσπυθομένου	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.8.token25	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.8.token28	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:60.8.token31	ʹ	ʹ	no_match_in_morph_dict
@@ -753,7 +740,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:61.1.token70	Περίταν	Περ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:61.1.token84	Σωτίων	Σωτίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:61.1.token86	Ποτάμωνος	Ποτάμωνος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:61.1.token89	Λεσβίου	Λεσβίου	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:62.1.token17	ἐπέσχε	ἐπέσχε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:62.1.token36	Γάγγην	Γάγγην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:62.2.token21	Γανδαριτῶν	Γανδαριτῶν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:62.2.token23	Πραισίων	Πραισίων	no_match_in_morph_dict
@@ -768,8 +754,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:63.4.token20	Πευκέστας	Π�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:63.4.token30	ἀπέθανε	ἀπέθανε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:63.4.token32	Πευκέστας	Πευκέστας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:63.5.token21	τεθνεῶτος	τεθνεῶτος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.1.token3	Γυμνοσοφιστῶν	Γυμνοσοφιστῶν	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.1.token5	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.1.token7	Σάββαν	Σάββαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.2.token14	τεθνηκότας	τεθνηκότας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.2.token23	τεθνηκότας	τεθνηκότας	no_match_in_morph_dict
@@ -785,7 +769,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.3.token37	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.3.token41	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.3.token44	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.3.token47	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.4.token10	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.4.token12	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.4.token17	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.4.token20	ʹ	ʹ	no_match_in_morph_dict
@@ -808,7 +791,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.5.token52	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.5.token57	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.5.token60	ʹ	ʹ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:64.5.token75	ʹ	ʹ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.1.token11	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.1.token19	Ὀνησίκριτον	Ὀνησίκριτον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.1.token28	Ὀνησίκριτος	Ὀνησίκριτος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.2.token5	Καλανὸν	Καλανόν	no_match_in_morph_dict
@@ -820,7 +802,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.3.token25	Καλανὸν	Καλ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.3.token28	Ταξίλης	Ταξίλης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.3.token35	Σφίνης	Σφίνης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.3.token51	Καλανὸς	Καλανός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.4.token56	μάλιστα	μάλιστα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:65.4.token9	κατεσκληκυῖαν	κατεσκληκυῖαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:66.1.token26	Σκιλλοῦστιν	Σκιλλοῦστιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:66.1.token32	Ψιλτοῦκιν	Ψιλτοῦκιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:66.2.token15	Νέαρχον	Νέαρχον	no_match_in_morph_dict
@@ -828,7 +810,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:66.2.token20	Ὀνησίκριτο�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:66.3.token50	Γεδρωσίας	Γεδρωσίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:67.1.token14	Καρμανίας	Καρμανίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:67.2.token18	θηρικλείοις	θηρικλείοις	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:67.2.token49	μοῦσα	μοῦσα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:67.3.token10	παιδιὰ	παιδιά	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:67.3.token28	Γεδρωσίας	Γεδρωσίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:68.1.token4	Νέαρχον	Νέαρχον	no_match_in_morph_dict
@@ -850,6 +831,7 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:69.2.token75	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:69.3.token20	Καλανὸς	Καλανός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.1.token60	ἀπέθανον	ἀπέθανον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.2.token17	Στάτειραν	Στάτειραν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.2.token30	προγεγαμηκότων	προγεγαμηκότων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.2.token39	ἐννακισχιλίων	ἐννακισχιλίων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.3.token3	Ἀντιγένης	Ἀντιγένης	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.3.token47	Ἀντιγένης	Ἀντιγένης	no_match_in_morph_dict
@@ -857,15 +839,12 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.3.token56	Πέρινθον	Πέ�
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:70.3.token60	καταπελτικοῦ	καταπελτικοῦ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:71.1.token32	ἐπιδειξαμένων	ἐπιδειξαμένων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:71.5.token28	Ἀντίπατρον	Ἀντίπατρον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:71.5.token40	καθέζοιντο	καθέζοιντο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:71.5.token44	τεθνηκότων	τεθνηκότων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.1.token5	Ἐκβάτανα	Ἐκβάτανα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.1.token7	Μηδίας	Μηδίας	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.1.token75	ἀπέθανε	ἀπέθανε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.3.token18	Κοσσαίων	Κοσσαίων	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.3.token61	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.3.token64	Στασικράτην	Στασικράτην	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:72.4.token9	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.1.token6	Νέαρχος	Νέαρχος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.1.token13	Εὐφράτην	Εὐφράτην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.2.token40	ʹ	ʹ	no_match_in_morph_dict
@@ -875,7 +854,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.2.token50	ʹ	ʹ	no_match_in_morph
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.2.token62	Νεάρχῳ	Νεάρχῳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.2.token74	Εὐφράτην	Εὐφράτην	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.3.token1	ἠνώχλει	ἠνώχλει	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.3.token47	καθεζόμενον	καθεζόμενον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:73.4.token18	Μεσσήνιος	Μεσσήνιος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:74.1.token31	Μάλιστα	Μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:74.1.token33	Ἀντίπατρον	Ἀντίπατρον	no_match_in_morph_dict
@@ -898,7 +876,6 @@ urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:74.4.token47	κραδανθῆναι
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:75.1.token23	ἀήθων	ἀήθων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:75.1.token37	μαντευόντων	μαντευόντων	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:75.3.token6	Νέαρχον	Νέαρχον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:76.1.token17	ἐκάθευδεν	ἐκάθευδεν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:76.1.token49	ἐμφαγὼν	ἐμφαγών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:76.2.token16	Νέαρχον	Νέαρχον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0007.tlg047.ziegler.tok:76.4.token6	τεθνάναι	τεθνάναι	no_match_in_morph_dict

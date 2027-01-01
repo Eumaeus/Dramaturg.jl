@@ -908,14 +908,14 @@ form	token_urn	expanded_form	presentation_form
 ἐξέπληξ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:403.1.text.token5		ἐξέπληξ’
 ἐξέπληξ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:635.1.text.token7		ἐξέπληξ’
 ἐπιβᾶσ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1242.1.text.token3		ἐπιβᾶσ’
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:209.1.text.token4	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:361.1.text.token4	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:515.1.text.token3	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:761.1.text.token7	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:871.1.text.token3	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1043.1.text.token3	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1214.1.text.token1	ἐπί	ἐπί
-ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1479.1.text.token3	ἐπί	ἐπί
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:209.1.text.token4		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:361.1.text.token4		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:515.1.text.token3		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:761.1.text.token7		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:871.1.text.token3		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1043.1.text.token3		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1214.1.text.token1		ἐπ’
+ἐπ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1479.1.text.token3		ἐπ’
 ἐσθ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:994.1.text.token3	ἐστί	ἐστί
 ἐσθ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1552.1.text.token6	ἐστί	ἐστί
 ἐστ’	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:283.1.text.token4	ἐστί	ἐστί
@@ -1046,6 +1046,6 @@ form	token_urn	expanded_form	presentation_form
 ’ξέλεγχέ	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:367.1.text.token6		’ξέλεγχέ
 ’πὶ	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1255.1.text.token6	ἐπί	ἐπί
 ’πὶ	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1318.1.text.token3	ἐπί	ἐπί
-’ς	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1562.1.text.token4		’ς
+’ς	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:1562.1.text.token4	εἰς	εἰς
 ’στιν	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:345.1.text.token6	ἐστίν	ἐστίν
 ’στιν	urn:cts:greekLit:tlg0006.tlg010.fu-sp.tok:950.1.text.token5	ἐστίν	ἐστίν

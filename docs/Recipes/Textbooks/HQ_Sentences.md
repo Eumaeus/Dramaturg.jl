@@ -35,4 +35,8 @@ julia --project=. scripts/index_morphology_to_tokens.jl
 
 julia --project=. scripts/generate_html_index.jl
 
-julia --project=. scripts/generate_html_reader_pages.jl	
+julia --project=. scripts/generate_html_reader_pages.jl
+
+## Julia Morpheus
+
+This text is rebuilt with Morpheus_2027. Follow `docs/Recipes/Morpheus2027.md` and use this text's config. The Docker steps above are the archived procedure; the earlier parsings are in `source-data/archive/pre-morpheus2027/`.

@@ -694,7 +694,6 @@ pai=da
 pai=des
 pai=d'
 pedi/on
-per
 perikalle/a
 perikallh/s
 periplome/nwn
@@ -1398,7 +1397,6 @@ e)ssi
 e)ssume/nws
 e)ssi/
 e)ste
-e)sti
 e)stin
 e)sti/
 e)sa/kousan

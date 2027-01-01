@@ -7,9 +7,7 @@ urn	urn:cite2:furman:cex.2026:aristophanes_project	urn:cite2:furman:cex.2026:ari
 license	Creative Commons Attribution Share Alike	Creative Commons Attribution Share Alike	no_match_in_morph_dict
 	!ctscatalog	!ctscatalog	no_match_in_morph_dict
 urn	citationScheme	citationScheme	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu.sp.token:	line/speech/speaker/token,line/speech/text/token	line/speech/speaker/token,line/speech/text/token	no_match_in_morph_dict
-urn	citationScheme	citationScheme	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:	line/speech/speaker,line/speech/text	line/speech/speaker,line/speech/text	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:	line/speech/speaker,text/token	line/speech/speaker,text/token	no_match_in_morph_dict
 	!ctsdata	!ctsdata	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:2.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
@@ -38,6 +36,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:24.1.speaker.token1	Φύλαξ	Φύλ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:25.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:26.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:27.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:27.1.text.token2	ἐπαντείλασαν	ἐπαντείλασαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:28.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:29.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:30.1.speaker.token1	Φύλαξ	Φύλαξ	no_match_in_morph_dict
@@ -351,6 +350,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:294.1.speaker.token1	Κλυταιμή
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:295.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:296.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:297.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:297.1.text.token1	ὑπερθοροῦσα	ὑπερθοροῦσα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:297.1.text.token3	Ἀσωποῦ	Ἀσωποῦ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:298.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:298.1.text.token5	Κιθαιρῶνος	Κιθαιρῶνος	no_match_in_morph_dict
@@ -361,12 +361,14 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:302.1.speaker.token1	Κλυταιμή
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:303.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:304.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:305.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:305.1.text.token3	ἀνδαίοντες	ἀνδαίοντες	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:306.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:306.1.text.token6	Σαρωνικοῦ	Σαρωνικοῦ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:307.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:308.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:309.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:310.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:310.1.text.token1	κἄπειτ’	κἄπειτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:311.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:312.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:313.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -508,7 +510,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:438.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:440.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:441.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:442.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:442.1.text.token3	ἀν	ἀν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:443.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:443.1.text.token1	τήνορος	τήνορος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:443.1.text.token3	γεμί	γεμί	no_match_in_morph_dict
@@ -589,9 +590,11 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:500.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:501.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:502.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:503.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:503.1.text.token5	χθονός	χθονός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:504.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:505.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:506.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:506.1.text.token8	χθονὶ	χθονί	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:507.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:507.1.text.token1	θανὼν	θανών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:508.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -616,6 +619,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:526.1.speaker.token1	Κῆρυξ	Κῆ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:527.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:528.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:528.1.text.token4	ἐξαπόλλυται	ἐξαπόλλυται	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:528.1.text.token5	χθονός	χθονός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:529.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:530.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:531.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -632,12 +636,12 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:539.1.speaker.token1	Κῆρυξ	Κῆ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:539.1.text.token6	τεθνάναι	τεθνάναι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:540.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:541.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:541.1.text.token6	ὕπο	ὕπο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:542.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:543.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:544.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:545.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:546.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:546.1.text.token2	πόλλ’	πόλλ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:547.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:548.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:549.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -654,6 +658,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:558.1.speaker.token1	Κῆρυξ	Κῆ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:559.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:560.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:561.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:561.1.text.token2	κατεψάκαζον	κατεψάκαζον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:562.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:563.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:564.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -670,6 +675,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:573.1.speaker.token1	Κῆρυξ	Κῆ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:574.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:575.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:576.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:576.1.text.token4	χθονὸς	χθονός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:577.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:578.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:579.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -681,9 +687,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:584.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:585.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:585.1.text.token5	Κλυταιμήστρᾳ	Κλυταιμήστρᾳ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:586.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:586.1.text.token2	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:587.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:587.1.text.token5	ὕπο	ὕπο	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:588.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:589.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:590.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -732,6 +736,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:630.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:631.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:632.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:633.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:633.1.text.token5	χθονὸς	χθονός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:634.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:635.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:636.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -747,7 +752,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:645.1.speaker.token1	Κῆρυξ	Κῆ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:646.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:647.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:648.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:648.1.text.token5	συμμείξω	συμμείξω	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:649.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:650.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:651.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -776,7 +780,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:673.1.speaker.token1	Κῆρυξ	Κῆ
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:673.1.text.token4	ταὔτ’	ταὔτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:674.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:675.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:675.1.text.token4	μάλιστα	μάλιστα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:676.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:677.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:678.1.speaker.token1	Κῆρυξ	Κῆρυξ	no_match_in_morph_dict
@@ -947,9 +950,10 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:807.1.speaker.token1	Χορός	Χο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:808.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:809.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:819.1.text.token5	συνθνῄσκουσα	συνθνῄσκουσα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:827.1.text.token1	ὑπερθορὼν	ὑπερθορών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:833.1.text.token6	σέβειν	σέβειν	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:834.1.text.token5	προσήμενος	προσήμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:843.1.text.token3	θανόντος	θανόντος	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:843.1.text.token7	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:855.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:856.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:857.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -967,9 +971,9 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:868.1.speaker.token1	Κλυταιμή
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:869.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:869.1.text.token4	τεθνηκώς	τεθνηκώς	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:870.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:870.1.text.token3	Γηρυὼν	Γηρυών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:871.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:872.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:872.1.text.token1	χθονὸς	χθονός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:873.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:873.1.text.token3	κατθανὼν	κατθανών	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:874.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -999,6 +1003,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:897.1.speaker.token1	Κλυταιμή
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:898.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:899.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:900.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:900.1.text.token3	εἰσιδεῖν	εἰσιδεῖν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:901.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:902.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:903.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -1032,6 +1037,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:964.1.speaker.token1	Κλυταιμή
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:965.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:966.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:967.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:967.1.text.token2	ὑπερτείνασα	ὑπερτείνασα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:968.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:968.1.text.token4	δωματῖτιν	δωματῖτιν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:969.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -1089,6 +1095,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1016.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1017.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1020.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1021.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1021.1.text.token2	ἀγκαλέσαιτ’	ἀγκαλέσαιτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1022.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1023.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1024.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -1107,7 +1114,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1035.1.speaker.token1	Κλυταιμ�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1035.1.text.token6	Κασάνδραν	Κασάνδραν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1036.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1037.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1037.1.text.token6	μέτα	μέτα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1038.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1039.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1040.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -1145,14 +1151,10 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1070.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1071.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1072.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1073.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1073.1.text.token1	Ὦπολλον	Ὦπολλον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1073.1.text.token2	Ὦπολλον	Ὦπολλον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1074.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1075.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1076.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1077.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1077.1.text.token1	Ὦπολλον	Ὦπολλον	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1077.1.text.token2	Ὦπολλον	Ὦπολλον	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1078.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1079.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1080.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
@@ -1276,6 +1278,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1188.1.speaker.token1	Κασάνδρ�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1189.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1190.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1191.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1191.1.text.token5	προσήμεναι	προσήμεναι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1192.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1193.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1194.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
@@ -1289,6 +1292,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1201.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1202.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1204.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1203.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1203.1.text.token1	προτοῦ	προτοῦ	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1205.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1206.1.speaker.token1	Κασάνδρα	Κασάνδρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1207.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -1458,7 +1462,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1356.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1357.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1358.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1359.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1359.1.text.token7	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1360.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1361.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1361.1.text.token3	θανόντ’	θανόντ’	no_match_in_morph_dict
@@ -1470,7 +1473,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1365.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1366.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1367.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1368.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1368.1.text.token7	πέρι	πέρι	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1369.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1370.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1371.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
@@ -1489,6 +1491,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1383.1.speaker.token1	Κλυταιμ�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1384.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1385.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1386.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1386.1.text.token6	χθονὸς	χθονός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1387.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1388.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1389.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -1644,7 +1647,6 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1523.1.speaker.token1	Κλυταιμ�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1524.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1525.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1526.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
-urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1526.1.text.token3	Ἰφιγενείαν	Ἰφιγενείαν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1527.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1528.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1529.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -1670,6 +1672,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1550.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1551.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1552.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1553.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1553.1.text.token1	κάππεσε	κάππεσε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1553.1.text.token3	κάτθανε	κάτθανε	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1554.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1555.1.speaker.token1	Κλυταιμήστρα	Κλυταιμήστρα	no_match_in_morph_dict
@@ -1723,7 +1726,9 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1595.2.speaker.token1	Αἴγισθο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1596.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1597.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1598.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1598.1.text.token1	κἄπειτ’	κἄπειτ’	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1599.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1599.1.text.token3	ἀμπίπτει	ἀμπίπτει	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1600.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1600.1.text.token4	Πελοπίδαις	Πελοπίδαις	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1601.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
@@ -1747,6 +1752,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1614.1.speaker.token1	Χορός	Χο
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1615.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1616.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1617.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1617.1.text.token5	προσήμενος	προσήμενος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1618.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1619.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1620.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
@@ -1799,6 +1805,7 @@ urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1662.1.speaker.token1	Αἴγισθο�
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1663.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1664.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1665.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
+urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1665.1.text.token8	προσσαίνειν	προσσαίνειν	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1666.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1667.1.speaker.token1	Χορός	Χορός	no_match_in_morph_dict
 urn:cts:greekLit:tlg0085.tlg005.fu-sp.tok:1668.1.speaker.token1	Αἴγισθος	Αἴγισθος	no_match_in_morph_dict

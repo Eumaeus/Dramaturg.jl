@@ -471,7 +471,7 @@ ei)do/ti
 ei)dh=|
 ei)kh=
 ei)kh=|
-ei)mi
+ei)mi/
 ei)pei=n
 ei)pe/
 ei)rgasme/nos
@@ -2645,6 +2645,7 @@ e)po/yomai
 e)pw/numon
 e)pw/numos
 e)pw/numo/n
+e)p'
 e)rasteu=sai
 e)rga/nhn
 e)reqize/sqw
@@ -2662,7 +2663,6 @@ e)s
 e)sanagka/zei
 e)sidei=n
 e)sora=|s
-e)sti
 e)stin
 e)stoi/xisa
 e)sti/

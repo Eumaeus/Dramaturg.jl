@@ -1326,7 +1326,6 @@ peni/a|
 pepei/rais
 pepragme/na
 pepwkw/s
-per
 perdo/menos
 perible/yas
 peridei=sqe
@@ -2616,6 +2615,7 @@ e)pi/thdes
 e)po/ris'
 e)pa/|somai
 e)ph/|nesas
+e)p'
 e)rasth/n
 e)rga/zetai
 e)rebi/nqous
@@ -2630,11 +2630,10 @@ e)rw=
 e)s
 e)sbolh=s
 e)skopou/meqa
-e)smen
+e)sme/n
 e)sple/wn
 e)staqeume/nais
 e)stefanwsa/mhn
-e)sti
 e)stin
 e)sti/
 e)sti/n

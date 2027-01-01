@@ -625,7 +625,6 @@ ei)ke/nai
 ei)ko/s
 ei)kh=|
 ei)lh/fate
-ei)mi
 ei)mi/
 ei)m'
 ei)pei=n
@@ -1683,7 +1682,6 @@ pepoi/hx'
 peprago/ti
 peptame/noisin
 pepo/thtai
-per
 perideci/oisi
 perikalupte/a
 perileifqh/setai
@@ -3267,6 +3265,7 @@ e)pw/mnus
 e)ph/|rete
 e)ph=re
 e)pw=n
+e)p'
 e)rasqei/s
 e)rastai=sin
 e)rasth/n
@@ -3289,7 +3288,6 @@ e)sqi/eis
 e)skopei=sqe
 e)sko/poun
 e)spa/qa
-e)sti
 e)stin
 e)sti/
 e)sti/n
@@ -3882,7 +3880,6 @@ r(i=nas
 'podw/seis
 'poi/hsa
 'pria/mhn
-'s
 'sq'
 's'ti/
 'tiqe/mhn

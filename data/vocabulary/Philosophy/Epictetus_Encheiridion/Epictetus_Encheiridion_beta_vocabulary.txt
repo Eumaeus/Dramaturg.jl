@@ -216,7 +216,7 @@ ei)
 ei)do/tos
 ei)dw/s
 ei)kh=|
-ei)mi
+ei)mi/
 ei)pei=n
 ei)s
 ei)so/dou
@@ -1603,7 +1603,6 @@ e)rh=|
 e)semnu/neto
 e)sqi/ein
 e)ste
-e)sti
 e)stin
 e)sti/
 e)sti/n

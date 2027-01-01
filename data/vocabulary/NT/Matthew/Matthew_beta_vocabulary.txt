@@ -732,7 +732,6 @@ ei)dw/s
 ei)dh=te
 ei)kw/n
 ei)lhfw/s
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pe/
@@ -3545,11 +3544,11 @@ e)sparme/non
 e)splagxni/sqh
 e)staurwme/non
 e)ste
-e)sti
 e)stin
 e)strw/nnuon
 e)sta/qh
 e)ste/
+e)sti/
 e)sti/n
 e)sxa/th
 e)sxa/twn

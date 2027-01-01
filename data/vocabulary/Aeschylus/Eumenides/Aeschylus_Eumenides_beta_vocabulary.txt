@@ -401,7 +401,6 @@ dw=ma
 ei)
 ei)ka/sw
 ei)ko/s
-ei)mi
 ei)mi/
 ei)pei=n
 ei)pe/
@@ -2316,6 +2315,7 @@ e)pi/sta|
 e)pw/numos
 e)pw|da/s
 e)pw=n
+e)p'
 e)rasqh/sesqe
 e)rgma/twn
 e)rei=
@@ -2324,10 +2324,9 @@ e)ruqro/n
 e)rw=
 e)s
 e)sqh/masi
-e)smen
+e)sme/n
 e)stemme/non
 e)sterhme/non
-e)sti
 e)stin
 e)strath/ghsen
 e)ste/

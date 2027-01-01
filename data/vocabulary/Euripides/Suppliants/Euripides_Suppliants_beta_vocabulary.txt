@@ -2775,6 +2775,7 @@ e)pi/sxes
 e)pi/fqonos
 e)pu/rgwse
 e)ph=lqes
+e)p'
 e)rasta/s
 e)rasth/s
 e)rei=
@@ -2800,7 +2801,6 @@ e)side/sqai
 e)skeua/smeqa
 e)sora=te
 e)sorw=
-e)sti
 e)stin
 e)stolisme/non
 e)stra/teus'
