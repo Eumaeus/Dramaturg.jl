@@ -21,6 +21,7 @@ morph/output/
 .gitignore
 morph/source-data/words.txt
 _new_texts/*
+_site/
 editions/html/*
 !editions/html/Aristophanes/
 editions/html/Aristophanes/*

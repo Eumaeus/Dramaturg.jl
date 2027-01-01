@@ -10,6 +10,7 @@ Built on the CITE Architecture (CiteEXchange.jl, CitableCorpus.jl, …) and desi
 - Install Docker.
 - Follow the steps in `docs/Morpheus_Docker_README.md`
 - Pick one of the recipes in `docs/`, *e.g.* `docs/Recipe-Aristophanes-Frogs.md`, and follow the steps.
+- To preview or publish the editions together with the apps in `webapps/`, see `docs/Publishing.md`.
 
 ## Acknowledgments
 
